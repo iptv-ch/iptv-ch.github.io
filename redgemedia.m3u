@@ -53,7 +53,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_j/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
+#EXTINF:-1 tvg-id="channel4.uk" group-title="generalist",Channel4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
@@ -63,7 +63,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
+#EXTINF:-1 tvg-id="cgtn.cn" group-title="generalist",CGTN english
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cgtn/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
@@ -133,7 +133,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlis
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
+#EXTINF:-1 tvg-id="melody.fr" group-title="music",Melody
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
@@ -175,7 +175,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_story/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
+#EXTINF:-1 tvg-id="rtlzwei.ch" group-title="generalist",RTL ZWEI CH
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="%%.fr" group-title="generalist",
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
@@ -225,3 +225,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="mggtv.fr" group-title="sport",MGGTV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="stingray_classica.ca" group-title="music",Stingray Classica
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/stingray_classica/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv_4.cn" group-title="generalist",CCTV4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
