@@ -800,3 +800,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="toutelhistoire.fr" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c2/Toute_l%27Histoire_%282013%29.svg/120px-Toute_l%27Histoire_%282013%29.svg.png" tvg-country="FR" tvg-language="French" group-title="documentary",TOUTE L'HISTOIRE HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="DaystarTV.us@SD" tvg-logo="https://i.imgur.com/uVdKHMG.png" tvg-country="US" tvg-language="english" group-title="religion",Daystar TV HD
+https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
+#EXTINF:-1 tvg-id="france24.es" tvg-logo="https://picserve.netplus.ch/channels/france24.png" tvg-country="FR" tvg-language="spanish" group-title="news",France24 spanish HD
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
