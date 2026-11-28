@@ -786,15 +786,17 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rai_yoyo.it" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Rai_Yoyo_-_Logo_2017.svg/250px-Rai_Yoyo_-_Logo_2017.svg.png" tvg-country="IT" tvg-language="italian" group-title="cartoons",Rai Yoyo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="btvjunior.bj" tvg-logo="https://i.imgur.com/pxFamLr.png" tvg-country="BJ" tvg-language="french" group-title="cartoons",Benin TV Junior
+#EXTINF:-1 tvg-id="btvjunior.bj" tvg-logo="https://i.imgur.com/pxFamLr.png" tvg-country="BJ" tvg-language="french" group-title="cartoons",Benin TV Junior HD
 https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
-#EXTINF:-1 tvg-id="beninwebtv.bj" tvg-logo="https://i.imgur.com/CYy4n0N.png" tvg-country="BJ" tvg-language="french" group-title="generalist",Benin web TV
+#EXTINF:-1 tvg-id="beninwebtv.bj" tvg-logo="https://i.imgur.com/CYy4n0N.png" tvg-country="BJ" tvg-language="french" group-title="generalist",Benin web TV HD
 https://stream.beninwebtv.bj/2/live/stream.m3u8
-#EXTINF:-1 tvg-id="seneweb.se" tvg-logo="https://i.imgur.com/i9P2qjs.png" tvg-country="SE" tvg-language="french" group-title="generalist",sene web
+#EXTINF:-1 tvg-id="seneweb.se" tvg-logo="https://i.imgur.com/i9P2qjs.png" tvg-country="SE" tvg-language="french" group-title="generalist",sene web HD
 https://vdo2.pro-fhi.net:3297/stream/play.m3u8
-#EXTINF:-1 tvg-id="7info.ci" tvg-logo="https://i.imgur.com/jcl1nNR.png" tvg-country="CI" tvg-language="french" group-title="news",7info
+#EXTINF:-1 tvg-id="7info.ci" tvg-logo="https://i.imgur.com/jcl1nNR.png" tvg-country="CI" tvg-language="french" group-title="news",7info HD
 https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
-#EXTINF:-1 tvg-id="mggtv.fr" tvg-logo="https://freebox.cdn.scw.iliad.fr/large_MGGTV_LOGO_Vertical_81d21eee36.png" tvg-country="FR" tvg-language="French" group-title="sport",MGGTV
+#EXTINF:-1 tvg-id="mggtv.fr" tvg-logo="https://freebox.cdn.scw.iliad.fr/small_MGGTV_LOGO_Vertical_81d21eee36.png" tvg-country="FR" tvg-language="French" group-title="sport",MGGTV HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="serieclub.fr" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Serieclub_%282012%29.svg/120px-Serieclub_%282012%29.svg.png" tvg-country="FR" tvg-language="French" group-title="series",Serie Club
+#EXTINF:-1 tvg-id="serieclub.fr" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Serieclub_%282012%29.svg/120px-Serieclub_%282012%29.svg.png" tvg-country="FR" tvg-language="French" group-title="series",Serie Club HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="serieclub.fr" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c2/Toute_l%27Histoire_%282013%29.svg/120px-Toute_l%27Histoire_%282013%29.svg.png" tvg-country="FR" tvg-language="French" group-title="documentary",TOUTE L'HISTOIRE HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
