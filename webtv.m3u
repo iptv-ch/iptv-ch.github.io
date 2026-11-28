@@ -798,5 +798,5 @@ https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="serieclub.fr" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Serieclub_%282012%29.svg/120px-Serieclub_%282012%29.svg.png" tvg-country="FR" tvg-language="French" group-title="series",Serie Club HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="serieclub.fr" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c2/Toute_l%27Histoire_%282013%29.svg/120px-Toute_l%27Histoire_%282013%29.svg.png" tvg-country="FR" tvg-language="French" group-title="documentary",TOUTE L'HISTOIRE HD
+#EXTINF:-1 tvg-id="toutelhistoire.fr" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c2/Toute_l%27Histoire_%282013%29.svg/120px-Toute_l%27Histoire_%282013%29.svg.png" tvg-country="FR" tvg-language="French" group-title="documentary",TOUTE L'HISTOIRE HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
