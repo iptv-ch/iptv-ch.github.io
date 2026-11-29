@@ -59,8 +59,22 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/35.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/36.m3u8
 #EXTINF:-1,france 5
 http://tv.streambox.fr/live/testlivestream/testlivestream/37.m3u8
+#EXTINF:-1,CANAL+
+http://tv.streambox.fr/live/testlivestream/testlivestream/41.m3u8
+#EXTINF:-1,CANAL+ CINEMA
+http://tv.streambox.fr/live/testlivestream/testlivestream/42.m3u8
+#EXTINF:-1,?
+http://tv.streambox.fr/live/testlivestream/testlivestream/43.m3u8
 #EXTINF:-1,Canal J
 http://tv.streambox.fr/live/testlivestream/testlivestream/44.m3u8
+#EXTINF:-1,?
+http://tv.streambox.fr/live/testlivestream/testlivestream/45.m3u8
+#EXTINF:-1,?
+http://tv.streambox.fr/live/testlivestream/testlivestream/46.m3u8
+#EXTINF:-1,?
+http://tv.streambox.fr/live/testlivestream/testlivestream/47.m3u8
+#EXTINF:-1,?
+http://tv.streambox.fr/live/testlivestream/testlivestream/48.m3u8
 #EXTINF:-1,GOLF+
 http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8
 #EXTINF:-1,beIN SPORTS 1
