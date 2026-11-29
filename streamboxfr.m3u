@@ -27,11 +27,11 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/17.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/18.m3u8
 #EXTINF:-1,beIN SPORTS 5
 http://tv.streambox.fr/live/testlivestream/testlivestream/19.m3u8
-#EXTINF:-1,arte fr
+#EXTINF:-1,arte
 http://tv.streambox.fr/live/testlivestream/testlivestream/22.m3u8
 #EXTINF:-1,W9
 http://tv.streambox.fr/live/testlivestream/testlivestream/23.m3u8
-#EXTINF:-1,TF1
+#EXTINF:-1,TF1 UHD
 http://tv.streambox.fr/live/testlivestream/testlivestream/24.m3u8
 #EXTINF:-1,RMC Sport1
 http://tv.streambox.fr/live/testlivestream/testlivestream/25.m3u8
