@@ -47,13 +47,13 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/32.m3u8
 #EXTINF:-1,TFX
 http://tv.streambox.fr/live/testlivestream/testlivestream/33.m3u8
-#EXTINF:-1,France tv 2
+#EXTINF:-1,France 2
 http://tv.streambox.fr/live/testlivestream/testlivestream/34.m3u8
-#EXTINF:-1,france tv 3
+#EXTINF:-1,france 3
 http://tv.streambox.fr/live/testlivestream/testlivestream/35.m3u8
-#EXTINF:-1,france tv 4
+#EXTINF:-1,france 4
 http://tv.streambox.fr/live/testlivestream/testlivestream/36.m3u8
-#EXTINF:-1,france tv 5
+#EXTINF:-1,france 5
 http://tv.streambox.fr/live/testlivestream/testlivestream/37.m3u8
 #EXTINF:-1,Canal J
 http://tv.streambox.fr/live/testlivestream/testlivestream/44.m3u8
@@ -129,7 +129,7 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/160.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/170.m3u8
 #EXTINF:-1,Ushuaïa TV
 http://tv.streambox.fr/live/testlivestream/testlivestream/171.m3u8
-#EXTINF:-1,?
+#EXTINF:-1,Canal+ plages en clair
 http://tv.streambox.fr/live/testlivestream/testlivestream/186.m3u8
 #EXTINF:-1,nickelodeon
 http://tv.streambox.fr/live/testlivestream/testlivestream/201.m3u8
