@@ -5,6 +5,8 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/3.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/4.m3u8
 #EXTINF:-1,télétoon+
 http://tv.streambox.fr/live/testlivestream/testlivestream/5.m3u8
+#EXTINF:-1,?
+http://tv.streambox.fr/live/testlivestream/testlivestream/6.m3u8
 #EXTINF:-1,AUTOMOTO
 http://tv.streambox.fr/live/testlivestream/testlivestream/7.m3u8
 #EXTINF:-1,L'EQUIPE
@@ -15,6 +17,8 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/9.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/10.m3u8
 #EXTINF:-1,TiJi
 http://tv.streambox.fr/live/testlivestream/testlivestream/11.m3u8
+#EXTINF:-1,BOOMERANG
+http://tv.streambox.fr/live/testlivestream/testlivestream/12.m3u8
 #EXTINF:-1,TMC
 http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
 #EXTINF:-1,M6
@@ -61,6 +65,8 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/44.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8
 #EXTINF:-1,beIN SPORTS 1
 http://tv.streambox.fr/live/testlivestream/testlivestream/50.m3u8
+#EXTINF:-1,EUROSPORT 2
+http://tv.streambox.fr/live/testlivestream/testlivestream/51.m3u8
 #EXTINF:-1,LCI
 http://tv.streambox.fr/live/testlivestream/testlivestream/52.m3u8
 #EXTINF:-1,CNEWS
@@ -71,6 +77,16 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/58.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/59.m3u8
 #EXTINF:-1,Equidia
 http://tv.streambox.fr/live/testlivestream/testlivestream/60.m3u8
+#EXTINF:-1,CANAL+
+http://tv.streambox.fr/live/testlivestream/testlivestream/61.m3u8
+#EXTINF:-1,CANAL+ LIVE ?
+http://tv.streambox.fr/live/testlivestream/testlivestream/62.m3u8
+#EXTINF:-1,CANAL+ LIVE ?
+http://tv.streambox.fr/live/testlivestream/testlivestream/63.m3u8
+#EXTINF:-1,CINE ?
+http://tv.streambox.fr/live/testlivestream/testlivestream/64.m3u8
+#EXTINF:-1,CANAL+ LIVE ?
+http://tv.streambox.fr/live/testlivestream/testlivestream/65.m3u8
 #EXTINF:-1,RMC DECOUVERTE
 http://tv.streambox.fr/live/testlivestream/testlivestream/66.m3u8
 #EXTINF:-1,6ter
