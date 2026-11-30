@@ -396,7 +396,7 @@ https://africa24sport.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3
 https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
 #EXTINF:-1 tvg-id="TV5MondeInfo.fr" tvg-logo="https://picserve.netplus.ch/channels/fast_tv5mondeinfofr.png",TV5MONDE Info (1080p) [Geo-blocked]
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
-#EXTINF:-1 tvg-id="francais.rt.com" tvg-logo="https://www.lyngsat.com/logo/tv/rr/rt-france-ru.svg" tvg-country="RU" tvg-language="french" group-title="news",Russia Today HD
+#EXTINF:-1 tvg-id="francais.rt.com" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" tvg-country="RU" tvg-language="french" group-title="news",Russia Today HD
 https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
 #EXTINF:-1 tvg-id="theexplorers.com" tvg-logo="https://assets.theexplorers.com/img/layout/logo_the_explorer_bleu.svg",The Explorers HD
 https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d7b8d2d2-30c5-4362-8735-ac91f9e17134/458be94d-45ec-44e7-a92b-eca318c910c6/2.m3u8
@@ -802,3 +802,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playl
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
 #EXTINF:-1 tvg-id="france24.es" tvg-logo="https://picserve.netplus.ch/channels/france24.png" tvg-country="FR" tvg-language="spanish" group-title="news",France24 spanish HD
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="EbS.be@SD" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE" tvg-language="english" group-title="politic",European Broadcasting Service
+https://streams.prd.commavservices.eu/live/ebs/index.m3u8
+#EXTINF:-1 tvg-id="EbSplus.be@SD" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE" tvg-language="english" group-title="politic",European Broadcasting Service+
+https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
