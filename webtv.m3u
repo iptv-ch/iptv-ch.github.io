@@ -802,7 +802,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playl
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
 #EXTINF:-1 tvg-id="france24.es" tvg-logo="https://picserve.netplus.ch/channels/france24.png" tvg-country="FR" tvg-language="spanish" group-title="news",France24 spanish HD
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="EbS.be@SD" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE" tvg-language="english" group-title="politic",European Broadcasting Service
+#EXTINF:-1 tvg-id="EbS.be@SD" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE" tvg-language="english" group-title="news",European Broadcasting Service
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
-#EXTINF:-1 tvg-id="EbSplus.be@SD" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE" tvg-language="english" group-title="politic",European Broadcasting Service+
+#EXTINF:-1 tvg-id="EbSplus.be@SD" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE" tvg-language="english" group-title="news",European Broadcasting Service+
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
+#EXTINF:-1 tvg-id="https://www.redbull.tv/fr/epg" tvg-logo="https://res.cloudinary.com/hhhkasdw4/image/upload/f_svg/streaming-platform/smarttv/rbtv/logos/logo.svg" tvg-country="AT" tvg-language="english" group-title="sport",Red Bull TV
+https://freqsyndlin.redbull.com/1723/rbtv/hls/master/playlist.m3u8
