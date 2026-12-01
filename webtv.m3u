@@ -264,7 +264,7 @@ https://viamotionhsi.netplus.ch/live/eds/rete4/browser-HLS8/rete4.m3u8
 https://viamotionhsi.netplus.ch/live/eds/canale5/browser-HLS8/canale5.m3u8
 #EXTINF:-1 tvg-id="la7.it" tvg-logo="https://picserve.netplus.ch/channels/la7.png" tvg-country="IT" tvg-language="Italian" group-title="generalist",LA7 HD
 https://viamotionhsi.netplus.ch/live/eds/la7/browser-HLS8/la7.m3u8
-#EXTINF:-1 tvg-id="raigulp.it" tvg-logo="https://picserve.netplus.ch/channels/raigulp.png" tvg-country="IT" tvg-language="Italian" group-title="cartoon",Rai Gulp HD
+#EXTINF:-1 tvg-id="raigulp.it" tvg-logo="https://picserve.netplus.ch/channels/raigulp.png" tvg-country="IT" tvg-language="Italian" group-title="cartoons",Rai Gulp HD
 https://viamotionhsi.netplus.ch/live/eds/raigulp/browser-HLS8/raigulp.m3u8
 #EXTINF:-1 tvg-id="raistoria.it" tvg-logo="https://picserve.netplus.ch/channels/raistoria.png" tvg-country="IT" tvg-language="Italian" group-title="documentary",Rai Storia FHD
 https://viamotionhsi.netplus.ch/live/eds/raistoria/browser-HLS8/raistoria.m3u8
@@ -535,11 +535,11 @@ https://chadatv.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
 https://africa24english.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ByN83p3/funradtv.png" tvg-country="BE" tvg-language="french" group-title="music",FUN RADIO TV HD
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
-#EXTINF:-1 tvg-chno="" tvg-id="le-meilleur-d-arthur" tvg-logo="https://freebox.cdn.scw.iliad.fr/large_Logo_Le_Meilleurd_Arthur_colored_3f4b333562.png" group-title="Séries et Divertissements",LE MEILLEUR D'ARTHUR HD
+#EXTINF:-1 tvg-chno="" tvg-id="le-meilleur-d-arthur" tvg-logo="https://freebox.cdn.scw.iliad.fr/large_Logo_Le_Meilleurd_Arthur_colored_3f4b333562.png" group-title="lifestyle",LE MEILLEUR D'ARTHUR HD
 https://amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdarthur-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="Gong.fr" tvg-logo="https://i.ibb.co/MMpFXQL/gong.jpg" tvg-country="FR" tvg-language="french" group-title="movie",GONG HD
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01596-gongnetworks-gong-samsungfr/playlist.m3u8
-#EXTINF:-1 tvg-chno="" tvg-id="FRBB340000115" tvg-logo="https://picserve.netplus.ch/channels/fast_emotionl.png" group-title="Cinéma",EMOTION'L HD
+#EXTINF:-1 tvg-chno="" tvg-id="FRBB340000115" tvg-logo="https://picserve.netplus.ch/channels/fast_emotionl.png" tvg-country="FR" tvg-language="french" group-title="movie",EMOTION'L HD
 https://amg00711-zylo-france-zylo-emotional-rakuten-frukp.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-emotional-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="matele.be",MATELE (1080i)
 https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist.m3u8
@@ -620,7 +620,7 @@ https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEar
 https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
 #EXTINF:-1 tvg-name="ICI Télé HD" tvg-logo="https://static.epg.best/ca/icitele.ca.png" tvg-country="CA" tvg-language="french" group-title="generalist",ICI RDI Télé - Radio Canada HD
 https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
-#EXTINF:-1 tvg-name="N24Doku.de" tvg-logo="https://static.epg.best/de/N24Doku.de.png" tvg-country="DE" tvg-language="german" group-title="documentaries",N24 Doku HD
+#EXTINF:-1 tvg-name="N24Doku.de" tvg-logo="https://static.epg.best/de/N24Doku.de.png" tvg-country="DE" tvg-language="german" group-title="documentary",N24 Doku HD
 https://w-n24doku2weltcms.akamaized.net/hls/live/2106400/N24Doku-SES/master.m3u8
 #EXTINF:-1 tvg-name="BildTV.de@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Bild_%28Fernsehsender%29_logo.svg/500px-Bild_%28Fernsehsender%29_logo.svg.png" tvg-country="DE" tvg-language="german" group-title="news",Bild TV HD
 https://bild.personalstream.tv/v1/master.m3u8
