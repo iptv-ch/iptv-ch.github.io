@@ -683,8 +683,6 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/126101/126101_264_live.m3u8
 #EXTINF:-1 tvg-id="classcnbc.it" tvg-logo="https://classcnbc.it/" tvg-country="IT" tvg-language="italia" group-title="news",Class CNBC IT HD
 https://d1t2v0gs1xcf0l.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y3ddf6plueqkw/d1f46cc7-20fb-49fa-8357-925d31c9eeeb/0.m3u8
-#EXTINF:-1 tvg-id="20minutes.fr" tvg-logo="https://programme-tv.20minutes.fr/assets/channel-logos/20-minutes-tv.png" tvg-country="FR" tvg-language="french" group-title="news",20 Minutes TV HD
-https://live-20minutestv.digiteka.com/1961167769/tracks-v2a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="time2rlx.de" tvg-logo="https://.png" tvg-country="CH" tvg-language="DE" group-title="lifestyle",time2Rlx HD
 https://amg00735-amg00735c51-wedotv-eu-7283.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNfrench.cn" tvg-logo="https://static.epg.best/cn/CGTNfrench.cn.png" tvg-country="CN" tvg-language="french" group-title="news",CGTN français HD
