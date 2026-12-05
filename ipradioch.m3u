@@ -317,8 +317,8 @@ https://laradioplus.ice.infomaniak.ch/laradioplus-high.aac
 https://start-latina.ice.infomaniak.ch/start-latina-high.aac
 #EXTINF:-1 tvg-logo="http://www.radio74.org/p/imgs/logo-lifestyle-site.gif" group-title="radio" radio="true",Lifestyle 74
 https://radio74.ice.infomaniak.ch/radio74-high.mp3
-#EXTINF:-1 group-title="radio" radio="true",M RADIO
-https://mfm.ice.infomaniak.ch/mfm-128.mp3
+#EXTINF:-1 tvg-logo="https://mradio.fr/media/radio/thumb/176x176_691f1c6960dbb-mradio.webp" group-title="radio" radio="true",M Radio
+https://mradio-lyon.ice.infomaniak.ch/mradio-lyon.mp3
 #EXTINF:-1 group-title="radio" radio="true",Melody Radio vintage
 https://stream.rcs.revma.com/bsa1cyuup42vv
 #EXTINF:-1 tvg-logo="https://img.nrj.fr/L3zosrZkW7lmgFtxF9yG8USZq6c=/medias%2F2022%2F02%2F62150f1f4ce26_62150f240ef6d.svg" group-title="radio" radio="true",NOSTALGIE
