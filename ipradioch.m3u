@@ -550,7 +550,7 @@ https://energybern.ice.infomaniak.ch/energybern-high.mp3
 #EXTINF:-1 tvg-logo="https://sonata.swissmediacast.ch//upload/media/SMC_RADIO/0001/01/thumb_171_admin.png" group-title="radio" radio="true",Energy Basel
 https://energybasel.ice.infomaniak.ch/energybasel-high.mp3
 #EXTINF:-1 tvg-logo="https://swissgroove.ch/images/logo.svg" group-title="radio" radio="true",Swiss Groove
-https://www.swissgroove.ch/listen.php
+https://relay2.swissgroove.ch
 #EXTINF:-1 tvg-logo="https://radionumberone.it/wp-content/uploads/2021/03/cropped-2021_RN1-Logo.png" group-title="radio" radio="true",Radio Number One Italia
 https://rn1.fluidstream.eu/rn1.mp3
 #EXTINF:-1 tvg-logo="https://sonata.swissmediacast.ch//upload/media/SMC_RADIO/0001/01/thumb_195_admin.jpeg" group-title="radio" radio="true",Klassik radio
