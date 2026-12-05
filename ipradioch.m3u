@@ -578,7 +578,7 @@ https://stream.hoperadio.fr/hoperadio
 #EXTINF:-1 tvg-logo="https://kontrafunk.radio/media/yootheme/cache/19/logo_KF_vogel_quer_subline-197f64fc.png" group-title="radio" radio="true",KONTRAFUNK
 https://stream.kontrafunk.radio/listen/kontrafunk/radio.mp3
 #EXTINF:-1 tvg-logo="https://www.r102.ch/wp-content/uploads/2026/04/Screenshot_42.png" group-title="radio" radio="true",R102
-https://www.r102.ch/wp-content/uploads/2026/04/Screenshot_42.png
+https://nr11.newradio.it/proxy/davitale?mp=/stream
 #EXTINF:-1 tvg-logo="https://radioa1.ch/assets/optimized/9a9c630f36b3961b3005-192.webp" group-title="radio" radio="true",Radio A1 Aargau
 https://nr15.newradio.it/stream/9226
 #EXTINF:-1 tvg-logo="https://radiobollerwagen.de/typo3temp/assets/_processed_/2/b/csm_radio-bollerwagen_logo_a11c70b468.webp" group-title="radio" radio="true",Radio Bollerwagen
