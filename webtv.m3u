@@ -794,3 +794,9 @@ https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 https://freqsyndlin.redbull.com/1723/rbtv/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="AntikInfoTV.sk" tvg-logo="https://i.imgur.com/Q0qL60o.png" tvg-country="SK" tvg-language="slovak" group-title="news",Antik info tv
 https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="i24NEWSenglish.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="hebrew" group-title="news",i24NEWS hebrew
+https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="i24NEWSenglish.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="english" group-title="news",i24NEWS english
+https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="i24NEWSarabic.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="hebrew" group-title="news",i24NEWS arabic
+https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8
