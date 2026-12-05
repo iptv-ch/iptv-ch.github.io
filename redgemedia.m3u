@@ -283,7 +283,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="eurosport2.it" group-title="sport",Eurosport 2 it scrambled
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="rtl.de" group-title="generalist",RTL scrambled
+#EXTINF:-1 tvg-id="rtl.de" group-title="generalist",RTL deutsch scrambled
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="canalj.fr" group-title="generalist",canal J scrambled
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_j/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="cnn.uk" group-title="news",cnn international scrambled
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnn_international/live.livx/playlist.m3u8
