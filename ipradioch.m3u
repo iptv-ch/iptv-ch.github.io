@@ -607,3 +607,5 @@ https://stream.rcs.revma.com/1xq5rye54k0uv
 https://akkinifm-unicast2u.radioca.st/stream
 #EXTINF:-1 tvg-logo="https://images-platform.99static.com/Kj83KcvttokB8KBd2_71Xs75H4Q=/0x0:960x960/500x500/top/smart/99designs-contests-attachments/148/148711/attachment_148711338" group-title="radio" radio="true",Podkast.FM
 https://podkastfm.out.airtime.pro/podkastfm_b
+#EXTINF:-1 tvg-logo="https://www.fame95fm.com/wp-content/uploads/Fame-Logo-1.png" group-title="radio" radio="true",Fame95 FM
+https://rjrfame-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
