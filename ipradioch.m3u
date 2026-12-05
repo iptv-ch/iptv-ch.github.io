@@ -592,7 +592,7 @@ https://radiostar.ice.infomaniak.ch/radiostar-128.mp3
 #EXTINF:-1 tvg-logo="https://www.radiofrance.fr/pikapi/images/cbfde3c3-8213-45a6-ac89-b6a3b521025c/268x268" group-title="radio" radio="true",mon petit france inter
 https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter_hifi.m3u8
 #EXTINF:-1 tvg-logo="https://www.rtl.be/sites/all/themes/enacarbon_rtl/images/bel-rtl/bel-rtl_white.svg" group-title="radio" radio="true",belRTL!
-https://www.rtl.be/player/components/nowplaying/belrtl
+https://stream.rcs.revma.com/dsyaq78subpwv
 #EXTINF:-1 tvg-logo="https://static-oaos.rtbf.be/assets/png/logotype/dark/lapremiere.png" group-title="radio" radio="true",RTBF LaPremière
 https://redbeemedia.streamabc.net/redbm-lapremiere-aac-128-7561067
 #EXTINF:-1 tvg-logo="https://static-play2000.akamaized.net/live/2026/04/HD1Qwi0U3skNFtdYROxUqhuip22Szn7UEbShcl0U.png" group-title="radio" radio="true",INBLU2000
