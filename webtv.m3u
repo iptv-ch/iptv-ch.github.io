@@ -792,3 +792,5 @@ https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 #EXTINF:-1 tvg-id="https://www.redbull.tv/fr/epg" tvg-logo="https://res.cloudinary.com/hhhkasdw4/image/upload/f_svg/streaming-platform/smarttv/rbtv/logos/logo.svg" tvg-country="AT" tvg-language="english" group-title="sport",Red Bull TV
 https://freqsyndlin.redbull.com/1723/rbtv/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="AntikInfoTV.sk" tvg-logo="https://i.imgur.com/Q0qL60o.png" tvg-country="SK" tvg-language="slovak" group-title="news",Antik info tv
+https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
