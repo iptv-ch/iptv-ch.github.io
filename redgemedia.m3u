@@ -71,18 +71,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="daserste.de" group-title="generalist",Das Erste
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/das_erste/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="eurosport1.fr" group-title="sport",Eurosport 1 fr
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="eurosport2.fr" group-title="sport",Eurosport 2 fr
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="eurosport1.uk" group-title="sport",Eurosport 1 en
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="eurosport2.uk" group-title="sport",Eurosport 2 en
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="eurosport1.it" group-title="sport",Eurosport 1 it
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="eurosport2.it" group-title="sport",Eurosport 2 it
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="france2.fr" group-title="generalist",france tv 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="france3.fr" group-title="generalist",France tv 3
@@ -287,3 +275,15 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_festival/live.livx/playlis
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_emotion/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="cinefamily.fr" group-title="movie",CINE family scrambled
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_family/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="eurosport1.fr" group-title="sport",Eurosport 1 fr scrambled
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="eurosport2.fr" group-title="sport",Eurosport 2 fr scrambled
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="eurosport1.uk" group-title="sport",Eurosport 1 en scrambled
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="eurosport2.uk" group-title="sport",Eurosport 2 en scrambled
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="eurosport1.it" group-title="sport",Eurosport 1 it scrambled
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="eurosport2.it" group-title="sport",Eurosport 2 it scrambled
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
