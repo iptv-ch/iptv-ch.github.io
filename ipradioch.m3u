@@ -527,7 +527,7 @@ https://st8.hotradio.fr/34
 https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/adaptive_192/chunklist_ao.m3u8
 #EXTINF:-1 group-title="radio" radio="true",STUDiO STAR feel the music
 https://nr5.newradio.it/proxy/madresti?mp=/stream
-#EXTINF:-1 group-title="radio" radio="true",radio france international
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/RFI_logo_2013.svg/120px-RFI_logo_2013.svg.png" group-title="radio" radio="true",rfi radio france international
 https://rfimonde64k.ice.infomaniak.ch/rfimonde-64.mp3
 #EXTINF:-1 tvg-logo="https://www.radiosouvenir.com/logo.jpg" group-title="radio" radio="true",radiosouvenir.com
 https://radio12.pro-fhi.net/live/RadioSouvenir.com
