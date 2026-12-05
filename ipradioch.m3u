@@ -609,3 +609,5 @@ https://akkinifm-unicast2u.radioca.st/stream
 https://podkastfm.out.airtime.pro/podkastfm_b
 #EXTINF:-1 tvg-logo="https://www.fame95fm.com/wp-content/uploads/Fame-Logo-1.png" group-title="radio" radio="true",Fame95 FM
 https://rjrfame-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
+#EXTINF:-1 tvg-logo="https://i0.wp.com/ktfm-radio.ch/wp-content/uploads/2020/02/Plan-de-travail-45.png" group-title="radio" radio="true",KTFM Geneva
+https://ktfm.ice.infomaniak.ch/ktfm-high.mp3
