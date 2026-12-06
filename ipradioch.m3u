@@ -196,7 +196,7 @@ https://radiotop.ice.infomaniak.ch/radiotop96.aac
 #EXTINF:-1 tvg-logo="https://sonata.swissmediacast.ch//upload/media/SMC_RADIO/0001/01/thumb_201_admin.jpeg" group-title="radio" radio="true",Virgin Radio CH de
 https://stream.streambase.ch/vrock/aac-64
 #EXTINF:-1 tvg-logo="https://www.virageradio.com/media/option/thumb/234x136_logo-virage.webp" group-title="radio" radio="true",Virage Radio
-https://virageradio.ice.infomaniak.ch/virageradiopremiumweb-320.mp3
+https://virageradio.ice.infomaniak.ch/virageradio-128.mp3
 #EXTINF:-1 tvg-logo="https://back2noize.com/wp-content/uploads/2019/08/back2noize-logo-round-300x300.jpg" group-title="radio" radio="true",Back2Noize
 https://securestreams4.autopo.st:1558/Back2Noize
 #EXTINF:-1 tvg-logo="https://image.radioking.io/radios/81865/cover/custom/5e11ab7a-2a36-4064-b703-d8d123f119b6.png" group-title="radio" radio="true",RedLine Radio
@@ -210,7 +210,7 @@ https://nl.digitalrm.pt:8106/stream
 #EXTINF:-1 tvg-logo="https://ams3.digitaloceanspaces.com/digris-website/media/_s/program/logo/CAR_Display_Logo_-_aurora_dick-c3ce5b1adfc12484.png" group-title="radio" radio="true",albradio
 https://ec6.yesstreaming.net:1800/stream
 #EXTINF:-1 tvg-logo="https://www.soutalkhaleej.fm/wp-content/uploads/2024/11/logo.png" group-title="radio" radio="true",Sout Al Khaleej
-https://live.kwikmotion.com/qmcslkrradiolive/slkrradio/chunks.m3u8
+https://www.digris.ch/stream/a1a2da3d-09ea-4794-9f40-2cda24ad7a31
 #EXTINF:-1 tvg-logo="https://romandiemedias.ch/wp-content/themes/romandie-media/img/radios/radiobus.png" group-title="radio" radio="true",radiobus.fm
 https://radiobus.ice.infomaniak.ch/radiobus-128.aac
 #EXTINF:-1 tvg-logo="https://radio-ch.com/wp-content/uploads/2024/03/Thaalam-Media-330x330.jpg" group-title="radio" radio="true",Thaalam Radio
@@ -224,7 +224,7 @@ https://play.radioking.io/radio-du-bord-de-l-eau/223426
 #EXTINF:-1 tvg-logo="https://www.rcmradio.ch/upload/design/6a9604aa0283d8.01566102.jpeg" group-title="radio" radio="true",Radio Crans-Montana RCM
 https://play.radioking.io/rcmlaradio
 #EXTINF:-1 tvg-logo="https://ams3.digitaloceanspaces.com/digris-website/media/_s/program/logo/dab_logo_neu_high_res_720-238f785ac0ecf8de.jpg" group-title="radio" radio="true",GDS.FM
-https://gdsfm.out.airtime.pro/gdsfm_a
+https://live.gds.fm/main.mp3
 #EXTINF:-1 tvg-logo="https://www.radio-luzern.ch/logo.svg" group-title="radio" radio="true",Radio Luzern
 https://edge17.streamonkey.net/radioluzern-live/stream/mp3
 #EXTINF:-1 tvg-logo="https://images.squarespace-cdn.com/content/v1/6601e7360322314630b491e2/2ee83d3c-b478-471e-9de1-7d5bda7baf52/radiologisch-dunkelblau-rgb.png" group-title="radio" radio="true",radiologisch.ch
@@ -266,7 +266,7 @@ https://energyzuerich.ice.infomaniak.ch/energyzuerich-high.mp3
 #EXTINF:-1 group-title="radio" radio="true",BBlack Radio
 https://stunnel1.cyber-streaming.com:9162/stream
 #EXTINF:-1 tvg-logo="https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/adofm/images/logo_Q0kqQ1xYDA.png" group-title="radio" radio="true",ADO
-https://start-adofm.ice.infomaniak.ch/start-adofm-high.aac
+https://start-adofm.ice.infomaniak.ch/start-adofm-high.mp3
 #EXTINF:-1 tvg-logo="https://www.airzen.fr/api/media/resize/?f=Logo-AirZenRadio.webp&w=112&v=1" group-title="radio" radio="true",airzen
 https://stream.rcs.revma.com/pr5cwsxhr18uv
 #EXTINF:-1 tvg-logo="https://www.bfmtv.com/assets/v28/images/BFM-Business.21020ec381862c17f169a2b18eed91a5.svg" group-title="radio" radio="true",BFM Business
@@ -287,19 +287,19 @@ https://europe2.lmn.fm/europe2-live/playlist.m3u8
 https://fcradioluisandre.ice.infomaniak.ch/fcradiodab.mp3
 #EXTINF:-1 tvg-logo="https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/radiofg/images/logo_J1uBFLTl35.png" group-title="radio" radio="true",FG. DJ RADIO
 https://stream.rcs.revma.com/wknqhm4yuchvv
-#EXTINF:-1 group-title="radio" radio="true",FRANCE INTER
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/France_Inter_logo_2021.svg/120px-France_Inter_logo_2021.svg.png" group-title="radio" radio="true",FRANCE INTER
 https://icecast.radiofrance.fr/franceinter-hifi.aac
-#EXTINF:-1 group-title="radio" radio="true",FRANCE INFO
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Franceinfo.svg/250px-Franceinfo.svg.png" group-title="radio" radio="true",franceinfo:
 https://icecast.radiofrance.fr/franceinfo-hifi.aac
-#EXTINF:-1 group-title="radio" radio="true",ICI PAYS SAVOIE
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Logo_ICI_par_France_Bleu_et_France_3.svg/120px-Logo_ICI_par_France_Bleu_et_France_3.svg.png" group-title="radio" radio="true",ICI PAYS SAVOIE
 https://direct.radiofrance.fr/live/fbpaysdesavoie-midfi.mp3
-#EXTINF:-1 group-title="radio" radio="true",FRANCE CULTURE
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/France_Culture_logo_2021.svg/120px-France_Culture_logo_2021.svg.png" group-title="radio" radio="true",FRANCE CULTURE
 https://icecast.radiofrance.fr/franceculture-hifi.aac
-#EXTINF:-1 group-title="radio" radio="true",FRANCE MUSIQUE
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/France_Musique_logo_2021.svg/120px-France_Musique_logo_2021.svg.png" group-title="radio" radio="true",FRANCE MUSIQUE
 https://icecast.radiofrance.fr/francemusique-hifi.aac
-#EXTINF:-1 group-title="radio" radio="true",FIP
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/FIP_logo_2021.svg/120px-FIP_logo_2021.svg.png" group-title="radio" radio="true",FIP
 https://icecast.radiofrance.fr/fip-hifi.aac
-#EXTINF:-1 group-title="radio" radio="true",Mouv Radio Musique Rap & Hip Hop Nation
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/f/ff/Logo_de_Mouv%27_2021.svg/250px-Logo_de_Mouv%27_2021.svg.png" group-title="radio" radio="true",Mouv
 https://icecast.radiofrance.fr/mouv-hifi.aac
 #EXTINF:-1 tvg-logo="https://radiofuego.fr/_image?href=%2F_astro%2Flogo_radiofuego.bYfbVYJd.png&w=120&h=60&f=webp" group-title="radio" radio="true",FUEGO
 https://stream.rcs.revma.com/myzzee8kwccwv
@@ -339,7 +339,7 @@ https://str0.creacast.com/pharefm
 https://playlist.ice.infomaniak.ch/playlist-192.mp3
 #EXTINF:-1 tvg-logo="https://www.pleinair.net/images/jch-optimize/ng/images_logo-pared.webp" group-title="radio" radio="true",PLEIN AIR
 https://stream-1.pleinair.net:8443/dr_pontarlier.mp3
-#EXTINF:-1 group-title="radio" radio="true",RADIO CLASSIQUE
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Radio_Classique_logo_2014.png/250px-Radio_Classique_logo_2014.png" group-title="radio" radio="true",RADIO CLASSIQUE
 https://radioclassique.ice.infomaniak.ch/radioclassique-high.aac
 #EXTINF:-1 group-title="radio" radio="true",RADIO MONT-BLANC
 https://radiomontblanc1.ice.infomaniak.ch/radiomontblanc1-128.mp3
@@ -367,8 +367,8 @@ https://icecast.skyrock.net/s/klassiks_aac_128k
 https://live.sudradio.fr/sudradio
 #EXTINF:-1 group-title="radio" radio="true",TSF Jazz
 https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3
-#EXTINF:-1 group-title="radio" radio="true",VIRGIN RADIO
-https://virginradio.ice.infomaniak.ch/virgin-radio.aac
+#EXTINF:-1 group-title="radio" radio="true",VIRGIN RADIO France
+https://virginradio.ice.infomaniak.ch/virgin-radio.mp3
 #EXTINF:-1 group-title="radio" radio="true",Autoroute INFO Rhône-Alpes
 https://media.autorouteinfo.fr/direct_sud.mp3
 #EXTINF:-1 group-title="radio" radio="true",CINEMUSIC
@@ -435,7 +435,7 @@ https://radio3.pro-fhi.net/radio/9025/stream.mp3
 https://ecoute.banquisefm.com/listen.mp3
 #EXTINF:-1 group-title="radio" radio="true",h2o lac d'Annecy
 https://stream.radiotools.fr:8443/h2o-lac-hd.mp3
-#EXTINF:-1 group-title="radio" radio="true",Soleil FM Pays d'Arles
+#EXTINF:-1 group-title="radio" radio="true",Soleil FM
 https://stunnel1.cyber-streaming.com:9120/
 #EXTINF:-1 tvg-logo="https://www.transatfm.com/index_html_files/155@2x.png" group-title="radio" radio="true",Transat FM
 https://transatfm.ice.infomaniak.ch/transatfm-128.aac
@@ -459,7 +459,7 @@ https://alpes1gap.ice.infomaniak.ch/alpes1gap-high.mp3
 https://alouette.ice.infomaniak.ch/alouette-high.mp3
 #EXTINF:-1 group-title="radio" radio="true",Beaub'FM
 https://beaubfm2.ice.infomaniak.ch/beaubfm2-96.mp3
-#EXTINF:-1 group-title="radio" radio="true",Clash FM
+#EXTINF:-1 tvg-logo="group-title="radio" radio="true",Clash FM
 https://clashfm.ice.infomaniak.ch/clashfm-128.aac
 #EXTINF:-1 group-title="radio" radio="true",Clin d'Oeil FM 106.1
 https://clindoeilfm1061.ice.infomaniak.ch/clindoeilfm1061-128.mp3
@@ -477,8 +477,8 @@ https://planetefm.ice.infomaniak.ch/planetefm-128.mp3
 https://pleincoeur.ice.infomaniak.ch/pleincoeur-128.mp3
 #EXTINF:-1 group-title="radio" radio="true",Radio 6 Calais
 https://radio6-calais.ice.infomaniak.ch/radio6-calais-128.mp3
-#EXTINF:-1 group-title="radio" radio="true",Radio Alpine Meilleure
-https://ramradiolibre.ice.infomaniak.ch/ramradiolibre-96.mp3
+#EXTINF:-1 tvg-logo="https://ram05.fr/wp-content/uploads/2021/05/ram05-logo_simple__blanc-PETIT.jpg" group-title="radio" radio="true",Radio Alpine Meilleure ram05
+https://ramradiolibre.radiohls.infomaniak.com/ramradiolibre/index-96.m3u8
 #EXTINF:-1 group-title="radio" radio="true",Radio Cristal
 https://stream.inovacast.net:58888/stream
 #EXTINF:-1 group-title="radio" radio="true",Radio Espace
@@ -502,23 +502,15 @@ https://maxxima.mine.nu/lemixx
 #EXTINF:-1 group-title="radio" radio="true",Max Radio
 https://maxfm.ice.infomaniak.ch/maxfm-grenoble-64.aac
 #EXTINF:-1 group-title="radio" radio="true",NETRADIO
-https://c22.radioboss.fm:8847/stream
+https://listen.adtonos.com/netradio-2
 #EXTINF:-1 group-title="radio" radio="true",BBC one radio
 https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d96000.norewind.m3u8
 #EXTINF:-1 tvg-logo="https://news.sky.com/resources/sky-news-logo.svg?v=1" group-title="radio" radio="true",sky news radio
 https://video.news.sky.com/snr/news/snrnews.mp3
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s310252/images/logod.png?t=639258597290000000" group-title="radio" radio="true",GBNews radio
 https://listen-gbnews.sharp-stream.com/gbnews.mp3
-#EXTINF:-1 group-title="radio" radio="true",DELUXE MUSIC
-https://audiostreams.deluxemusic.tv/music/mp3-192/audiostreams.deluxemusic.tv/play.m3u
-#EXTINF:-1 group-title="radio" radio="true",DELUXE 2000
-https://audiostreams.deluxemusic.tv/2000/mp3-192/audiostreams.deluxemusic.tv/play.m3u
-#EXTINF:-1 group-title="radio" radio="true",DELUXE EASY
-https://audiostreams.deluxemusic.tv/easy/mp3-192/audiostreams.deluxemusic.tv/play.m3u
-#EXTINF:-1 group-title="radio" radio="true",DELUXE music lounge
-https://audiostreams.deluxemusic.tv/lounge/mp3-192/audiostreams.deluxemusic.tv/play.m3u
-#EXTINF:-1 group-title="radio" radio="true",FMR Rumilly
-https://www.radiofmr.com/listen.m3u
+#EXTINF:-1 tvg-logo="https://www.radiofmr.com/wp-content/themes/radiofmr/img/logo_2018_bleu.png" group-title="radio" radio="true",radio FMR Rumilly
+http://www.radiofmr.com/listen.m3u
 #EXTINF:-1 group-title="radio" radio="true",H20 la radio du lac d'Annecy
 https://stream.radiotools.fr:8443/h2o-annecy-hd.mp3
 #EXTINF:-1 group-title="radio" radio="true",HOT RADIO
