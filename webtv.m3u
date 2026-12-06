@@ -796,3 +796,5 @@ https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="i24NEWSarabic.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="hebrew" group-title="news",i24NEWS arabic
 https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="cbsnews.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/CBS_News_2020_%28Stacked_II%29.svg/250px-CBS_News_2020_%28Stacked_II%29.svg.png" tvg-country="US" tvg-language="english" group-title="news",CBS NEWS
+https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
