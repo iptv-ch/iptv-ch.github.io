@@ -645,8 +645,6 @@ https://b0530716d58747539cefbb49fbcf833c.mediatailor.us-west-2.amazonaws.com/v1/
 https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/index.m3u8
 #EXTINF:-1 tvg-id="RTL.lu" tvg-logo="https://static.epg.best/lu/RTL.bj.png" tvg-country="LU" tvg-language="Lëtzebuergesch" group-title="generalist",RTL Luxembourg HD
 https://stream.rtl.lu/data/live/tele/channel1/720p.m3u8
-#EXTINF:-1 tvg-id="TRTWORLD.TR" tvg-logo="https://static.epg.best/tr/trtworld.tr.png" tvg-country="TR" tvg-language="english" group-title="news",TRT WORLD HD
-https://tv-trtworld.medya.trt.com.tr/master_720.m3u8
 #EXTREM #EXTINF:-1 tvg-id="automotorsport.de" tvg-logo="https://static.epg.best/de/automotorsport.de.png" tvg-country="DE" tvg-language="german" group-title="news",AUTO MOTOR SPORT DE HD
 #EXTREM https://tvplus-cdn.www.funke.video/5DF64831-00F8-4FF9-A87E-BC875CD3049E/asset/94b463b9-a7bc-3661-84ed-78f570aed993/d/manifest.m3u8
 #EXTINF:-1 tvg-id="1plus1news.ua" tvg-logo="https://static.epg.best/ua/1plus1.ua.png" tvg-country="UA" tvg-language="Ukrainian" group-title="news",1+1 NEWS Ukrain
@@ -806,7 +804,7 @@ https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTTurk.tr@SD" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17776814_0-0-267-174.png" tvg-country="TR" tvg-language="turk" group-title="generalist",TRT TURK
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTWorld.tr@SD" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17776804_0-0-310-173.png" tvg-country="TR" tvg-language="turk" group-title="news",TRT WORLD
+#EXTINF:-1 tvg-id="TRTWorld.tr@SD" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17776804_0-0-310-173.png" tvg-country="TR" tvg-language="english" group-title="news",TRT WORLD
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTGenc.tr@SD" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543-0-0-720-405.png" tvg-country="TR" tvg-language="turk" group-title="lifestyle",TRT Genç
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
