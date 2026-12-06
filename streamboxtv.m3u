@@ -59,6 +59,8 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/35.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/36.m3u8
 #EXTINF:-1,france 5
 http://tv.streambox.fr/live/testlivestream/testlivestream/37.m3u8
+#EXTINF:-1,EUROSPORT 1
+http://tv.streambox.fr/live/testlivestream/testlivestream/40.m3u8
 #EXTINF:-1,CANAL+
 http://tv.streambox.fr/live/testlivestream/testlivestream/41.m3u8
 #EXTINF:-1,CANAL+ CINEMA
@@ -83,6 +85,8 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/50.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/51.m3u8
 #EXTINF:-1,LCI
 http://tv.streambox.fr/live/testlivestream/testlivestream/52.m3u8
+#EXTINF:-1,?
+http://tv.streambox.fr/live/testlivestream/testlivestream/53.m3u8
 #EXTINF:-1,CNEWS
 http://tv.streambox.fr/live/testlivestream/testlivestream/54.m3u8
 #EXTINF:-1,EUROSPORT 1
