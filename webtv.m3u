@@ -798,3 +798,9 @@ https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="cbsnews.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/CBS_News_2020_%28Stacked_II%29.svg/250px-CBS_News_2020_%28Stacked_II%29.svg.png" tvg-country="US" tvg-language="english" group-title="news",CBS NEWS
 https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
+#EXTINF:-1 tvg-id="TRTHaber.tr@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/TGRT_Haber_logosu.png/500px-TGRT_Haber_logosu.png" tvg-country="TR" tvg-language="turk" group-title="news",TRT HABER
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTMusik.tr@SD" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17776810_0-0-287-174.png" tvg-country="TR" tvg-language="turk" group-title="music",TRT MÜZIK
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTKurdi.tr@SD" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17776820_0-0-288-174.png" tvg-country="TR" tvg-language="kurdish" group-title="generalist",TRT KURDÎ
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
