@@ -97,7 +97,7 @@ https://stream.srg-ssr.ch/srgssr/rsc_fr/aac/96
 https://stream.srg-ssr.ch/srgssr/rsj/aac/96
 #EXTINF:-1 tvg-logo="https://www.srgssr.ch/fileadmin/dam/images/logos/springboard/radio-swiss-pop.png" group-title="radio" radio="true",Swiss Pop
 https://stream.srg-ssr.ch/srgssr/rsp/aac/96
-#EXTINF:-1 tvg-logo="https://radioticino.com/wp-content/uploads/2022/11/rftlogosmall.png" group-title="radio" radio="true",Ticino
+#EXTINF:-1 tvg-logo="https://radioticino.com/wp-content/uploads/2022/11/rftlogosmall.png" group-title="radio" radio="true",Rft Ticino
 https://streaming.smartradio.ch:8502/stream
 #EXTINF:-1 tvg-logo="https://www.radioitalia.it/images/player_radioitalia_live.jpg" group-title="radio" radio="true",Radio Italia
 https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8
@@ -601,3 +601,5 @@ https://podkastfm.out.airtime.pro/podkastfm_b
 https://rjrfame-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
 #EXTINF:-1 tvg-logo="https://i0.wp.com/ktfm-radio.ch/wp-content/uploads/2020/02/Plan-de-travail-45.png" group-title="radio" radio="true",KTFM Geneva
 https://ktfm.ice.infomaniak.ch/ktfm-high.mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/logos/station-rock-antenne/station.svg" group-title="radio" radio="true",ROCK ANTENNE
+https://stream.rockantenne.de/rockantenne/stream/mp3
