@@ -605,3 +605,5 @@ https://ktfm.ice.infomaniak.ch/ktfm-high.mp3
 https://stream.rockantenne.de/rockantenne/stream/mp3
 #EXTINF:-1 tvg-logo="https://www.megazap.fr/photo/art/default/8642721-13633489.jpg" group-title="radio" radio="true",Kréol FM
 https://kreolfm.ice.infomaniak.ch/kreolfm-96.aac
+#EXTINF:-1 tvg-logo="https://radio3s.org/tmp/images/default.png" group-title="radio" radio="true",Radio 3S SolarSoundSystem
+https://radio.solarsoundsystem.org/listen/radio3s/radio.mp3
