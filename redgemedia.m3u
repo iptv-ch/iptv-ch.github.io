@@ -169,6 +169,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="syfy.fr" group-title="movie",SciFi
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyNews.uk" group-title="news",sky news
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sky_news/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="t18.fr" group-title="generalist",T18
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="teva.fr" group-title="lifestyle",téva
