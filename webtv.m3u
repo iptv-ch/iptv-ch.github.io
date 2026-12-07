@@ -215,7 +215,7 @@ https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3
 https://viamotionhsi.netplus.ch/live/eds/comedycentral/browser-HLS8/comedycentral.m3u8
 #EXTINF:-1 tvg-id="nickelodeon.de@SD" tvg-logo="https://picserve.netplus.ch/channels/comedycentralnick.png" tvg-country="DE" tvg-language="german" group-title="lifestyle",nickelodeon D
 https://viamotionhsi.netplus.ch/live/eds/comedycentralnick/browser-HLS8/comedycentralnick.m3u8
-#EXTINF:-1 tvg-id="disneychannel.de@SD" tvg-logo="https://picserve.netplus.ch/channels/disneychannelde.png" tvg-country="DE" tvg-language="german" group-title="cartoons",Disney Channel D
+#EXTINF:-1 tvg-id="disneykids.de@SD" tvg-logo="https://lumiere-a.akamaihd.net/v1/images/disneytv_logo_5979bda9.png" tvg-country="DE" tvg-language="german" group-title="cartoon",Disney tv
 https://viamotionhsi.netplus.ch/live/eds/disneychannelde/browser-HLS8/disneychannelde.m3u8
 #EXTINF:-1 tvg-id="ric.ch" tvg-logo="https://picserve.netplus.ch/channels/ric.png" tvg-country="DE" tvg-language="german" group-title="cartoons",RiC D
 https://viamotionhsi.netplus.ch/live/eds/ric/browser-HLS8/ric.m3u8
