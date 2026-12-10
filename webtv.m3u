@@ -811,6 +811,6 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTAvaz.tr@SD" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/avaz-logo-live-cms-21241277-0-0-290-173.png" tvg-country="TR" tvg-language="turk" group-title="lifestyle",TRT AVAZ
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="worldoffreesports" tvg-logo="https://worldoffreesports-tv.de/wp-json/program/v1/image/WOFS_10684362_12341134.jpg" tvg-country="DE" tvg-language="german" group-title="sport",World of Free Sports
-https://amg01866-amg01866c6-amgplt0201.playout.now3.amagi.tv/720p-de/index.m3u8
+https://amg01866-amg01866c6-amgplt0201.playout.now3.amagi.tv/1080p-de/index.m3u8
 #EXTINF:-1 tvg-id="padel-time.tv" tvg-logo="https://padel-time.tv/brand/padeltime-mark.webp" tvg-country="NL" tvg-language="english" group-title="sport",Padel-time.tv
 https://padel-time.tv/hls/stream.m3u8
