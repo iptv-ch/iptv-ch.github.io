@@ -409,7 +409,7 @@ https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/
 #EXTINF:-1 tvg-id="" tvg-logo="https://picserve.netplus.ch/channels/fast_nauticalchannel.png" tvg-country="UK" tvg-language="english" group-title="sport",Nautical Channel HD
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nautical/live.livx/playlist.m3u8
 https://streams2.sofast.tv/vglive-sk-231198/index.m3u8
-#EXTINF:-1 tvg-id="automotiontv.com" tvg-logo="https://picserve.netplus.ch/channels/automotion.png" tvg-country="UK" tvg-language="english" group-title="lifestyle",AUTOMOTION FHD
+#EXTINF:-1 tvg-id="automotiontv.com" tvg-logo="https://picserve.netplus.ch/channels/fast_automotions.png" tvg-country="UK" tvg-language="english" group-title="lifestyle",AUTOMOTION FHD
 https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e00855a9-5ea6-44da-a1d2-ec86f3cc29bb/5895133d-1e54-4165-9a38-20aa207ff391/1.m3u8
 #EXTINF:-1 tvg-id="adn.com" tvg-logo="https://picserve.netplus.ch/channels/fast_adn.png" tvg-country="FR" tvg-language="french" group-title="cartoons",ADN Animation Digital Network HD
 https://mtd-adn-netgem.otteravision.com/mtd/adn/adn_720p_high.m3u8
@@ -563,7 +563,7 @@ https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8?FLID=1
 https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
 #EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-name="More Than Sports TV" tvg-logo="https://i.postimg.cc/L5DYvxw9/morethansportstv.png" group-title="sport",More Than Sports TV HD
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1 tvg-id="tagesschau24.de" tvg-name="tagesschau24" tvg-logo="https://i.postimg.cc/kXTbWx1v/tagesschau24.png" tvg-country="CH" group-title="news",tagesschau24 HD
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-name="https://admin.senderinfo.de/images/OaVb3t.png" tvg-country="CH" group-title="news",tagesschau24 HD
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="LGFPOP.tv" tvg-logo="https://lgfmedias.com/logos/pop-mono.svg" tvg-country="GN" tvg-language="french" group-title="generalist",LGF Pop HD
 https://kalactv.vedge.infomaniak.com/livecast/ik:kalactv/manifest.m3u8
@@ -593,7 +593,7 @@ https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning
 https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Totalmusic2000s.uk" tvg-logo="https://static.elektamedia.com/ch/tmc_00s.png" tvg-country="UK" group-title="music",Totalmusic 2000s
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="DW.de@english" tvg-logo=" tvg-country="DE" tvg-language="english" group-title="news",DW english
+#EXTINF:-1 tvg-id="DW.de@english" tvg-logo="https://admin.senderinfo.de/images/960pGD.png" tvg-country="DE" tvg-language="english" group-title="news",DW english
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1 tvg-id="arte.de" tvg-logo="https://api-cdn.arte.tv/img/v2/image/EJNxrqJoyTicNtX7uuZTTC/1920x1080" tvg-country="DE" tvg-language="german" group-title="generalist",arte d HD
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
@@ -635,7 +635,7 @@ https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="reuterstv.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/09/Reuters_TV_logo.png" tvg-country="UK" tvg-language="english" group-title="news",Reuters TV HD
 https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
-#EXTINF:-1 tvg-id="france24.uk" tvg-logo="https://static.epg.best/uk/france24.uk.png" tvg-country="FR" tvg-language="english" group-title="news",France24 english HD
+#EXTINF:-1 tvg-id="france24.uk" tvg-logo="https://admin.senderinfo.de/images/XE8GYP.png" tvg-country="FR" tvg-language="english" group-title="news",France24 english HD
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
 #EXTINF:-1 tvg-name="Rugby Zone" tvg-logo="https://picserve.netplus.ch/channels/fast_rugbyzone.png" tvg-country="GB" tvg-language="english" group-title="sport",Rugby Zone
 https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/3d98c73d-ddae-4260-a640-e2e443a0b6ce/27173802-f7ef-4e18-ab7e-f4c2e3da9326/2.m3u8
@@ -651,7 +651,7 @@ https://stream.rtl.lu/data/live/tele/channel1/720p.m3u8
 https://1936287162.rsc.cdn77.org/hls/54jCArWE/stream.m3u8
 #EXTINF:-1 tvg-id="funbox.uk" tvg-logo="https://static.epg.best/de/funbox.uk.png" tvg-country="UK" tvg-language="english" group-title="sport",FAST & FUNBOX HD
 https://dash4.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="euronews.de" tvg-logo="https://static.epg.best/de/euronews.de.png" tvg-country="DE" tvg-language="german" group-title="news",euronews. de HD
+#EXTINF:-1 tvg-id="euronews.de" tvg-logo="https://admin.senderinfo.de/images/1b5Gi8.png" tvg-country="DE" tvg-language="german" group-title="news",euronews. de HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
 #EXTINF:-1 tvg-id="CH700006GD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH700006GD_20260622T063136SQUARE.png" tvg-country="FR" tvg-language="french" group-title="documentary",Brut.
 https://jmp2.uk/stvp-CH700006GD
