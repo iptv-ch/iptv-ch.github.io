@@ -91,7 +91,7 @@ https://stream.srg-ssr.ch/srgssr/srfmw/aac/96
 https://stream.srg-ssr.ch/srgssr/srfvirus/aac/96
 #EXTINF:-1 tvg-logo="https://www.srgssr.ch/fileadmin/dam/images/logos/springboard/radio-swiss-classic.png" group-title="radio" radio="true",Swiss Classic de
 https://stream.srg-ssr.ch/srgssr/rsc_de/aac/96
-#EXTINF:-1 tvg-logo=" group-title="radio" radio="true",Swiss Classique fr
+#EXTINF:-1 tvg-logo="https://www.srgssr.ch/fileadmin/dam/images/logos/springboard/radio-swiss-classic.png" group-title="radio" radio="true",Swiss Classique fr
 https://stream.srg-ssr.ch/srgssr/rsc_fr/aac/96
 #EXTINF:-1 tvg-logo="https://www.srgssr.ch/fileadmin/dam/images/logos/springboard/radio-swiss-jazz.png" group-title="radio" radio="true",Swiss Jazz
 https://stream.srg-ssr.ch/srgssr/rsj/aac/96
