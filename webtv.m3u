@@ -611,13 +611,13 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/stingray_classica/live.livx/pla
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="TRACE Brasil HD" tvg-logo="https://static.epg.best/br/tracebrasil.br.png" tvg-country="BR" language="portuguese" group-title="music",TRACE BRASIL HD
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
-#EXTINF:-1 tvg-name="BBC Earth HD" tvg-logo="https://static.epg.best/uk/bbcearth.uk.png" tvg-country="GB" group-title="documentary",BBC Earth HD
+#EXTINF:-1 tvg-name="BBC Earth HD" tvg-logo="https://pbs.twimg.com/profile_images/2029135026709749760/N1Hw5eEr.jpg" tvg-country="GB" group-title="documentary",BBC Earth HD
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 #EXTINF:-1 tvg-name="GBNews HD" tvg-logo="https://static.epg.best/gb/gbnews.gb.png" tvg-country="GB" tvg-language="english" group-title="news",GB News HD
 https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
 #EXTINF:-1 tvg-name="ICI Télé HD" tvg-logo="https://static.epg.best/ca/icitele.ca.png" tvg-country="CA" tvg-language="french" group-title="generalist",ICI RDI Télé - Radio Canada HD
 https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
-#EXTINF:-1 tvg-name="N24Doku.de" tvg-logo="https://static.epg.best/de/N24Doku.de.png" tvg-country="DE" tvg-language="german" group-title="documentary",N24 Doku HD
+#EXTINF:-1 tvg-name="N24Doku.de" tvg-logo="https://admin.senderinfo.de/images/srIkUz.png" tvg-country="DE" tvg-language="german" group-title="documentary",N24 Doku HD
 https://w-n24doku2weltcms.akamaized.net/hls/live/2106400/N24Doku-SES/master.m3u8
 #EXTINF:-1 tvg-name="BildTV.de@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Bild_%28Fernsehsender%29_logo.svg/500px-Bild_%28Fernsehsender%29_logo.svg.png" tvg-country="DE" tvg-language="german" group-title="news",Bild TV HD
 https://bild.personalstream.tv/v1/master.m3u8
@@ -665,13 +665,13 @@ https://d2jkw86a67nj1h.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da
 https://d2d70kuzq4qhmm.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nwqkjgrx3umyk/726c5407-75a8-4485-909e-c1d4d05c6754/1.m3u8
 #EXTINF:-1 tvg-id="discovery.it" tvg-logo="https://admin.senderinfo.de/images/HeLTXW.png" tvg-country="IT" tvg-language="italia" group-title="generalist",DISCOVERY IT
 https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="giallo.it" tvg-logo="https://static.epg.best/it/giallo.it.png" tvg-country="IT" tvg-language="italia" group-title="generalist",Giallo IT
+#EXTINF:-1 tvg-id="giallo.it" tvg-logo="https://admin.senderinfo.de/images/lo9ABk.png" tvg-country="IT" tvg-language="italia" group-title="generalist",Giallo IT
 https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="realtime.it" tvg-logo="https://static.epg.best/it/realtime.it.png" tvg-country="IT" tvg-language="italia" group-title="generalist",Real Time IT HD
+#EXTINF:-1 tvg-id="realtime.it" tvg-logo="https://admin.senderinfo.de/images/EdDfSY.png" tvg-country="IT" tvg-language="italia" group-title="generalist",Real Time IT HD
 https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="hgtv.it" tvg-logo="https://static.epg.best/it/hgtv.it.png" tvg-country="IT" tvg-language="italia" group-title="lifestyle",HGTV HD
+#EXTINF:-1 tvg-id="hgtv.it" tvg-logo="https://admin.senderinfo.de/images/ghzTWe.png" tvg-country="IT" tvg-language="italia" group-title="lifestyle",HGTV HD
 https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="rtl1025.it" tvg-logo="https://static.epg.best/it/rtl1025.it.png" tvg-country="IT" tvg-language="italia" group-title="music",RTL102.5 HD
+#EXTINF:-1 tvg-id="rtl1025.it" tvg-logo="https://pbs.twimg.com/profile_images/1430098129702080512/nFxExVNB_400x400.jpg" tvg-country="IT" tvg-language="italia" group-title="music",RTL102.5 HD
 https://pb-xr8iccrw35yso.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-xr8iccrw35yso/4baf5509-b693-48bc-8e22-12496209477d/1.m3u8
 #EXTINF:-1 tvg-id="euronews.it" tvg-logo="https://admin.senderinfo.de/images/9dy1XT.png" tvg-country="IT" tvg-language="italia" group-title="news",euronews. it HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
@@ -679,15 +679,15 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/126101/126101_264_live.m3u8
 #EXTINF:-1 tvg-id="classcnbc.it" tvg-logo="https://classcnbc.it/" tvg-country="IT" tvg-language="italia" group-title="news",Class CNBC IT HD
 https://d1t2v0gs1xcf0l.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y3ddf6plueqkw/d1f46cc7-20fb-49fa-8357-925d31c9eeeb/0.m3u8
-#EXTINF:-1 tvg-id="time2rlx.de" tvg-logo="https://.png" tvg-country="CH" tvg-language="DE" group-title="lifestyle",time2Rlx HD
+#EXTINF:-1 tvg-id="Time2rlx.ch" tvg-logo="https://i.imgur.com/WYuW9I5.png" tvg-country="CH" tvg-language="EN" group-title="lifestyle",time2Rlx HD
 https://amg00735-amg00735c51-wedotv-eu-7283.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNfrench.cn" tvg-logo="https://static.epg.best/cn/CGTNfrench.cn.png" tvg-country="CN" tvg-language="french" group-title="news",CGTN français HD
+#EXTINF:-1 tvg-id="CGTNfrench.cn" tvg-logo="https://pbs.twimg.com/profile_images/1246471206892519425/JTLuTudq_400x400.jpg" tvg-country="CN" tvg-language="french" group-title="news",CGTN français HD
 https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="RTVi.ru" tvg-logo="https://static.epg.best/ru/RTVi.ru.png" tvg-country="RU" tvg-language="russian" group-title="generalist",RTVi HD
+#EXTINF:-1 tvg-id="RTVi.ru" tvg-logo="https://pbs.twimg.com/profile_images/2074077082796093440/00T1I8Ca_400x400.jpg" tvg-country="RU" tvg-language="russian" group-title="generalist",RTVi HD
 https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="bibeltv.de" tvg-logo="https://static.epg.best/de/bibeltv.de.png" tvg-country="DE" tvg-language="german" group-title="religion",bibel tv HD
+#EXTINF:-1 tvg-id="bibeltv.de" tvg-logo="https://admin.senderinfo.de/images/TOgWhP.png" tvg-country="DE" tvg-language="german" group-title="religion",bibel tv HD
 https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/bibeltv01/bibeltv01.stream_1/chunks.m3u8
-#EXTINF:-1 tvg-id="k-tv.de" tvg-logo="https://static.epg.best/de/k-tv.de.png" tvg-country="DE" tvg-language="german" group-title="religion",K-TV HD
+#EXTINF:-1 tvg-id="k-tv.de" tvg-logo="https://admin.senderinfo.de/images/uYDkMq.png" tvg-country="DE" tvg-language="german" group-title="religion",K-TV HD
 https://streamcdnm1-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/chunklist_b3392000.m3u8
 #EXTINF:-1 tvg-id="tvrt.ch" tvg-logo="https://www.tvrt.ch/design2020/logos/logo-tvrt-head.svg" tvg-country="CH" tvg-language="german" group-title="regional", TV RT Rheintal
 https://rtmp-vl.fidion.de/live/tvrt.m3u8
@@ -782,8 +782,6 @@ https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 #EXTINF:-1 tvg-id="https://www.redbull.tv/fr/epg" tvg-logo="https://res.cloudinary.com/hhhkasdw4/image/upload/f_svg/streaming-platform/smarttv/rbtv/logos/logo.svg" tvg-country="AT" tvg-language="english" group-title="sport",Red Bull TV
 https://freqsyndlin.redbull.com/1723/rbtv/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="AntikInfoTV.sk" tvg-logo="https://i.imgur.com/Q0qL60o.png" tvg-country="SK" tvg-language="slovak" group-title="news",Antik info tv
-https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="i24NEWSenglish.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="hebrew" group-title="news",i24NEWS hebrew
 https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="i24NEWSenglish.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="english" group-title="news",i24NEWS english
