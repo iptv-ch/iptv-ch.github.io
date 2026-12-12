@@ -377,10 +377,6 @@ https://play.radioking.io/cinemusicradio/62785
 https://listen.radioking.com/radio/8916/stream/64357
 #EXTINF:-1 tvg-logo="https://kissfm.fr/radio/kissdossiers/album/000.png" group-title="radio" radio="true",KISSFM L'esprit du Sud
 https://kissfm.ice.infomaniak.ch/kissfm-128.mp3
-#EXTINF:-1 group-title="radio" radio="true",Guadeloupe
-https://guadeloupe.ice.infomaniak.ch/guadeloupe-128.mp3
-#EXTINF:-1 group-title="radio" radio="true",Martinique
-https://martinique.ice.infomaniak.ch/martinique-128.mp3
 #EXTINF:-1 tvg-logo="https://www.diversitefm.fr/wp-content/uploads/2024/02/logo-diversitefm-transparant-blanc-0224.png" group-title="radio" radio="true",Diversité FM la radio musicale et citoyenne
 https://diversitefm2.ice.infomaniak.ch/diversitefm2-192.mp3
 #EXTINF:-1 tvg-logo="https://medias.lesindesradios.fr/t:app(web)/t:r(Rz8EtPGvCL)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/canalfm/images/logo_HUW2N7vwRh.png" group-title="radio" radio="true",CANAL FM
