@@ -427,9 +427,9 @@ https://mixxfm.ice.infomaniak.ch/mixxfm-192.mp3
 https://stream.rcs.revma.com/1x41712gy7uvv
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/dafa71_e374844c6b8340f5968b914042f6edda~mv2.png/v1/fill/w_474,h_205,al_c,lg_1,q_85,enc_avif,quality_auto/Logo-Exo-FM.png" group-title="radio" radio="true",EXO FM REUNION
 https://exofmreunion.ice.infomaniak.ch/exofmreunion-64.aac
-#EXTINF:-1 group-title="radio" radio="true",Le Bon Mix radio
+#EXTINF:-1 tvg-logo="https://api.radiosolution.fr/data/logos/player-entry-8f47d345bc246ac817503b2581d32ca4.jpg" group-title="radio" radio="true",Le Bon Mix radio
 https://stream10.xdevel.com/audio15s976748-2112/stream/icecast.audio
-#EXTINF:-1 group-title="radio" radio="true",Crystal FM - Un média de proximité à l’écoute de ses auditeurs
+#EXTINF:-1 tvg-logo="https://cristalfm.org/player/logo-cristalfm.png" group-title="radio" radio="true",Crystal FM - Un média de proximité à l’écoute de ses auditeurs
 https://radio3.pro-fhi.net/radio/9025/stream.mp3
 #EXTINF:-1 tvg-logo="https://www.banquisefm.com/upload/design/6966092a2161c1.49675641.png" group-title="radio" radio="true",Banquise FM la radio autrement Radio des Hauts de France
 https://ecoute.banquisefm.com/listen.mp3
@@ -465,7 +465,7 @@ https://clashfm.ice.infomaniak.ch/clashfm-128.aac
 https://clindoeilfm1061.ice.infomaniak.ch/clindoeilfm1061-128.mp3
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1164440094335483915/QvlunW25_400x400.jpg" group-title="radio" radio="true",Collines La Radio
 https://collineslaradio.ice.infomaniak.ch/collineslaradio-128.mp3
-#EXTINF:-1 group-title="radio" radio="true",La 1ère - Outre-Mer
+#EXTINF:-1 tvg-logo="https://la1ere.franceinfo.fr/statics/immutable/assets/outremer.CgFg8hJF.svg" group-title="radio" radio="true",La 1ère - Outre-Mer
 https://outremer.ice.infomaniak.ch/outremer-128.mp3
 #EXTINF:-1 tvg-logo="https://medias.lesindesradios.fr/t:app(web)/t:r(MhkS7ESWZo)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/mti/images/logo_2grI0uIBfF.png" group-title="radio" radio="true",MTI
 https://radiomti.ice.infomaniak.ch/radiomti.mp3
