@@ -329,7 +329,7 @@ https://novazz.ice.infomaniak.ch/novazz-128.mp3
 https://energyhits.ice.infomaniak.ch/energyhits-high.mp3
 #EXTINF:-1 tvg-logo="https://www.odsradio.com/media/radio/thumb/360x360_691f2bac2c96c-plan-de-travail-1.webp" group-title="radio" radio="true",ODS RADIO
 https://ods.ice.infomaniak.ch/ods-high.aac
-#EXTINF:-1 "https://pbs.twimg.com/profile_images/1967808877954543616/4jTxrvfd_400x400.jpg" group-title="radio" radio="true",ORIENT
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1967808877954543616/4jTxrvfd_400x400.jpg" group-title="radio" radio="true",ORIENT
 https://stream.rcs.revma.com/7hnrkawf4p8uv.mp3
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/671278604068622336/FHv8ud1m_400x400.jpg" group-title="radio" radio="true",OUI FM ab+
 https://ouifm.ice.infomaniak.ch/ouifm-high.aac
@@ -383,7 +383,7 @@ https://diversitefm2.ice.infomaniak.ch/diversitefm2-192.mp3
 https://ice01.canalfm.ovh/canalfm.aac
 #EXTINF:-1 tvg-logo="https://www.attitudefm.com/wp-content/uploads/2025/01/logo-final-attitude-vecto-TYPO-BLANCHE_Plan-de-travail-1-e1736602105452.png" group-title="radio" radio="true",Attitude - Des rythmes et du style
 https://podcast.attitudefm.com:8443/
-#EXTINF:-1 group-title="radio" radio="true",Azur FM 1ère radio associative d'Alsace
+#EXTINF:-1 tvg-logo="https://x.com/azurfmofficiel/photo" group-title="radio" radio="true",Azur FM 1ère radio associative d'Alsace
 https://listen.radioking.com/radio/74173/stream/112150
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/903893658323341312/i9zFYLGA_400x400.jpg" group-title="radio" radio="true",DIRECT FM 
 https://stream.rcs.revma.com/ew93f4vhy7uvv?aw_0_1st.rpfr=1
@@ -489,8 +489,8 @@ https://gvfm.ice.infomaniak.ch/romandie.aac
 https://play.radioking.io/frequence-verte-92-8-fm
 #EXTINF:-1 tvg-logo="https://onedance.fm/img/Logo_RadioOneDance.png" group-title="radio" radio="true",Radio One Dance
 https://ice04.fluidstream.net/rn1_2.aac
-#EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/0/69020.v8.png" group-title="radio" radio="true",nancy webradio
-https://nancy-webradio.ice.infomaniak.ch/nancy-webradio-32.aac
+#EXTREM #EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/0/69020.v8.png" group-title="radio" radio="true",nancy webradio dead ?
+#EXTREM https://nancy-webradio.ice.infomaniak.ch/nancy-webradio-32.aac
 #EXTINF:-1 tvg-logo="https://www.skylegend2024.fr/assets/media/images/cover.png" group-title="radio" radio="true",SKYLEGEND
 https://webradiostream.eu:8200/stream
 #EXTINF:-1 tvg-logo="https://lemixx.site/logos/logo-79cd0a1028ea.png" group-title="radio" radio="true",LeMiXX RADIO
@@ -506,7 +506,7 @@ https://video.news.sky.com/snr/news/snrnews.mp3
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s310252/images/logod.png?t=639258597290000000" group-title="radio" radio="true",GBNews radio
 https://listen-gbnews.sharp-stream.com/gbnews.mp3
 #EXTINF:-1 tvg-logo="https://www.radiofmr.com/wp-content/themes/radiofmr/img/logo_2018_bleu.png" group-title="radio" radio="true",radio FMR Rumilly
-http://www.radiofmr.com/listen.m3u
+https://www.radiofmr.com/listen.pls
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/329/hot-radio-grenoble.384a0069.png" group-title="radio" radio="true",HOT RADIO
 https://st8.hotradio.fr/34
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1918312605472485376/bE31q9kW_400x400.jpg" group-title="radio" radio="true",ICI RADIO-CANADA INFO
