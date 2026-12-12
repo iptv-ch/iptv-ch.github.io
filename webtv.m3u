@@ -161,7 +161,7 @@ https://viamotionhsi.netplus.ch/live/eds/3sathd/browser-HLS8/3sathd.m3u8
 https://viamotionhsi.netplus.ch/live/eds/swrbw/browser-HLS8/swrbw.m3u8
 #EXTINF:-1 tvg-id="superrtl.de@SD" tvg-logo="https://picserve.netplus.ch/channels/superrtl.png" tvg-country="DE" tvg-language="german" group-title="kids",RTL SUPER HD
 https://viamotionhsi.netplus.ch/live/eds/superrtl/browser-HLS8/superrtl.m3u8
-#EXTINF:-1 tvg-id="kika.de@SD" tvg-logo="https://picserve.netplus.ch/channels/kika.png" tvg-country="DE" tvg-language="german" group-title="kids",KIKA HD
+#EXTINF:-1 tvg-id="kika.de@SD" tvg-logo="https://picserve.netplus.ch/channels/kikahd.png" tvg-country="DE" tvg-language="german" group-title="kids",KIKA HD
 https://viamotionhsi.netplus.ch/live/eds/kikahd/browser-HLS8/kikahd.m3u8
 #EXTINF:-1 tvg-id="sport1.de@SD" tvg-logo="https://picserve.netplus.ch/channels/sport1.png" tvg-country="DE" tvg-language="german" group-title="sport",sport1 HD
 https://viamotionhsi.netplus.ch/live/eds/sport1/browser-HLS8/sport1.m3u8
@@ -429,7 +429,7 @@ https://tb-simplex-cdn-live.akamaized.net/smsla-o-1080-720-360/ngrp:simplex-live
 https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
 #EXTINF:-1 tvg-id="bfmalsace.fr" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/7/74/BFMALSACE-2024.svg/250px-BFMALSACE-2024.svg.png" tvg-country="FR" tvg-language="french" group-title="regional",BFM Alsace
 https://live-cdn-bfmtvals-euw1.bfmtv.bct.nextradiotv.com/m2/media.m3u8
-#EXTINF:-1 tvg-id="al24news.dz" tvg-logo="https://picserve.netplus.ch/channels/al24news.png" tvg-country="DZ" tvg-language="arabic" group-title="news",Al24news HD
+#EXTINF:-1 tvg-id="al24news.dz" tvg-logo="https://pbs.twimg.com/profile_images/2120514597882884096/qk2Hxy7X_400x400.jpg" tvg-country="DZ" tvg-language="arabic" group-title="news",Al24news HD
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_1080p/chunks.m3u8
 #EXTINF:-1 tvg-id="www.alpe.tv" tvg-logo="https://static.wixstatic.com/media/dd5ade_19f789617d654077a0f66846c2e75056~mv2.png" tvg-country="FR" tvg-language="french" group-title="regional",alpe d'huez tv HD
 https://adhtv.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
@@ -456,8 +456,8 @@ https://bblackafrica.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8
 https://bblackcaribbean.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8
 #EXTINF:-1 tvg-id="ad.tv" tvg-logo="" tvg-country="FR" tvg-language="french" group-title="lifestyle" tvg-country="FR" tvg-language="french" group-title="music",ADTV HD
 http://bblackclassik.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8
-#EXTINF:-1 tvg-id=".fr" tvg-logo="https://www.mondeduloisir.fr/wp-content/uploads/2016/07/Logo3_URL_Slogan_Noir_MICRO.png" tvg-country="FR" tvg-language="french" group-title="lifestyle",MDL Monde Du Loisir TV HD
-http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id=".fr" tvg-logo="https://www.mondeduloisir.fr/wp-content/uploads/2016/07/Logo3_URL_Slogan_Noir_MICRO.png" tvg-country="FR" tvg-language="french" group-title="lifestyle",MDL Monde Du Loisir TV HD
+#EXTREM http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="tracesportstars.tv@SD" tvg-logo="https://i.imgur.com/FabFP5A.png" tvg-country="US" tvg-language="english" group-title="sport",Trace Sport Stars HD
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="frequencenovelas.fr" tvg-logo="https://picserve.netplus.ch/channels/fast_frequencenovelas.png" tvg-country="FR" tvg-language="french" group-title="movie",Frequence Novelas F HD
@@ -545,25 +545,23 @@ https://amg00711-zylo-france-zylo-emotional-rakuten-frukp.amagi.tv/hls/amagi_hls
 https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist.m3u8
 #EXTINF:-1 tvg-id="riksat.cy" tvg-logo="https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png" tvg-language="greek" tvg-country="CY" group-title="generalist" ,RIK SAT HD
 https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
-#EXTINF:-1 tvg-id="radioitalia.it" tvg-logo="https://picserve.netplus.ch/channels/radioitalia.png" tvg-country="IT" tvg-language="italian" group-title="music",Radio Italia tv
+#EXTINF:-1 tvg-id="radioitalia.it" tvg-logo="https://pbs.twimg.com/profile_images/1848648446502215680/-RR46Knd_400x400.jpg" tvg-country="IT" tvg-language="italian" group-title="music",Radio Italia tv
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8
-#EXTINF:-1 tvg-id="deejaytv.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="music",Deejay TV HD
+#EXTINF:-1 tvg-id="deejaytv.it" tvg-logo="https://pbs.twimg.com/profile_images/875725697561620481/HfuW2-rZ_400x400.jpg" tvg-country="IT" tvg-language="italian" group-title="music",Deejay TV HD
 https://streamcdng19-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/index.m3u8
-#EXTINF:-1 tvg-id="reggiotv.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="regional",Reggio TV HD
-https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
-#EXTINF:-1 tvg-id="trentinotv.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="regional",TRENTINO TV HD
+#EXTINF:-1 tvg-id="reggiotv.it" tvg-logo="https://is4-ssl.mzstatic.com/image/thumb/Purple116/v4/ba/6a/6b/ba6a6be6-927e-f691-104a-20373b9d52c0/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/460x0w.webp" tvg-country="IT" tvg-language="italian" group-title="regional",Reggio TV HD
+https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/chunklist.m3u8
+#EXTINF:-1 tvg-id="trentinotv.it" tvg-logo="https://pbs.twimg.com/profile_images/465835183187316738/mxB2Q7Ff_400x400.jpeg" tvg-country="IT" tvg-language="italian" group-title="regional",TRENTINO TV HD
 https://tntv.fluid.stream/TrentinoTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="telenord.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="regional",TELENORD
+#EXTINF:-1 tvg-id="telenord.it" tvg-logo="https://pbs.twimg.com/profile_images/1554127952492855298/McV2Y5th_400x400.jpg" tvg-country="IT" tvg-language="italian" group-title="regional",TELENORD
 https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8
-#EXTINF:-1 tvg-id="radiofrecciatv.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="regional",RADIO FRECCIA TV HD
+#EXTINF:-1 tvg-id="radiofrecciatv.it" tvg-logo="https://cloud.rtl.it/assets/play.rtl.it/2.1.7/img/broadcaster/TV/17.svg" tvg-country="IT" tvg-language="italian" group-title="regional",RADIO FRECCIA TV HD
 https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist.m3u8
-#EXTINF:-1 tvg-id="kisskiss.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="music",KISS KISS HD
+#EXTINF:-1 tvg-id="kisskiss.it" tvg-logo="https://kisskiss.it/wp-content/uploads/2026/01/logo_radio.png.webp" tvg-country="IT" tvg-language="italian" group-title="music",KISS KISS HD
 https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8?FLID=1
-#EXTINF:-1 tvg-id="Dokusat.de" tvg-name="Dokusat" tvg-logo="https://i.postimg.cc/SQzVnq0S/dokusat.png" group-title="documentary",Dokusat HD
-https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
 #EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-name="More Than Sports TV" tvg-logo="https://morethansports.tv/wp-content/themes/morethansports-theme/assets/images/logo.png" group-title="sport",More Than Sports TV HD
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1 tvg-id="tagesschau24.de" tvg-name="https://admin.senderinfo.de/images/OaVb3t.png" tvg-country="CH" group-title="news",tagesschau24 HD
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-logo="https://admin.senderinfo.de/images/OaVb3t.png" tvg-country="CH" group-title="news",tagesschau24 HD
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="LGFPOP.tv" tvg-logo="https://lgfmedias.com/logos/pop-mono.svg" tvg-country="GN" tvg-language="french" group-title="generalist",LGF Pop HD
 https://kalactv.vedge.infomaniak.com/livecast/ik:kalactv/manifest.m3u8
@@ -601,7 +599,7 @@ https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/i.m3u8
 #EXTINF:-1 tvg-id="icitelevision.ca" tvg-logo="https://icitelevision.ca/wp-content/uploads/2017/07/logoretina-3.png" tvg-country="CA" tvg-language="french" group-title="generalist",ICI Television Québec HD
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
-#EXTINF:-1 tvg-id="sportdigitalfree.de" tvg-logo="" tvg-country="DE" tvg-language="german" group-title="sport",SPORTDIGITAL FREE HD german
+#EXTINF:-1 tvg-id="sportdigitalfree.de" tvg-logo="https://pbs.twimg.com/profile_images/1815351370658062336/_a5bXQT1_400x400.jpg" tvg-country="DE" tvg-language="german" group-title="sport",SPORTDIGITAL FREE HD german
 https://jmp2.uk/stvp-DEAJ0500429A
 #EXTINF:-1 tvg-id="movie-music.com" tvg-logo="https://www.stingray.com/wp-content/uploads/2024/12/movie-music_logo.svg" tvg-country="US" group-title="music",Movie music by STINGRAY HD
 https://799d3689.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X01vdmllTXVzaWNieVN0aW5ncmF5X0hMUw/f03a879d-41f6-4bf1-9e9d-c0985374a99a/3.m3u8
@@ -812,3 +810,5 @@ https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 https://amg01866-amg01866c6-amgplt0201.playout.now3.amagi.tv/1080p-de/index.m3u8
 #EXTINF:-1 tvg-id="padel-time.tv" tvg-logo="https://padel-time.tv/brand/padeltime-mark.webp" tvg-country="NL" tvg-language="english" group-title="sport",Padel-time.tv
 https://padel-time.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
+http://92.5.166.217:3000/direct/1295685361
