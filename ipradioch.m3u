@@ -27,8 +27,8 @@ https://dr2101.ice.infomaniak.ch/dr2101.aac
 https://dr2102.ice.infomaniak.ch/dr2102.aac
 #EXTINF:-1 tvg-logo="https://dr21.mediaonegroup.ch/apps/assets/logo_urbn.svg" group-title="radio" radio="true",URBN
 https://dr2103.ice.infomaniak.ch/dr2103.aac
-#EXTINF:-1 tvg-logo="https://luxradio.ch/wp-content/uploads/2022/03/Logo-Colour.png" group-title="radio" radio="true",LUX Radio
-https://fluxradio.ice.infomaniak.ch/fluxradio-32.aac
+#EXTREM #EXTINF:-1 tvg-logo="https://luxradio.ch/wp-content/uploads/2022/03/Logo-Colour.png" group-title="radio" radio="true",LUX Radio
+#EXTREM https://fluxradio.ice.infomaniak.ch/fluxradio-32.aac
 #EXTINF:-1 tvg-logo="https://romandiemedias.ch/wp-content/themes/romandie-media/img/radios/grrif.png" group-title="radio" radio="true",GRRIF
 https://grrif.ice.infomaniak.ch/grrif-high.mp3
 #EXTINF:-1 tvg-logo="https://romandiemedias.ch/wp-content/themes/romandie-media/img/radios/radiolac.png" group-title="radio" radio="true",LAC
