@@ -503,7 +503,7 @@ https://maxxima.mine.nu/lemixx
 https://maxfm.ice.infomaniak.ch/maxfm-grenoble-64.aac
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1650296408065310720/4QqV8Tnr_400x400.jpg" group-title="radio" radio="true",NETRADIO
 https://listen.adtonos.com/netradio-2
-#EXTINF:-1 group-title="radio" radio="true",BBC one radio
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/BBC_Radio_1_2021.svg/250px-BBC_Radio_1_2021.svg.png" group-title="radio" radio="true",BBC one radio
 https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d96000.norewind.m3u8
 #EXTINF:-1 tvg-logo="https://news.sky.com/resources/sky-news-logo.svg?v=1" group-title="radio" radio="true",sky news radio
 https://video.news.sky.com/snr/news/snrnews.mp3
