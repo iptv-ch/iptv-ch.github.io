@@ -101,7 +101,7 @@ https://stream.srg-ssr.ch/srgssr/rsp/aac/96
 https://streaming.smartradio.ch:8502/stream
 #EXTINF:-1 tvg-logo="https://www.radioitalia.it/images/player_radioitalia_live.jpg" group-title="radio" radio="true",Radio Italia
 https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8
-#EXTINF:-1 tvg-logo=" group-title="radio" radio="true",Country Radio Switzerland
+#EXTINF:-1 tvg-logo="https://www.countryradio.ch/wp-content/uploads/elementor/thumbs/CRS_Logo_Rot_RGB_DL_ohne_www_transparent-qf623totvmmw6k48v6w4evdygj5hry45hmwjhy64s0.png" group-title="radio" radio="true",Country Radio Switzerland
 https://countryradioswitzerland.ice.infomaniak.ch/crs-128.mp3
 #EXTINF:-1 tvg-logo="https://dabcom.ch/upfiles/images/radio-tell-34510-S.jpg" group-title="radio" radio="true",Radio Tell
 https://radiotell.dmd2streaming.com/radiotell.mp3
@@ -109,7 +109,7 @@ https://radiotell.dmd2streaming.com/radiotell.mp3
 https://20min.dmd2streaming.com/20minuten_radio_64.aac
 #EXTINF:-1 tvg-logo="https://www.dab-swiss.ch/assets/images/sunradio_dab-swiss.png" group-title="radio" radio="true",Sunradio
 https://stream.sunradio.ch/live
-#EXTINF:-1 tvg-logo=" group-title="radio" radio="true",toxic.fm
+#EXTINF:-1 tvg-logo="https://www.toxic.fm/player/assets/logo_toxicfm.jpg" group-title="radio" radio="true",toxic.fm
 https://toxicfm.ice.infomaniak.ch/toxicfm-128.mp3
 #EXTINF:-1 tvg-logo="https://ams3.digitaloceanspaces.com/digris-website/media/_s/program/logo/sticker_2021_logo_9.8-238f785ac0ecf8de.jpg" group-title="radio" radio="true",OpenBroadcast
 https://stream-abr.openbroadcast.ch/hls/manifest.m3u8
@@ -471,7 +471,7 @@ https://outremer.ice.infomaniak.ch/outremer-128.mp3
 https://radiomti.ice.infomaniak.ch/radiomti.mp3
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1260486057960882176/FzmNecw-_400x400.jpg" group-title="radio" radio="true",Open FM
 https://radioopenfm.ice.infomaniak.ch/radioopenfm.mp3
-#EXTINF:-1 group-title="radio" radio="true",Planète FM
+#EXTINF:-1 tvg-logo="http://www.planetefm.net/assets/img/basic/logo.png" group-title="radio" radio="true",Planète FM
 https://planetefm.ice.infomaniak.ch/planetefm-128.mp3
 #EXTINF:-1 tvg-logo="https://www.pleincoeur.fr/wp-content/uploads/2018/11/logo-210px.png" group-title="radio" radio="true",Plein Cœur
 https://pleincoeur.ice.infomaniak.ch/pleincoeur-128.mp3
