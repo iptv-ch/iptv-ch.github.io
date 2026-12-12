@@ -495,7 +495,7 @@ https://play.radioking.io/frequence-verte-92-8-fm
 https://ice04.fluidstream.net/rn1_2.aac
 #EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/0/69020.v8.png" group-title="radio" radio="true",nancy webradio
 https://nancy-webradio.ice.infomaniak.ch/nancy-webradio-32.aac
-#EXTINF:-1 group-title="radio" radio="true",SKYLEGEND
+#EXTINF:-1 tvg-logo="https://www.skylegend2024.fr/assets/media/images/cover.png" group-title="radio" radio="true",SKYLEGEND
 https://webradiostream.eu:8200/stream
 #EXTINF:-1 tvg-logo="https://lemixx.site/logos/logo-79cd0a1028ea.png" group-title="radio" radio="true",LeMiXX RADIO
 https://maxxima.mine.nu/lemixx
