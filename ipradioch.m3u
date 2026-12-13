@@ -437,7 +437,7 @@ https://stunnel1.cyber-streaming.com:9120/
 https://transatfm.ice.infomaniak.ch/transatfm-128.aac
 #EXTINF:-1 tvg-logo="https://radio-arcenciel.com/wp-content/uploads/2021/08/player.jpg" group-title="radio" radio="true",Radio Arc-En-Ciel - Radio pluraliste à Strasbourg
 https://str0.creacast.com/arcencielweb
-#EXTINF:-1 group-title="radio" radio="true",Radio Quetsch
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1153588892085477382/SzJBuPuu_400x400.png" group-title="radio" radio="true",Radio Quetsch
 https://stream.quets.ch/live
 #EXTINF:-1 tvg-logo="https://www.radiolaser.fr/assets/images/radiolaser.png" group-title="radio" radio="true",Radio Laser - Média citoyen de Rennes
 https://stream.radios.bzh/listen/radiolaser/radio.mp3
