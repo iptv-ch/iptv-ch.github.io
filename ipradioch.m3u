@@ -601,5 +601,3 @@ https://stream.rockantenne.de/rockantenne/stream/mp3
 https://kreolfm.ice.infomaniak.ch/kreolfm-96.aac
 #EXTINF:-1 tvg-logo="https://radio3s.org/tmp/images/default.png" group-title="radio" radio="true",Radio 3S SolarSoundSystem
 https://radio.solarsoundsystem.org/listen/radio3s/radio.mp3
-#EXTINF:-1 tvg-logo="https://www.frequence-broadway.ch/_nuxt/img/logo-broadway-invert.9b4ce04.svg" group-title="radio" radio="true",FREQUENCE BROADWAY
-https://frequencebroadway.ice.infomaniak.ch/frequencebroadway-128.mp3
