@@ -702,7 +702,6 @@ https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 #EXTINF:-1 tvg-id="blacktvs.com@SD" tvg-logo="https://blacktvs.com/wp-content/uploads/2021/10/My-Post-22-ccc84d3d8eff6cdfb7c3e4ad79005e04.jpg" tvg-country="EN" tvg-language="english" group-title="generalist",Black TVs HD
 https://stream.ott.tvstartup.com/975c1980-ef2a-413f-bf4f-88c3a9684530/master.m3u8
 #EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-logo="https://admin.senderinfo.de/images/4DiEUK.png" tvg-country="FR" tvg-language="french" group-title="movie",SciFi HD
-#EXTREM http://192.99.186.30/stream/250/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Automotolachaine.fr@SD" tvg-logo="https://admin.senderinfo.de/images/BGtsb9.png" tvg-country="FR" tvg-language="french" group-title="sport",AUTOMOTO HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
