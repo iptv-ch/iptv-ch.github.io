@@ -229,7 +229,7 @@ https://edge17.streamonkey.net/radioluzern-live/stream/mp3
 https://stream01.radiologisch.ch/stream/
 #EXTINF:-1 tvg-logo="https://onedance.fm/img/Logo_RadioOneDance.png" group-title="radio" radio="true",Radio One Dance onedance.fm
 https://ice04.fluidstream.net/rn1_2.aac
-#EXTINF:-1 group-title="radio" radio="true",U Radio Your Radio
+#EXTINF:-1 tvg-logo="https://youradio.fr/logo%20youradio%20OK%20milla%20sans%20fond.png" group-title="radio" radio="true",U Radio Your Radio
 https://uradio-aac.ice.infomaniak.ch/uradio.aac
 #EXTINF:-1 tvg-logo="https://ams3.digitaloceanspaces.com/digris-website/media/_s/program/logo/343214036_1406595260118198_3496382128009767414_n-238f785ac0ecf8de.jpg" group-title="radio" radio="true",Radio Gwendalyn
 https://stream.radiojar.com/h6eddm4h9quvv
