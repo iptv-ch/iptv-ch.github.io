@@ -606,3 +606,4 @@ https://dlr-radio.ard-mcdn.de/dlr/radio/dlf/hls/96/seglist.m3u8
 #EXTINF:-1 tvg-logo="https://www.radio-zuerileu.ch/partner/radio-zuerileu.svg" group-title="radio" radio="true",Radio ZüriLeu
 https://edge64.streamonkey.net/radiozuerileu-live
 #EXTINF:-1 tvg-logo="https://stadtfilter.ch/wp-content/uploads/2020/09/Logo-rot-weiss.png" group-title="radio" radio="true",radio Stadtfilter
+https://streamer.stadtfilter.net/stadtfilter.mp3
