@@ -247,7 +247,7 @@ https://jam-on.ice.infomaniak.ch/jam-on-128.mp3
 https://orbital.ice.infomaniak.ch/orbital.mp3
 #EXTINF:-1 tvg-logo="https://sonata.swissmediacast.ch//upload/media/default/0001/01/thumb_30_admin.png" group-title="radio" radio="true",RADIO GLORIA
 https://ch-be06-ice.dmd2streaming.com/radiogloria_lo
-#EXTINF:-1 group-title="radio" radio="true",Radio Vaanam
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1029376101871742976/7Ko2t1v__400x400.jpg" group-title="radio" radio="true",Radio Vaanam
 https://sathees.radioca.st/
 #EXTINF:-1 tvg-logo="https://sonata.swissmediacast.ch//upload/media/SMC_RADIO/0001/01/thumb_197_admin.png" group-title="radio" radio="true",Rockit Radio
 https://rockitradio.ice.infomaniak.ch/rockitradio-high.mp3
@@ -381,7 +381,7 @@ https://diversitefm2.ice.infomaniak.ch/diversitefm2-192.mp3
 https://ice01.canalfm.ovh/canalfm.aac
 #EXTINF:-1 tvg-logo="https://www.attitudefm.com/wp-content/uploads/2025/01/logo-final-attitude-vecto-TYPO-BLANCHE_Plan-de-travail-1-e1736602105452.png" group-title="radio" radio="true",Attitude - Des rythmes et du style
 https://podcast.attitudefm.com:8443/
-#EXTINF:-1 tvg-logo="https://x.com/azurfmofficiel/photo" group-title="radio" radio="true",Azur FM 1ère radio associative d'Alsace
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1339557533497888768/cAZ0gn67_400x400.jpg" group-title="radio" radio="true",Azur FM 1ère radio associative d'Alsace
 https://listen.radioking.com/radio/74173/stream/112150
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/903893658323341312/i9zFYLGA_400x400.jpg" group-title="radio" radio="true",DIRECT FM 
 https://stream.rcs.revma.com/ew93f4vhy7uvv?aw_0_1st.rpfr=1
