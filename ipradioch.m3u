@@ -289,7 +289,7 @@ https://stream.rcs.revma.com/wknqhm4yuchvv
 https://icecast.radiofrance.fr/franceinter-hifi.aac
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Franceinfo.svg/250px-Franceinfo.svg.png" group-title="radio" radio="true",franceinfo:
 https://icecast.radiofrance.fr/franceinfo-hifi.aac
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Logo_ICI_par_France_Bleu_et_France_3.svg/120px-Logo_ICI_par_France_Bleu_et_France_3.svg.png" group-title="radio" radio="true",ICI PAYS SAVOIE
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1866890681563701248/YUASnoNe_400x400.jpg" group-title="radio" radio="true",ICI PAYS SAVOIE
 https://direct.radiofrance.fr/live/fbpaysdesavoie-midfi.mp3
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/France_Culture_logo_2021.svg/120px-France_Culture_logo_2021.svg.png" group-title="radio" radio="true",FRANCE CULTURE
 https://icecast.radiofrance.fr/franceculture-hifi.aac
@@ -419,7 +419,7 @@ https://radio5.pro-fhi.net/flux-ghergigw/stream
 https://mixxfm.ice.infomaniak.ch/mixxfm-192.mp3
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1448906266110267393/m3Wo0jr-_400x400.jpg" group-title="radio" radio="true",Toulouse FM 1ère radio locale à Toulouse
 https://stream.rcs.revma.com/1x41712gy7uvv
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/dafa71_e374844c6b8340f5968b914042f6edda~mv2.png/v1/fill/w_474,h_205,al_c,lg_1,q_85,enc_avif,quality_auto/Logo-Exo-FM.png" group-title="radio" radio="true",EXO FM REUNION
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/956433862544027648/LRbi7yLT_400x400.jpg" group-title="radio" radio="true",EXO FM REUNION
 https://exofmreunion.ice.infomaniak.ch/exofmreunion-64.aac
 #EXTINF:-1 tvg-logo="https://api.radiosolution.fr/data/logos/player-entry-8f47d345bc246ac817503b2581d32ca4.jpg" group-title="radio" radio="true",Le Bon Mix radio
 https://stream10.xdevel.com/audio15s976748-2112/stream/icecast.audio
