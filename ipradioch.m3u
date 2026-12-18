@@ -55,8 +55,6 @@ https://rougefm.ice.infomaniak.ch/rougefm-high.aac
 https://vibration108-high.ice.infomaniak.ch/vibration108-high.mp3
 #EXTINF:-1 tvg-logo="https://romandiemedias.ch/wp-content/themes/romandie-media/img/radios/vertical.png" group-title="radio" radio="true",Vertical
 https://verticalradio.ice.infomaniak.ch/verticalradio-128.aac
-#EXTINF:-1 tvg-logo="https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/latina/images/logo_m1iLvmwBrF.png" group-title="radio" radio="true",Latina CH
-https://start-latina.ice.infomaniak.ch/start-latina-high.aac
 #EXTINF:-1 tvg-logo="https://www.taradio.ch/wp-content/uploads/2024/07/GIF-2024-07-10-19-08-14.gif" group-title="radio" radio="true",TA RADIO
 https://stream.taradio.ch/dab
 #EXTINF:-1 tvg-logo="https://radiovostok.ch/wp-content/uploads/2025/10/Logo_SVG_PNG-256-x-154-px-1.png" group-title="radio" radio="true",Radio Vostok
@@ -97,7 +95,7 @@ https://stream.srg-ssr.ch/srgssr/rsc_fr/aac/96
 https://stream.srg-ssr.ch/srgssr/rsj/aac/96
 #EXTINF:-1 tvg-logo="https://www.srgssr.ch/fileadmin/dam/images/logos/springboard/radio-swiss-pop.png" group-title="radio" radio="true",Swiss Pop
 https://stream.srg-ssr.ch/srgssr/rsp/aac/96
-#EXTINF:-1 tvg-logo="https://radioticino.com/wp-content/uploads/2022/11/rftlogosmall.png" group-title="radio" radio="true",Rft Ticino
+#EXTINF:-1 tvg-logo="https://radioticino.com/wp-content/uploads/2022/11/rftlogosmall.png" group-title="radio" radio="true",Rft pop Ticino
 https://streaming.smartradio.ch:8502/stream
 #EXTINF:-1 tvg-logo="https://www.radioitalia.it/images/player_radioitalia_live.jpg" group-title="radio" radio="true",Radio Italia
 https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8
@@ -265,7 +263,7 @@ https://streaming.smartradio.ch:9502/stream
 https://energyzuerich.ice.infomaniak.ch/energyzuerich-high.mp3
 #EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/1/48141.v7.png" group-title="radio" radio="true",BBlack Radio
 https://stunnel1.cyber-streaming.com:9162/stream
-#EXTINF:-1 tvg-logo="https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/adofm/images/logo_Q0kqQ1xYDA.png" group-title="radio" radio="true",ADO
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1564653700643262464/0iWAHJzI_400x400.jpg" group-title="radio" radio="true",ADO
 https://start-adofm.ice.infomaniak.ch/start-adofm-high.mp3
 #EXTINF:-1 tvg-logo="https://www.airzen.fr/api/media/resize/?f=Logo-AirZenRadio.webp&w=112&v=1" group-title="radio" radio="true",airzen
 https://stream.rcs.revma.com/pr5cwsxhr18uv
@@ -555,7 +553,7 @@ https://radio.upstream-cloud.ch/canal3allemand-128.mp3
 https://aswat.ice.infomaniak.ch/aswat-high.mp3
 #EXTINF:-1 tvg-logo="https://api.medinafm.ma/uploads/0a75b43e-0a49-418a-9ca5-b3bcc3428d27-w320.webp" group-title="radio" radio="true",Medina FM
 https://medinafm.ice.infomaniak.ch/medinafm-128.mp3
-#EXTINF:-1 tvg-logo="https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/dreyeckland/images/logo.png" group-title="radio" radio="true",DKL Dreyeckland
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1331284031237988352/dacRCQDV_400x400.png" group-title="radio" radio="true",DKL Dreyeckland
 https://n03-eu3.rcs.revma.com/aguwyw7fkzzuv
 #EXTINF:-1 tvg-logo="https://giornaleradio.fm/wp-content/uploads/2023/03/Giornale-Radio-logo-2-1.png" group-title="radio" radio="true",Giornale radio
 https://gr.fluidstream.eu/gr1.mp3
@@ -605,3 +603,6 @@ https://radio.solarsoundsystem.org/listen/radio3s/radio.mp3
 https://frequencebroadway.ice.infomaniak.ch/frequencebroadway-128.mp3
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1747197217272688640/iTF1npMx_400x400.jpg" group-title="radio" radio="true",DLF DeutscheLandFunk
 https://dlr-radio.ard-mcdn.de/dlr/radio/dlf/hls/96/seglist.m3u8
+#EXTINF:-1 tvg-logo="https://www.radio-zuerileu.ch/partner/radio-zuerileu.svg" group-title="radio" radio="true",Radio ZüriLeu
+https://edge64.streamonkey.net/radiozuerileu-live
+#EXTINF:-1 tvg-logo="https://stadtfilter.ch/wp-content/uploads/2020/09/Logo-rot-weiss.png" group-title="radio" radio="true",radio Stadtfilter
