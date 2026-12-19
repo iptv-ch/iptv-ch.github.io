@@ -475,13 +475,13 @@ https://jmp2.uk/stvp-GBBD2300001C0
 #EXTINF:-1 channel-id="GBBC19000017V" tvg-id="GBBC19000017V" group-title="music" tvg-chno="" tvg-name="Vevo Pop" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC19000017V_20250107T025833SQUARE.png" group-title="music",Vevo Pop
 #EXTREM https://jmp2.uk/stvp-GBBC19000017V
 https://amg00056-amg00056c7-rakuten-ch-6786.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="" tvg-id="FR3000139Z" group-title="movie",SONY ONE HITS ACTION
+#EXTINF:-1 tvg-id="FR3000139Z" tvg-logo="https://i.imgur.com/pXsZEsR.png" tvg-country="FR" tvg-language="french" group-title="movie",SONY ONE HITS ACTION
 https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
-#EXTINF:-1 tvg-chno="" tvg-id="FR300009JQ" group-title="movie",SONY ONE HITS COMEDIE
+#EXTINF:-1 tvg-id="FR300009JQ" tvg-logo="https://i.imgur.com/8sHuxxS.png" tvg-country="FR" tvg-language="french" group-title="movie",SONY ONE HITS COMEDIE
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
-#EXTINF:-1 tvg-chno="" tvg-id="FR300011G9" group-title="movie",SONY ONE FAVORIS
+#EXTINF:-1 tvg-id="FR300011G9" tvg-logo="https://i.imgur.com/R04AM4b.png" tvg-country="FR" tvg-language="french" group-title="movie",SONY ONE FAVORIS
 https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
-#EXTINF:-1 tvg-chno="" tvg-id="FR300010HD" group-title="movie",SONY ONE THE BLACKLIST
+#EXTINF:-1 tvg-id="FR300010HD" tvg-logo="https://i.imgur.com/uJC8rXr.png" tvg-country="FR" tvg-language="french" group-title="movie",SONY ONE THE BLACKLIST
 https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="VosgesTV.fr" tvg-name="Vosges TV" tvg-logo="https://www.vosgestelevision.tv/images/logo_vosgestv.png" tvg-country="FR" tvg-language="french" group-title="regional",Vosges TV
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
@@ -533,8 +533,6 @@ https://33dm06.vedge.infomaniak.com/livecast/ik:33dm06/manifest.m3u8
 https://chadatv.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pdnMrZn/a24.png" tvg-country="IO" tvg-language="french" group-title="generalist",AFRICA24 ENGLISH HD
 https://africa24english.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ByN83p3/funradtv.png" tvg-country="BE" tvg-language="french" group-title="music",FUN RADIO TV HD
-https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="le-meilleur-d-arthur" tvg-logo="https://freebox.cdn.scw.iliad.fr/large_Logo_Le_Meilleurd_Arthur_colored_3f4b333562.png" group-title="lifestyle",LE MEILLEUR D'ARTHUR HD
 https://amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdarthur-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="Gong.fr" tvg-logo="https://i.ibb.co/MMpFXQL/gong.jpg" tvg-country="FR" tvg-language="french" group-title="movie",GONG HD
@@ -807,3 +805,7 @@ https://amg01866-amg01866c6-amgplt0201.playout.now3.amagi.tv/1080p-de/index.m3u8
 https://padel-time.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
 http://92.5.166.217:3000/direct/1295685361
+#EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+#EXTINF:-1 tvg-id="RFMTV@SD" tvg-logo="https://admin.senderinfo.de/images/2Kn8KR.png" tvg-country="FR" tvg-language="french" group-title="music",RFMTV
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
