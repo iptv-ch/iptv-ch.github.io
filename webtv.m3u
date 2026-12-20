@@ -809,3 +809,5 @@ http://92.5.166.217:3000/direct/1295685361
 http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="RFMTV@SD" tvg-logo="https://admin.senderinfo.de/images/2Kn8KR.png" tvg-country="FR" tvg-language="french" group-title="music",RFMTV
 http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+#EXTINF:-1 tvg-id="moselle.tv@SD" tvg-logo="https://moselle.tv/wp-content/uploads/2026/01/Logo-Moselle-TV-Couleur-2026-scaled.png" tvg-country="FR" tvg-language="french" group-title="local",Moselle.tv
+https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAWAlPII_95m7sOlZkmHDShGnZEJ4a3SvqKXLwbWerdjN0B
