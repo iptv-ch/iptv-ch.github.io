@@ -687,8 +687,8 @@ https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
 https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/bibeltv01/bibeltv01.stream_1/chunks.m3u8
 #EXTINF:-1 tvg-id="k-tv.de" tvg-logo="https://admin.senderinfo.de/images/uYDkMq.png" tvg-country="DE" tvg-language="german" group-title="religion",K-TV HD
 https://streamcdnm1-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/chunklist_b3392000.m3u8
-#EXTINF:-1 tvg-id="tvrt.ch" tvg-logo="https://www.tvrt.ch/design2020/logos/logo-tvrt-head.svg" tvg-country="CH" tvg-language="german" group-title="regional", TV RT Rheintal
-https://rtmp-vl.fidion.de/live/tvrt.m3u8
+#EXTREM #EXTINF:-1 tvg-id="tvrt.ch" tvg-logo="https://www.tvrt.ch/design2020/logos/logo-tvrt-head.svg" tvg-country="CH" tvg-language="german" group-title="regional", TV RT Rheintal dead ?
+#EXTREM https://rtmp-vl.fidion.de/live/tvrt.m3u8
 #EXTINF:-1 tvg-id="nexttvgroup.com" tvg-logo="https://gamako.net/iptv/logos/blacklogos/nexttv_logobbg.png" tvg-country="FR" tvg-language="french" group-title="movie",NEXT TV
 https://video1.getstreamhosting.com:1936/NextTV/live/main_stream.m3u8
 #EXTINF:-1 tvg-id="starplus.com" tvg-logo="https://gamako.net/iptv/logos/blacklogos/starplus_logobbg.png" tvg-country="FR" tvg-language="french" group-title="movie",Star Novelas
