@@ -147,7 +147,7 @@ https://viamotionhsi.netplus.ch/live/eds/rtl/browser-HLS8/rtl.m3u8
 #EXTINF:-1 tvg-id="rtl2.de@SD" tvg-logo="https://picserve.netplus.ch/channels/rtl2.png" tvg-country="DE" tvg-language="german" group-title="generalist",RTLZWEI HD
 https://viamotionhsi.netplus.ch/live/eds/rtl2/browser-HLS8/rtl2.m3u8
 #EXTINF:-1 tvg-id="pro7.de@SD" tvg-logo="https://picserve.netplus.ch/channels/pro7.png" tvg-country="DE" tvg-language="german" group-title="generalist",ProSieben HD
-https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
+http://edge01.cdn.omxx.net/live/de/de/unit/prosieben/index.m3u8
 #EXTINF:-1 tvg-id="sat1.de@SD" tvg-logo="https://picserve.netplus.ch/channels/sat1.png" tvg-country="DE" tvg-language="german" group-title="generalist",SAT.1 HD
 https://dash4.antik.sk/live/test_sat_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="vox.de@SD" tvg-logo="https://picserve.netplus.ch/channels/vox.png" tvg-country="DE" tvg-language="german" group-title="generalist",VOX HD
@@ -833,5 +833,5 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 #EXTINF:-1 tvg-id=Warnertv.fr@SD" tvg-logo="https://admin.senderinfo.de/images/4UMgkC.png" tvg-country="FR" tvg-language="french" group-title="movie",WB TV
 http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
-#EXTINF:-1 tvg-id=comedycentral.uk@SD" tvg-logo="https://admin.senderinfo.de/images/bMfVs6.png" tvg-country="UK" tvg-language="english" group-title="movie",Comedy Central en
+#EXTINF:-1 tvg-id=comedycentral.uk@SD" tvg-logo="https://admin.senderinfo.de/images/bMfVs6.png" tvg-country="UK" tvg-language="english" group-title="movie",Comedy Central
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
