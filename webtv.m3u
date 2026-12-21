@@ -833,3 +833,5 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 #EXTINF:-1 tvg-id=Warnertv.fr@SD" tvg-logo="https://admin.senderinfo.de/images/4UMgkC.png" tvg-country="FR" tvg-language="french" group-title="movie",WB TV
 http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+#EXTINF:-1 tvg-id=comedycentral.uk@SD" tvg-logo="https://admin.senderinfo.de/images/bMfVs6.png" tvg-country="UK" tvg-language="english" group-title="movie",Comedy Central en
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
