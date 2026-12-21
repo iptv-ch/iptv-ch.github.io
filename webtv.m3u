@@ -823,8 +823,8 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
 #EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/yve41C.png" tvg-country="FR" tvg-language="french" group-title="movie",CINE+ FRISSON
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
-#EXTINF:-1 tvg-id="discovery.fr@SD" tvg-logo="https://admin.senderinfo.de/images/NmQo0K.png" tvg-country="FR" tvg-language="french" group-title="lifestyle",Discovery
-http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="discovery.fr@SD" tvg-logo="https://admin.senderinfo.de/images/NmQo0K.png" tvg-country="FR" tvg-language="french" group-title="lifestyle",Discovery (missing audio)
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
 #EXTINF:-1 tvg-id="piwiplus.fr@SD" tvg-logo="https://admin.senderinfo.de/images/lkVfNE.png" tvg-country="FR" tvg-language="french" group-title="cartoon",Piwi+
 http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
 #EXTINF:-1 tvg-id="tiji.fr@SD" tvg-logo="https://admin.senderinfo.de/images/NWb8Ym.png" tvg-country="FR" tvg-language="french" group-title="cartoon",TiJi
