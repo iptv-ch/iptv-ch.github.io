@@ -835,3 +835,7 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 #EXTINF:-1 tvg-id=comedycentral.uk@SD" tvg-logo="https://admin.senderinfo.de/images/bMfVs6.png" tvg-country="UK" tvg-language="english" group-title="movie",Comedy Central
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id=berberetv.fr@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/487_b022f6cc64.png" tvg-country="MA" tvg-language="amazigh" group-title="generalist",Berbère TV
+http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
+#EXTINF:-1 tvg-id="ocs.fr@SD" tvg-logo="https://admin.senderinfo.de/images/i2t0l0.png" tvg-country="FR" tvg-language="french" group-title="movie",OCS
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_ocs/index.m3u8
