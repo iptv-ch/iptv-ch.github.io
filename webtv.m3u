@@ -811,5 +811,5 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
 #EXTINF:-1 tvg-id="moselle.tv@SD" tvg-logo="https://moselle.tv/wp-content/uploads/2026/01/Logo-Moselle-TV-Couleur-2026-scaled.png" tvg-country="FR" tvg-language="french" group-title="local",Moselle.tv
 https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAWAlPII_95m7sOlZkmHDShGnZEJ4a3SvqKXLwbWerdjN0B
-#EXTINF:-1 tvg-id="lachainemeteo.fr@SD@" tvg-logo="https://pbs.twimg.com/profile_images/2029520069131153408/FeWcvI7i_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="weater",La Chaine Météo France
+#EXTINF:-1 tvg-id="lachainemeteo.fr@SD" tvg-logo="https://pbs.twimg.com/profile_images/2029520069131153408/FeWcvI7i_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="weater",la chaîne météo
 https://meteoconsult-live-p2-cdn.hexaglobe.net/05879337cacabe83d2b436aa4d5d3e0e/6b295c05/meteoconsult/mclivepri_fre.smil/mclivepri_fre_576p.m3u8
