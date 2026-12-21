@@ -147,7 +147,7 @@ https://viamotionhsi.netplus.ch/live/eds/rtl/browser-HLS8/rtl.m3u8
 #EXTINF:-1 tvg-id="rtl2.de@SD" tvg-logo="https://picserve.netplus.ch/channels/rtl2.png" tvg-country="DE" tvg-language="german" group-title="generalist",RTLZWEI HD
 https://viamotionhsi.netplus.ch/live/eds/rtl2/browser-HLS8/rtl2.m3u8
 #EXTINF:-1 tvg-id="pro7.de@SD" tvg-logo="https://picserve.netplus.ch/channels/pro7.png" tvg-country="DE" tvg-language="german" group-title="generalist",ProSieben HD
-http://edge01.cdn.omxx.net/live/de/de/unit/prosieben/index.m3u8
+https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="sat1.de@SD" tvg-logo="https://picserve.netplus.ch/channels/sat1.png" tvg-country="DE" tvg-language="german" group-title="generalist",SAT.1 HD
 https://dash4.antik.sk/live/test_sat_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="vox.de@SD" tvg-logo="https://picserve.netplus.ch/channels/vox.png" tvg-country="DE" tvg-language="german" group-title="generalist",VOX HD
