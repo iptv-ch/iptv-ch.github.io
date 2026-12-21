@@ -844,5 +844,5 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_ocs/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8
 #EXTINF:-1 tvg-id="canal_box_office.fr@SD" tvg-logo="https://admin.senderinfo.de/images/h6CA7H.png" tvg-country="FR" tvg-language="french" group-title="movie",CANAL+ BOX OFFICE
 http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
-#EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://admin.senderinfo.de/images/6eZHmX.png" tvg-country="FR" tvg-language="french" group-title="sport",EUROSPORT 2 fr
+#EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" tvg-country="FR" tvg-language="french" group-title="sport",EUROSPORT 2 fr
 http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
