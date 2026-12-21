@@ -839,3 +839,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/pla
 http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
 #EXTINF:-1 tvg-id="ocs.fr@SD" tvg-logo="https://admin.senderinfo.de/images/i2t0l0.png" tvg-country="FR" tvg-language="french" group-title="movie",OCS
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_ocs/index.m3u8
+#EXTINF:-1 tvg-id="canal_cinema.fr@SD" tvg-logo="https://admin.senderinfo.de/images/wAfIHj.png" tvg-country="FR" tvg-language="french" group-title="movie",CANAL+ CINEMA(S)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8
+#EXTINF:-1 tvg-id="canal_box_office.fr@SD@ tvg-logo="https://admin.senderinfo.de/images/h6CA7H.png" tvg-country="FR" tvg-language="french" group-title="movie",CANAL+ BOX OFFICE
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
