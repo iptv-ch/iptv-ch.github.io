@@ -206,8 +206,7 @@ https://viamotionhsi.netplus.ch/live/eds/ntv/browser-HLS8/ntv.m3u8
 #EXTINF:-1 tvg-id="phoenix.de@SD" tvg-logo="https://picserve.netplus.ch/channels/phoenixhd.png" tvg-country="DE" tvg-language="german" group-title="generalist",phoenix HD
 https://viamotionhsi.netplus.ch/live/eds/phoenixhd/browser-HLS8/phoenixhd.m3u8
 #EXTINF:-1 tvg-id="eurosport1.de@SD" tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" tvg-country="DE" tvg-language="german" group-title="sport",eurosport1 de
-http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
-#EXTREM https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8
+https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8
 #EXTREM #EXTINF:-1 tvg-id="kabeleinsdocu.de" tvg-logo="https://picserve.netplus.ch/channels/kabeleinsdocu.png" tvg-country="DE" tvg-language="german" group-title="generalist",kabel eins DOKU ?
 #EXTREM https://viamotionhsi.netplus.ch/live/eds/kabel1doku/browser-HLS8/kabel1doku.m3u8
 #EXTREM #EXTINF:-1 tvg-id="puls8.de" tvg-logo="https://picserve.netplus.ch/channels/puls8.png" tvg-country="CH" tvg-language="german" group-title="generalist",puls acht ?
@@ -820,9 +819,9 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
 #EXTINF:-1 tvg-id="canalplusfoot.fr@SD" tvg-logo="https://admin.senderinfo.de/images/UOL8uB.png" tvg-country="FR" tvg-language="french" group-title="sport",CANAL+ FOOT
 http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
-#EXTINF:-1 tvg-id="cineemotion.fr@SD" tvg-logo="https://admin.senderinfo.de/images/94Njty.png" tvg-country="FR" tvg-language="french" group-title="movie",CINE+ EMOTION
+#EXTINF:-1 tvg-id="cineemotion.fr@SD" tvg-logo="https://admin.senderinfo.de/images/94Njty.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ EMOTION
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
-#EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/yve41C.png" tvg-country="FR" tvg-language="french" group-title="movie",CINE+ FRISSON
+#EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/yve41C.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ FRISSON
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 #EXTINF:-1 tvg-id="discovery.fr@SD" tvg-logo="https://admin.senderinfo.de/images/NmQo0K.png" tvg-country="FR" tvg-language="french" group-title="lifestyle",Discovery
 http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
@@ -846,3 +845,5 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 #EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" tvg-country="FR" tvg-language="french" group-title="sport",EUROSPORT 2 fr
 http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
+#EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/ydPg5a.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ classic
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8
