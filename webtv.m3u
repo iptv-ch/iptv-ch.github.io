@@ -853,8 +853,8 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_club/index.m3u8
 #EXTINF:-1 tvg-id="cinefamily.fr@SD" tvg-logo="https://admin.senderinfo.de/images/dUttbS.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ family
 http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8
-#EXTINF:-1 tvg-id="udave.uk" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/U%26Dave_%282024%29.svg/250px-U%26Dave_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",U&DAVE
-http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8
+#EXTINF:-1 tvg-id="udave.uk" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/U%26Dave_%282024%29.svg/250px-U%26Dave_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",U&Dave
+http://edge01.cdn.omxx.net/live/en/uk/unit/dave/index.m3u8
 #EXTINF:-1 tvg-id="udrama.uk" tvg-logo="" ,U&DRAMA
 http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8
 #EXTINF:-1 tvg-id="ugold.uk@ tvg-logo="" ,U&GOLD
