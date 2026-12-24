@@ -825,7 +825,7 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
 #EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/yve41C.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ frisson
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
-#EXTINF:-1 tvg-id="discovery.fr@SD" tvg-logo="https://admin.senderinfo.de/images/NmQo0K.png" tvg-country="FR" tvg-language="french" group-title="lifestyle",Discovery
+#EXTINF:-1 tvg-id="discovery.fr@SD" tvg-logo="https://pbs.twimg.com/profile_images/2003133137920913408/1BoRwySS_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="lifestyle",Discovery
 http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
 #EXTINF:-1 tvg-id="piwiplus.fr@SD" tvg-logo="https://admin.senderinfo.de/images/lkVfNE.png" tvg-country="FR" tvg-language="french" group-title="cartoon",Piwi+
 http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
