@@ -49,7 +49,7 @@ http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8
 http://edge01.cdn.omxx.net/live/en/uk/unit/utv/index.m3u8
 #EXTINF:-1,U&YESTERDAY
 http://edge01.cdn.omxx.net/live/en/uk/unit/yesterday/index.m3u8
-#EXTINF:-1,itv1
+#EXTINF:-1,itv1 HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
 #EXTINF:-1,itv2 HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/itv_2_hd/index.m3u8
