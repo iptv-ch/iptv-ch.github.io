@@ -863,3 +863,5 @@ http://edge01.cdn.omxx.net/live/en/uk/unit/gold/index.m3u8
 http://edge01.cdn.omxx.net/live/en/uk/unit/utv/index.m3u8 
 #EXTINF:-1 tvg-id="yesterday.uk" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/U%26Yesterday_%282024%29.svg/250px-U%26Yesterday_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",U&YESTERDAY
 http://edge01.cdn.omxx.net/live/en/uk/unit/yesterday/index.m3u8
+#EXTINF:-1 tvg-id="eurosport1.fr" tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" tvg-country="FR" tvg-language="french" group-title="sport",EUROSPORT1
+http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
