@@ -1,68 +1,69 @@
-47
+#EXTM3U
+#EXTINF:-1,47
 http://edge01.cdn.omxx.net/live/en/uk/unit/4_seven/index.m3u8
-Film4 HD
+#EXTINF:-1,Film4 HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/film_4/index.m3u8
-More4
+#EXTINF:-1,More4
 http://edge01.cdn.omxx.net/live/en/uk/unit/more_4/index.m3u8
-Channel 5 HD
+#EXTINF:-1,Channel 5 HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/channel_5_hd/index.m3u8
-Select 5
+#EXTINF:-1,Select 5
 http://edge01.cdn.omxx.net/live/en/uk/unit/5_select/index.m3u8
-Star 5
+#EXTINF:-1,Star 5
 http://edge01.cdn.omxx.net/live/en/uk/unit/5_star/index.m3u8
-5 USA
+#EXTINF:-1,5 USA
 http://edge01.cdn.omxx.net/live/en/uk/unit/5_usa/index.m3u8 loop
-BBC ONE HD
+#EXTINF:-1,BBC ONE HD
 http://edge01.cdn.omxx.net/live/en/uk/bbc/bbc_1_hd/index.m3u8
-BBC TWO HD
+#EXTINF:-1,BBC TWO HD
 http://edge01.cdn.omxx.net/live/en/uk/bbc/bbc_2/index.m3u8
-BBC THREE HD
+#EXTINF:-1,BBC THREE HD
 http://edge01.cdn.omxx.net/live/en/uk/bbc/bbc_3_hd/index.m3u8
-BBC PARLIAMENT HD
+#EXTINF:-1,BBC PARLIAMENT HD
 http://edge01.cdn.omxx.net/live/en/uk/bbc/bbc_parliament/index.m3u8
-BBC NEWS HD
+#EXTINF:-1,BBC NEWS HD
 http://edge01.cdn.omxx.net/live/en/uk/bbc/bbc_news_hd/index.m3u8
-BLOOMBERG HD
+#EXTINF:-1,BLOOMBERG HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/bloomberg_hd/index.m3u8
-Challenge HD
+#EXTINF:-1,Challenge HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/challenge/index.m3u8
-Channel 4 HD
+#EXTINF:-1,Channel 4 HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/channel_4_hd/index.m3u8
-E4
+#EXTINF:-1,E4
 http://edge01.cdn.omxx.net/live/en/uk/unit/e4_hd/index.m3u8 loop
-Euronews.
+#EXTINF:-1,Euronews.
 http://edge01.cdn.omxx.net/live/en/uk/unit/euronews/index.m3u8
-food network loop buggy
+#EXTINF:-1,food network loop buggy
 http://edge01.cdn.omxx.net/live/en/uk/unit/food_network/index.m3u8
-FRANCE 24 HD
+#EXTINF:-1,FRANCE 24 HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/france_24/index.m3u8
-GBNews HD
+#EXTINF:-1,GBNews HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/gb_news/index.m3u8
-U&GOLD HD
+#EXTINF:-1,U&GOLD HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/gold/index.m3u8
-U&DRAMA
+#EXTINF:-1,U&DRAMA
 http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8
-U&DAVE
+#EXTINF:-1,U&DAVE
 http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8
-U&TV
+#EXTINF:-1,U&TV
 http://edge01.cdn.omxx.net/live/en/uk/unit/utv/index.m3u8
-U&YESTERDAY
+#EXTINF:-1,U&YESTERDAY
 http://edge01.cdn.omxx.net/live/en/uk/unit/yesterday/index.m3u8
-itv1
+#EXTINF:-1,itv1
 http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
-itv2 HD
+#EXTINF:-1,itv2 HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/itv_2_hd/index.m3u8
-itv3 HD
+#EXTINF:-1,itv3 HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/itv_3_hd/index.m3u8
-That's rock HD
+#EXTINF:-1,That's rock HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/now_rock/index.m3u8
-TRT WORLD HD
+#EXTINF:-1,TRT WORLD HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/trt_world_hd/index.m3u8
-REALLY
+#EXTINF:-1,REALLY
 http://edge01.cdn.omxx.net/live/en/uk/unit/really/index.m3u8
-talkSPORT HD
+#EXTINF:-1,talkSPORT HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/talksport/index.m3u8
-S4C HD
+#EXTINF:-1,S4C HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/s4c/index.m3u8
-stv HD
+#EXTINF:-1,stv HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/stv/index.m3u8
