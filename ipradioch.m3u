@@ -99,11 +99,11 @@ https://stream.srg-ssr.ch/srgssr/rsp/aac/96
 https://streaming.smartradio.ch:8502/stream
 #EXTINF:-1 tvg-logo="https://www.radioitalia.it/images/player_radioitalia_live.jpg" group-title="radio" radio="true",Radio Italia
 https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8
-#EXTINF:-1 tvg-logo="https://x.com/shotgunrider/status/583294199283347456/photo/1" group-title="radio" radio="true",Country Radio Switzerland
+#EXTINF:-1 tvg-logo="https://www.countryradio.ch/wp-content/uploads/elementor/thumbs/CRS_Logo_Rot_RGB_DL_ohne_www_transparent-qf623totvmmw6k48v6w4evdygj5hry45hmwjhy64s0.png" group-title="radio" radio="true",Country Radio Switzerland
 https://countryradioswitzerland.ice.infomaniak.ch/crs-128.mp3
 #EXTINF:-1 tvg-logo="https://dabcom.ch/upfiles/images/radio-tell-34510-S.jpg" group-title="radio" radio="true",Radio Tell
 https://radiotell.dmd2streaming.com/radiotell.mp3
-#EXTINF:-1 tvg-logo="https://radio-ch.com/wp-content/uploads/2024/03/GOAT-Radio-330x330.jpg" group-title="radio" radio="true",GOAT Radio
+#EXTINF:-1 tvg-logo="https://radio-ch.com/wp-content/uploads/2024/03/GOAT-Radio-330x330.jpg" group-title="radio" radio="true",GOAT Great Of All Time
 https://20min.dmd2streaming.com/20minuten_radio_64.aac
 #EXTINF:-1 tvg-logo="https://www.dab-swiss.ch/assets/images/sunradio_dab-swiss.png" group-title="radio" radio="true",Sunradio
 https://stream.sunradio.ch/live
@@ -229,7 +229,7 @@ https://edge17.streamonkey.net/radioluzern-live/stream/mp3
 https://stream01.radiologisch.ch/stream/
 #EXTINF:-1 tvg-logo="https://onedance.fm/img/Logo_RadioOneDance.png" group-title="radio" radio="true",Radio One Dance onedance.fm
 https://ice04.fluidstream.net/rn1_2.aac
-#EXTINF:-1 tvg-logo="https://youradio.fr/logo%20youradio%20OK%20milla%20sans%20fond.png" group-title="radio" radio="true",U Radio Your Radio
+#EXTINF:-1 tvg-logo="https://bo.uradio.ma/storage/streaming/U_RADIO.webp" group-title="radio" radio="true",Urban radio
 https://uradio-aac.ice.infomaniak.ch/uradio.aac
 #EXTINF:-1 tvg-logo="https://ams3.digitaloceanspaces.com/digris-website/media/_s/program/logo/343214036_1406595260118198_3496382128009767414_n-238f785ac0ecf8de.jpg" group-title="radio" radio="true",Radio Gwendalyn
 https://stream.radiojar.com/h6eddm4h9quvv
@@ -452,7 +452,7 @@ https://alpes1gap.ice.infomaniak.ch/alpes1gap-high.mp3
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1323224096520417283/Bq64CWEP_400x400.jpg" group-title="radio" radio="true",Alouette
 https://alouette.ice.infomaniak.ch/alouette-high.mp3
 #EXTINF:-1 tvg-logo="https://beaubfm.org/wordpress/wp-content/uploads/2025/11/2026-coeur.png" group-title="radio" radio="true",Beaub'FM
-https://beaubfm2.ice.infomaniak.ch/beaubfm2-96.mp3
+https://stream.beaubfm.org/live
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/968151868873560064/wazGbWk9_400x400.jpg" group-title="radio" radio="true",Clash FM
 https://clashfm.ice.infomaniak.ch/clashfm-128.aac
 #EXTINF:-1 tvg-logo="https://almacineradio.fr/wp-content/uploads/2024/11/2-logos.png" group-title="radio" radio="true",Clin d'Oeil FM 106.1
@@ -504,7 +504,7 @@ https://video.news.sky.com/snr/news/snrnews.mp3
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s310252/images/logod.png?t=639258597290000000" group-title="radio" radio="true",GBNews radio
 https://listen-gbnews.sharp-stream.com/gbnews.mp3
 #EXTINF:-1 tvg-logo="https://www.radiofmr.com/wp-content/themes/radiofmr/img/logo_2018_bleu.png" group-title="radio" radio="true",radio FMR Rumilly
-https://www.radiofmr.com/listen.pls
+http://www2.radiofmr.fr:9000/fmr-64k.aac
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/329/hot-radio-grenoble.384a0069.png" group-title="radio" radio="true",HOT RADIO
 https://st8.hotradio.fr/34
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1918312605472485376/bE31q9kW_400x400.jpg" group-title="radio" radio="true",ICI RADIO-CANADA INFO
