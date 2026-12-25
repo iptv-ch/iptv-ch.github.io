@@ -415,7 +415,7 @@ https://streams2.sofast.tv/vglive-sk-231198/index.m3u8
 https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e00855a9-5ea6-44da-a1d2-ec86f3cc29bb/5895133d-1e54-4165-9a38-20aa207ff391/1.m3u8
 #EXTINF:-1 tvg-id="adn.com" tvg-logo="https://picserve.netplus.ch/channels/fast_adn.png" tvg-country="FR" tvg-language="french" group-title="cartoons",ADN Animation Digital Network HD
 https://mtd-adn-netgem.otteravision.com/mtd/adn/adn_720p_high.m3u8
-#EXTINF:-1 tvg-id="figarotv.com" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Le_Figaro_TV_IDF_%282023%29.png/250px-Le_Figaro_TV_IDF_%282023%29.png" tvg-country="FR" tvg-language="french" group-title="news",Figaro TV HD
+#EXTINF:-1 tvg-id="figarotv.com" tvg-logo="https://pbs.twimg.com/profile_images/1724747584948891648/Y-8l46J1_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="news",Figaro TV HD
 https://static.lefigaro.fr/secom/tnt.m3u8
 #EXTINF:-1 tvg-id="canal32.fr" tvg-logo="https://www.canal32.fr/wp-content/uploads/2026/04/logo-canal-32.svg" tvg-country="FR" tvg-language="french" group-title="regional",Canal32 HD
 https://canal32-lineaire.b-cdn.net/master.m3u8
@@ -437,7 +437,7 @@ https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_
 https://adhtv.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
 #EXTINF:-1 tvg-id="equidia.fr" tvg-logo="https://admin.senderinfo.de/images/Y9e2Ej.png" tvg-country="FR" tvg-language="french" group-title="sport",Equidia HD
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
-#EXTINF:-1 tvg-id="www.plus.fifa.com" tvg-logo="https://images.seeklogo.com/logo-png/53/1/fifa-logo-png_seeklogo-537674.png" tvg-country="FR" tvg-language="french" group-title="sport",FIFA+ HD
+#EXTINF:-1 tvg-id="www.plus.fifa.com" tvg-logo="https://pbs.twimg.com/profile_images/1800424366703857665/cFuM2ynZ_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="sport",FIFA+ HD
 https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="www.haitinewstv.com" tvg-logo="https://haitinewstv.com/wp-content/uploads/2020/06/logo-hnews-logo-site-2.png" tvg-country="HT" tvg-language="Creole" group-title="news",Haiti News HD
 https://cdn.haititivi.com/website/haitinews/manifest.m3u8
@@ -456,7 +456,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinach-samsung
 https://bblackafrica.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8
 #EXTINF:-1 tvg-id="bblack.tv" tvg-logo="https://boomboxradio.ru/wp-content/uploads/2024/05/bblack-caribbean-tv-jpg.webp" tvg-country="FR" tvg-language="french" group-title="music",BB BLACK! Caribbean HD
 https://bblackcaribbean.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8
-#EXTINF:-1 tvg-id="ad.tv" tvg-logo="" tvg-country="FR" tvg-language="french" group-title="lifestyle" tvg-country="FR" tvg-language="french" group-title="music",ADTV HD
+#EXTINF:-1 tvg-id="ad.tv" tvg-logo="https://pbs.twimg.com/profile_images/1502220307372949506/gdNFYSIX_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="lifestyle" tvg-country="FR" tvg-language="french" group-title="music",ADTV HD
 http://bblackclassik.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8
 #EXTREM #EXTINF:-1 tvg-id=".fr" tvg-logo="https://www.mondeduloisir.fr/wp-content/uploads/2016/07/Logo3_URL_Slogan_Noir_MICRO.png" tvg-country="FR" tvg-language="french" group-title="lifestyle",MDL Monde Du Loisir TV HD
 #EXTREM http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
@@ -577,7 +577,7 @@ https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
 https://dash4.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="tvdecouverte.ch" tvg-logo="https://tvdecouverte.ch/wp-content/uploads/2022/11/Couleur_2_TVDecouverte-1536x277.png" tvg-country="CH" tvg-language="french" group-title="regional",TVD TV Découverte
 https://tvdecouverte.vedge.infomaniak.com/livecast/ik:tvdecouverte/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://gamako.net/iptv/logos/blacklogos/tv_logobbg.png" tvg-country="FR" tvg-language="french" group-title="news",LGF Talk
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066845853541666817/IZ01FHWj_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="news",LGF Talk
 https://edge16.vedge.infomaniak.com/livecast/ik:espacetv/chunklist.m3u8
 #EXTINF:-1 tvg-id="madrasfm.tv" tvg-logo="https://www.madrasfm.tv/wp-content/uploads/2021/02/cropped-ffffddsss2.png" tvg-country="FR" tvg-language="french" group-title="music",Madras FM TV HD
 https://madrasfmtv.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
@@ -639,7 +639,7 @@ https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
 https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/3d98c73d-ddae-4260-a640-e2e443a0b6ce/27173802-f7ef-4e18-ab7e-f4c2e3da9326/2.m3u8
 #EXTINF:-1 tvg-name="wired2fish" tvg-logo="https://picserve.netplus.ch/channels/fast_wired2fish.png" tvg-country="GB" tvg-language="english" group-title="sport",Wired2fish
 https://b0530716d58747539cefbb49fbcf833c.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-80-WIRED2FISH-SPORTSTRIBALTV/16dd0c46-4f8b-457b-b84c-7e3ecc8a9059/0.m3u8
-#EXTINF:-1 tvg-id="tvrinfo.ro" tvg-logo="https://tvrinfo.ro/wp-content/themes/tvr/images/white-logo.svg" tvg-country="RO" tvg-language="Romanian" group-title="news",TVR INFO Romania INFO HD
+#EXTINF:-1 tvg-id="tvrinfo.ro" tvg-logo="https://pbs.twimg.com/profile_images/1735206882116071424/5BMjSReZ_400x400.jpg" tvg-country="RO" tvg-language="Romanian" group-title="news",TVR INFO Romania INFO HD
 https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/index.m3u8
 #EXTINF:-1 tvg-id="RTL.lu" tvg-logo="https://pbs.twimg.com/profile_images/1651271217939087360/G9W-n6zI_400x400.png" tvg-country="LU" tvg-language="Lëtzebuergesch" group-title="generalist",RTL Luxembourg HD
 https://stream.rtl.lu/data/live/tele/channel1/720p.m3u8
@@ -677,7 +677,7 @@ https://pb-xr8iccrw35yso.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73d
 https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
 #EXTINF:-1 tvg-id="qs24tv.ch" tvg-logo="https://www.qs24.tv/images/Logo-Gesundheitskompas-weiss-9000.png" tvg-country="CH" tvg-language="german" group-title="lifestyle",QS24.TV HD
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/126101/126101_264_live.m3u8
-#EXTINF:-1 tvg-id="classcnbc.it" tvg-logo="https://classcnbc.it/" tvg-country="IT" tvg-language="italia" group-title="news",Class CNBC IT HD
+#EXTINF:-1 tvg-id="classcnbc.it" tvg-logo="https://pbs.twimg.com/profile_images/2016751702364585984/G6qP-hCn_400x400.jpg" tvg-country="IT" tvg-language="italia" group-title="news",Class CNBC IT HD
 https://d1t2v0gs1xcf0l.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y3ddf6plueqkw/d1f46cc7-20fb-49fa-8357-925d31c9eeeb/0.m3u8
 #EXTINF:-1 tvg-id="Time2rlx.ch" tvg-logo="https://i.imgur.com/WYuW9I5.png" tvg-country="CH" tvg-language="EN" group-title="lifestyle",time2Rlx HD
 https://amg00735-amg00735c51-wedotv-eu-7283.playouts.now.amagi.tv/playlist.m3u8
@@ -697,11 +697,11 @@ https://video1.getstreamhosting.com:1936/NextTV/live/main_stream.m3u8
 https://video1.getstreamhosting.com:1936/StarPlusNovelas/live/main_stream.m3u8
 #EXTINF:-1 tvg-id="TV5MondeEurope.fr@SD" tvg-logo="https://w7.pngwing.com/pngs/92/18/png-transparent-logo-europe-tv5monde-brand-trademark-ultra-europe-logo-television-blue-text.png" tvg-country="FR" tvg-language="french" group-title="generalist",TV5Monde Europe HD
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8
-#EXTINF:-1 tvg-id="TV5MONDEChefs.fr@SD" tvg-country="FR" tvg-language="french" group-title="lifestyle",TV5MONDE Chefs HD
+#EXTINF:-1 tvg-id="TV5MONDEChefs.fr@SD" tvg-logo="https://pbs.twimg.com/profile_images/1975091354045722624/fsNVI-nY_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="lifestyle",TV5MONDE+ Chefs HD
 https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 #EXTINF:-1 tvg-id="blacktvs.com@SD" tvg-logo="https://blacktvs.com/wp-content/uploads/2021/10/My-Post-22-ccc84d3d8eff6cdfb7c3e4ad79005e04.jpg" tvg-country="EN" tvg-language="english" group-title="generalist",Black TVs HD
 https://stream.ott.tvstartup.com/975c1980-ef2a-413f-bf4f-88c3a9684530/master.m3u8
-#EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-logo="https://admin.senderinfo.de/images/4DiEUK.png" tvg-country="FR" tvg-language="french" group-title="movie",SciFi HD
+#EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-logo="https://pbs.twimg.com/profile_images/2104598517440188416/V9tLFSK8_400x400.png" tvg-country="FR" tvg-language="french" group-title="movie",SciFi HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Automotolachaine.fr@SD" tvg-logo="https://admin.senderinfo.de/images/BGtsb9.png" tvg-country="FR" tvg-language="french" group-title="sport",AUTOMOTO HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
@@ -717,7 +717,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u
 https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="LaUne.be@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/RTBF_la_une_logo_2025.svg/langfr-960px-RTBF_la_une_logo_2025.svg.png" tvg-country="BE" tvg-language="french" group-title="generalist",rtbf La une
 http://41.205.93.154/LA-UNE/index.m3u8
-#EXTINF:-1 tvg-id="Matele.be@SD" tvg-logo="https://i.imgur.com/.png" tvg-country="BE" tvg-language="french" group-title="regional",MATELE
+#EXTINF:-1 tvg-id="Matele.be@SD" tvg-logo="https://www.matele.be/layouts/defaut/ALL/files/matele-logo-couleur.png" tvg-country="BE" tvg-language="french" group-title="regional",MATELE
 https://live.matele.be/hls/live.m3u8
 #EXTINF:-1 tvg-id="M6music.fr@SD" tvg-logo="https://admin.senderinfo.de/images/7DKZ8d.png" tvg-country="FR" tvg-language="french" group-title="music",M6music
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
@@ -853,15 +853,13 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_club/index.m3u8
 #EXTINF:-1 tvg-id="cinefamily.fr@SD" tvg-logo="https://admin.senderinfo.de/images/dUttbS.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ family
 http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8
-#EXTINF:-1 tvg-id="udave.uk" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/U%26Dave_%282024%29.svg/250px-U%26Dave_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",U&Dave
+#EXTINF:-1 tvg-id="udave.uk" tvg-logo="https://admin.senderinfo.de/images/UQu7g4.png" tvg-country="UK" tvg-language="english" group-title="movie",U&Dave
 http://edge01.cdn.omxx.net/live/en/uk/unit/dave/index.m3u8
-#EXTINF:-1 tvg-id="udrama.uk" tvg-logo="" ,U&DRAMA
+#EXTINF:-1 tvg-id="udrama.uk" tvg-logo="https://admin.senderinfo.de/images/9MIfTP.png" tvg-country="UK" tvg-language="english" group-title="movie",U&DRAMA
 http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8
-#EXTINF:-1 tvg-id="ugold.uk@ tvg-logo="" ,U&GOLD
+#EXTINF:-1 tvg-id="ugold.uk@ tvg-logo="https://pbs.twimg.com/profile_images/1854114222533394432/-58pSVbw_400x400.jpg" tvg-country="UK" tvg-language="english" group-title="movie",U&GOLD
 http://edge01.cdn.omxx.net/live/en/uk/unit/gold/index.m3u8
-#EXTINF:-1 tvg-id="utv.uk" tvg-logo="",U&TV
-http://edge01.cdn.omxx.net/live/en/uk/unit/utv/index.m3u8 
-#EXTINF:-1 tvg-id="yesterday.uk" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/U%26Yesterday_%282024%29.svg/250px-U%26Yesterday_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",U&YESTERDAY
+#EXTINF:-1 tvg-id="yesterday.uk" tvg-logo="https://pbs.twimg.com/profile_images/1812778382142099456/Oq3tYaO5_400x400.jpg" tvg-country="UK" tvg-language="english" group-title="movie",U&YESTERDAY
 http://edge01.cdn.omxx.net/live/en/uk/unit/yesterday/index.m3u8
 #EXTINF:-1 tvg-id="eurosport1.fr" tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" tvg-country="FR" tvg-language="french" group-title="sport",EUROSPORT1
 http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
