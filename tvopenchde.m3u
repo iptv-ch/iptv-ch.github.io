@@ -49,8 +49,8 @@ rtp://239.186.64.19:10000
 rtp://239.186.66.109:10000
 #EXTINF:-1 tvg-id="PULSacht.ch" tvg-name="Puls acht CH" tvg-logo="https://static.epg.best/ch/PULSacht.ch.png" tvg-chno="254" channel-id="254",Puls acht HD
 rtp://239.186.68.191:10000
-#EXTINF:-1 tvg-id="r-9.at" tvg-name="R-9 AT" tvg-logo="https://static.epg.best/at/r-9.at.png" tvg-chno="255" channel-id="255",R9 Oesterreich HD
-rtp://239.186.68.248:10000
+#EXTREM #EXTINF:-1 tvg-id="r-9.at" tvg-name="R-9 AT" tvg-logo="https://static.epg.best/at/r-9.at.png" tvg-chno="255" channel-id="255",R9 Oesterreich HD
+#EXTREM rtp://239.186.68.248:10000
 #EXTINF:-1 tvg-id="RBB.de" tvg-name="RBB DE" tvg-logo="https://static.epg.best/de/RBB.de.png" tvg-chno="257" channel-id="257",rbb HD
 rtp://239.186.68.157:10000
 #EXTINF:-1 tvg-id="RTL.de" tvg-name="RTL DE" tvg-logo="https://static.epg.best/de/RTL.de.png" tvg-chno="260" channel-id="260",RTL CH
@@ -107,8 +107,8 @@ rtp://239.186.68.175:10000
 rtp://239.186.68.97:10000
 #EXTINF:-1 tvg-id="HelvetiaOneTV.ch" tvg-name="HelvetiaOneTV CH" tvg-logo="" tvg-chno="https://static.epg.best/ch/HelvetiaOneTV.ch.png" channel-id="" group-title="(Generalist)",Helvetia One TV HD
 rtp://239.186.70.103:10000
-#EXTINF:-1 tvg-id="DF1.de" tvg-name="DF1 DE" tvg-logo="https://static.epg.best/ch/DF1.de.png" tvg-chno="" channel-id="",DF1 HD
-rtp://239.186.68.93:10000
+#EXTREM #EXTINF:-1 tvg-id="DF1.de" tvg-name="DF1 DE" tvg-logo="https://static.epg.best/ch/DF1.de.png" tvg-chno="" channel-id="",DF1 HD
+#EXTREM rtp://239.186.68.93:10000
 #EXTREM:regio
 #EXTINF:-1 tvg-id="DavosKlosters.ch" tvg-name="Davos Klosters CH" tvg-logo="https://static.epg.best/ch/DavosKlosters.ch.png" tvg-chno="200" channel-id="200",Davos Klosters HD
 rtp://239.186.68.216:10000
@@ -160,10 +160,10 @@ rtp://239.186.70.4:10000
 rtp://239.186.84.171:10000
 #EXTINF:-1 ,Network TV HD
 rtp://239.186.84.173:10000
-#EXTINF:-1 ,SYLT1 HD
-rtp://239.186.70.126:10000
-#EXTINF:-1,Hohenrausch HD
-rtp://239.186.70.140:10000
+#EXTREM #EXTINF:-1 ,SYLT1 HD
+#EXTREM rtp://239.186.70.126:10000
+#EXTREM #EXTINF:-1,Hohenrausch HD
+#EXTREM rtp://239.186.70.140:10000
 #EXTINF:-1,canalb D HD
 rtp://239.186.70.173:10000
 #EXTREM:kinder
@@ -173,8 +173,8 @@ rtp://239.186.66.202:10000
 rtp://239.186.68.28:10000
 #EXTINF:-1 tvg-id="DisneyChannel.de" tvg-name="Disney Channel DE" tvg-logo="https://static.epg.best/de/DisneyChannel.de.png" tvg-chno="203" channel-id="203",Disney Channel
 rtp://239.186.64.116:10000
-#EXTINF:-1 tvg-id="RiC.de" tvg-name="RiC DE" tvg-logo="https://static.epg.best/de/RiC.de.png" tvg-chno="206" channel-id="206",RiC
-rtp://239.186.64.129:10000
+#EXTREM #EXTINF:-1 tvg-id="RiC.de" tvg-name="RiC DE" tvg-logo="https://static.epg.best/de/RiC.de.png" tvg-chno="206" channel-id="206",RiC
+#EXTREM rtp://239.186.64.129:10000
 #EXTREM:Aktuelle Nachrichten
 #EXTINF:-1 tvg-id="SRFInfo.ch" tvg-name="SF Info CH" tvg-logo="https://static.epg.best/ch/SRFInfo.ch.png" tvg-chno="286" channel-id="286",SRF info FHD
 rtp://239.186.76.23:10000
@@ -188,31 +188,31 @@ rtp://239.186.68.32:10000
 rtp://239.186.70.119:10000
 #EXTINF:-1 tvg-id="Welt.de" tvg-name="Welt DE" tvg-logo="https://static.epg.best/de/Welt.de.png" tvg-chno="336" channel-id="336",WeLT
 rtp://239.186.64.30:10000
-#EXTINF:-1 tvg-id="justcooking.de" tvg-name="JustCooking DE" tvg-logo="" tvg-chno="https://static.epg.best/de/justcooking.de.png" channel-id="" group-title="(kuche)",justcooking.tv
-rtp://239.186.74.150:10000
+#EXTREM #EXTINF:-1 tvg-id="justcooking.de" tvg-name="JustCooking DE" tvg-logo="" tvg-chno="https://static.epg.best/de/justcooking.de.png" channel-id="" group-title="(kuche)",justcooking.tv
+#EXTREM rtp://239.186.74.150:10000
 #EXTREM:film, comedy, doku
 #EXTINF:-1 tvg-id="StarTV.ch" tvg-name="Star TV CH" tvg-logo="https://static.epg.best/ch/StarTV.ch.png" tvg-chno="288" channel-id="288",STAR TV CH HD
 rtp://239.186.68.188:10000
 #EXTINF:-1 tvg-id="N24Doku.de" tvg-name="N24 Doku DE" tvg-logo="https://static.epg.best/de/N24Doku.de.png" tvg-chno="235" channel-id="235",N24 Doku
 rtp://239.186.66.232:10000
-#EXTINF:-1 ,Deutscher Bundestag HD
-rtp://239.186.84.174:10000
-#EXTINF:-1 ,DOKUSAT HD
-rtp://239.186.70.42:10000
+#EXTREM #EXTINF:-1 ,Deutscher Bundestag HD
+#EXTREM rtp://239.186.84.174:10000
+#EXTREM #EXTINF:-1 ,DOKUSAT HD
+#EXTREM rtp://239.186.70.42:10000
 #EXTREM:religion
-#EXTINF:-1 tvg-id="BibelTV.de" tvg-name="Bibel TV DE" tvg-logo="https://static.epg.best/de/BibelTV.de.png" tvg-chno="192" channel-id="192",bibel.TV HD
-rtp://239.186.68.148:10000
-#EXTINF:-1 tvg-id="HopeChannelInt.de" tvg-name="Hope Channel DE" tvg-logo="https://static.epg.best/de/HopeChannel.de.png" tvg-chno="215" channel-id="215",HopeTV HD
-rtp://239.186.68.251:10000
-#EXTINF:-1 tvg-id="KTV.de" tvg-name="K-TV DE" tvg-logo="https://static.epg.best/de/KTV.de.png" tvg-chno="227" channel-id="227",k-tv HD
-rtp://239.186.84.137:10000
+#EXTREM #EXTINF:-1 tvg-id="BibelTV.de" tvg-name="Bibel TV DE" tvg-logo="https://static.epg.best/de/BibelTV.de.png" tvg-chno="192" channel-id="192",bibel.TV HD
+#EXTREM rtp://239.186.68.148:10000
+#EXTREM #EXTINF:-1 tvg-id="HopeChannelInt.de" tvg-name="Hope Channel DE" tvg-logo="https://static.epg.best/de/HopeChannel.de.png" tvg-chno="215" channel-id="215",HopeTV HD
+#EXTREM rtp://239.186.68.251:10000
+#EXTREM #EXTINF:-1 tvg-id="KTV.de" tvg-name="K-TV DE" tvg-logo="https://static.epg.best/de/KTV.de.png" tvg-chno="227" channel-id="227",k-tv HD
+#EXTREM rtp://239.186.84.137:10000
 #EXTINF:-1 ,I-TV HD (deu)
 rtp://239.186.70.91:10000
 #EXTREM:reise
-#EXTINF:-1 tvg-id="ArcadiaTV.ro" tvg-name="Arcadia TV RO" tvg-logo="https://static.epg.best/ro/ArcadiaTV.ro.png" tvg-chno="" channel-id="" ,ARCADIA WORLD TV HD
-rtp://239.186.84.1:10000
-#EXTINF:-1 tvg-id="MarcoPoloTV.de" tvg-name="Marco Polo TV DE" tvg-logo="https://static.epg.best/de/MarcoPoloTV.de.png" tvg-chno="" channel-id="",MARCO POLO TV HD
-rtp://239.186.84.60:10000
+#EXTREM #EXTINF:-1 tvg-id="ArcadiaTV.ro" tvg-name="Arcadia TV RO" tvg-logo="https://static.epg.best/ro/ArcadiaTV.ro.png" tvg-chno="" channel-id="" ,ARCADIA WORLD TV HD
+#EXTREM rtp://239.186.84.1:10000
+#EXTREM #EXTINF:-1 tvg-id="MarcoPoloTV.de" tvg-name="Marco Polo TV DE" tvg-logo="https://static.epg.best/de/MarcoPoloTV.de.png" tvg-chno="" channel-id="",MARCO POLO TV HD
+#EXTREM rtp://239.186.84.60:10000
 #EXTREM:sport
 #EXTINF:-1 tvg-id="BlueZoomD.ch" tvg-name="Blue Zoom D CH" tvg-logo="https://static.epg.best/ch/BlueZoomD.ch.png" tvg-chno="317" channel-id="317",blue ZOOM D HD
 rtp://239.186.68.155:10000
@@ -224,13 +224,13 @@ rtp://239.186.84.17:10000
 rtp://239.186.84.80:10000
 #EXTINF:-1 tvg-id="gametv.ch" tvg-name="GameTV CH" tvg-logo="https://static.epg.best/ch/Gametv.ch.png" tvg-chno="289" channel-id="289",GAMETV CH HD
 rtp://239.186.70.10:10000
-#EXTINF:-1,More Than Sports TV Deutsch
-rtp://239.186.66.241:10000
-#EXTINF:-1 ,just.fishing
-rtp://239.186.74.157:10000
+#EXTREM #EXTINF:-1,More Than Sports TV Deutsch
+#EXTREM rtp://239.186.66.241:10000
+#EXTREM #EXTINF:-1 ,just.fishing
+#EXTREM rtp://239.186.74.157:10000
 #EXTREM:Werbung
-#EXTINF:-1 tvg-id="HSE24.de" tvg-name="HSE24 DE" tvg-logo="https://static.epg.best/de/HSE24.de.png" tvg-chno="218" channel-id="218",HSE HD
-rtp://239.186.84.162:10000
+#EXTREM #EXTINF:-1 tvg-id="HSE24.de" tvg-name="HSE24 DE" tvg-logo="https://static.epg.best/de/HSE24.de.png" tvg-chno="218" channel-id="218",HSE HD
+#EXTREM rtp://239.186.84.162:10000
 #EXTREM:music
 #EXTINF:-1 tvg-id="pilatus.ch" tvg-name="Pilatus CH" tvg-logo="https://static.epg.best/ch/pilatus.ch.png" tvg-chno="190" channel-id="190",radio Pilatus HD
 rtp://239.186.68.104:10000
@@ -240,23 +240,23 @@ rtp://239.186.70.97:10000
 rtp://239.186.70.9:10000
 #EXTINF:-1 tvg-id="AW2.de" tvg-name="AW2 DE" tvg-logo="https://static.epg.best/de/AW2.de.png" tvg-chno="" channel-id="",AW2 HD
 rtp://239.186.84.22:10000
-#EXTINF:-1 ,stimmungsgarten.tv
-rtp://239.186.74.148:10000
-#EXTINF:-1 tvg-id="ONEmusic.de" tvg-name="One Music DE" tvg-logo="https://static.epg.best/de/onemusic.de.png" tvg-chno="" channel-id="",ONE 1 Music TV HD
-rtp://239.186.70.214:10000
-#EXTINF:-1 tvg-id="ZWEImusic.de" tvg-name="Zwei Music DE" tvg-logo="https://static.epg.best/de/zweimusic.de.png" tvg-chno="" channel-id="",ZWEI 2 Music TV HD
-rtp://239.186.70.204:10000
-#EXTINF:-1 tvg-id="Folx.de" tvg-name="Folx DE" tvg-logo="https://static.epg.best/de/folx.de.png" tvg-chno="" channel-id="",Folx Music Television HD
-rtp://239.186.68.121:10000
-#EXTINF:-1 tvg-id="melodietv.at" tvg-name="Melodie.tv AT" tvg-logo="https://static.epg.best/at/melodietv.at.png" tvg-chno="231" channel-id="231",Melodie.tv
-rtp://239.186.74.15:10000
-#EXTINF:-1 tvg-id="SCHLAGERPARADIES.de" tvg-name="SCHLAGER PARADIES DE" tvg-logo="https://static.epg.best/de/SCHLAGERPARADIES.de.png" tvg-chno="" channel-id="",SCHLAGER PARADIES TV HD / Sonnenklar.tv HD
-rtp://239.186.84.37:10000
+#EXTREM #EXTINF:-1 ,stimmungsgarten.tv
+#EXTREM rtp://239.186.74.148:10000
+#EXTREM #EXTINF:-1 tvg-id="ONEmusic.de" tvg-name="One Music DE" tvg-logo="https://static.epg.best/de/onemusic.de.png" tvg-chno="" channel-id="",ONE 1 Music TV HD
+#EXTREM rtp://239.186.70.214:10000
+#EXTREM #EXTINF:-1 tvg-id="ZWEImusic.de" tvg-name="Zwei Music DE" tvg-logo="https://static.epg.best/de/zweimusic.de.png" tvg-chno="" channel-id="",ZWEI 2 Music TV HD
+#EXTREM rtp://239.186.70.204:10000
+#EXTREM #EXTINF:-1 tvg-id="Folx.de" tvg-name="Folx DE" tvg-logo="https://static.epg.best/de/folx.de.png" tvg-chno="" channel-id="",Folx Music Television HD
+#EXTREM rtp://239.186.68.121:10000
+#EXTREM #EXTINF:-1 tvg-id="melodietv.at" tvg-name="Melodie.tv AT" tvg-logo="https://static.epg.best/at/melodietv.at.png" tvg-chno="231" channel-id="231",Melodie.tv
+#EXTREM rtp://239.186.74.15:10000
+#EXTREM #EXTINF:-1 tvg-id="SCHLAGERPARADIES.de" tvg-name="SCHLAGER PARADIES DE" tvg-logo="https://static.epg.best/de/SCHLAGERPARADIES.de.png" tvg-chno="" channel-id="",SCHLAGER PARADIES TV HD / Sonnenklar.tv HD
+#EXTREM rtp://239.186.84.37:10000
 #EXTINF:-1 tvg-id="DeutschesMusikFernsehen.de" tvg-name="Deutsches Musik Fernsehen DE" tvg-logo="https://static.epg.best/de/DeutschesMusikFernsehen.de.png" tvg-chno="202" channel-id="202",DMF Deutsches Musik Fernsehen HD
 rtp://239.186.70.96:10000
 #EXTINF:-1 tvg-id="Musig24.ch" tvg-name="Musig24 CH" tvg-logo="https://static.epg.best/ch/Musig24.ch.png" tvg-chno="234" channel-id="234",musig24 HD
 rtp://239.186.68.207:10000
-#EXTINF:-1 tvg-id="SchlagerDeluxe.de" tvg-name="Schlager Deluxe DE" tvg-logo="https://static.epg.best/de/SchlagerDeluxe.de.png" tvg-chno="121" channel-id="121",SCHLAGER DELUXE
-rtp://239.186.74.105:10000
+#EXTREM #EXTINF:-1 tvg-id="SchlagerDeluxe.de" tvg-name="Schlager Deluxe DE" tvg-logo="https://static.epg.best/de/SchlagerDeluxe.de.png" tvg-chno="121" channel-id="121",SCHLAGER DELUXE
+#EXTREM rtp://239.186.74.105:10000
 #EXTINF:-1,TELEGOLD HD (deu)
 rtp://239.186.68.53:10000
