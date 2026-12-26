@@ -806,7 +806,7 @@ https://amg01866-amg01866c6-amgplt0201.playout.now3.amagi.tv/1080p-de/index.m3u8
 #EXTINF:-1 tvg-id="padel-time.tv" tvg-logo="https://padel-time.tv/brand/padeltime-mark.webp" tvg-country="NL" tvg-language="english" group-title="sport",Padel-time.tv
 https://padel-time.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
-http://92.5.166.217:3000/direct/1295685361
+http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
 #EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
 http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="RFMTV@SD" tvg-logo="https://admin.senderinfo.de/images/2Kn8KR.png" tvg-country="FR" tvg-language="french" group-title="music",RFMTV
