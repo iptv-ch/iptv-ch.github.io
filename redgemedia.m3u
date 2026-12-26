@@ -211,6 +211,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/stingray_classica/live.livx/pla
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="trtturk.tr" group-title="generalist",TRT TURK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="nautical.uk" group-title="sport",NAUTICAL CHANNEL
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nautical/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="mediaset_italia.it" group-title="generalist",Mediaset Italia scrambled
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_italia/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rtl.de" group-title="generalist",RTL scrambled
