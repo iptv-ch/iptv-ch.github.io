@@ -32,14 +32,14 @@ rtp://239.186.68.134:10000
 rtp://239.186.70.41:10000
 #EXTINF:-1 tvg-id="C232.api.telerama.fr" tvg-name="TV5MONDE EUROPE" tvg-logo="http://static.epg.best/fr/TV5MondeEurope.fr.png" tvg-chno="31" channel-id="31",TV5 MONDE EUROPE HD
 rtp://239.186.84.54:10000
-#EXTINF:-1 tvg-id="C110.api.telerama.fr" tvg-name="KTO FR" tvg-logo="http://static.epg.best/fr/KTO.fr.png" tvg-chno="32" channel-id="32",KtO
-rtp://239.186.64.148:10000
-#EXTINF:-1 tvg-id="ORTB.bj" tvg-name="ORTB BJ" tvg-logo="http://static.epg.best/bj/ORTB.bj.png" tvg-chno="90" channel-id="90",ortb
-rtp://239.186.74.97:10000
+#EXTREM #EXTINF:-1 tvg-id="C110.api.telerama.fr" tvg-name="KTO FR" tvg-logo="http://static.epg.best/fr/KTO.fr.png" tvg-chno="32" channel-id="32",KtO
+#EXTREM rtp://239.186.64.148:10000
+#EXTREM #EXTINF:-1 tvg-id="ORTB.bj" tvg-name="ORTB BJ" tvg-logo="http://static.epg.best/bj/ORTB.bj.png" tvg-chno="90" channel-id="90",ortb
+#EXTREM rtp://239.186.74.97:10000
 #EXTINF:-1,TV MONACO HD
 rtp://239.186.68.167:10000
-#EXTINF:-1 tvg-id="" tvg-name="T18 FR" tvg-logo="http://static.epg.best/fr/t18.fr.png" tvg-chno="20" channel-id="20",T18 HD
-rtp://239.186.70.24:10000
+#EXTREM #EXTINF:-1 tvg-id="" tvg-name="T18 FR" tvg-logo="http://static.epg.best/fr/t18.fr.png" tvg-chno="20" channel-id="20",T18 HD
+#EXTREM rtp://239.186.70.24:10000
 #EXTREM:Cinema Series Films Comédies
 #EXTINF:-1 tvg-id="C1404.api.telerama.fr" tvg-name="TF1 Séries Films FR" tvg-logo="https://static.epg.best/fr/TF1SeriesFilms.fr.png" tvg-chno="" channel-id="",TF1 Series Films HD
 rtp://239.186.68.133:10000
@@ -61,14 +61,14 @@ rtp://239.186.68.196:10000
 rtp://239.186.70.30:10000
 #EXTINF:-1 tvg-id="C112.api.telerama.fr" tvg-name="LCI FR" tvg-logo="http://static.epg.best/fr/lci.fr.png" tvg-chno="28" channel-id="28",LCI HD La Chaine Info HD
 rtp://239.186.68.241:10000
-#EXTINF:-1 tvg-id="C234.api.telerama.fr" tvg-name="LCP Public Sénat" tvg-logo="http://static.epg.best/fr/LaChaineParlementaire.fr.png" tvg-chno="15" channel-id="15",LCP Public Sénat HD
-rtp://239.186.84.35:10000
+#EXTREM #EXTINF:-1 tvg-id="C234.api.telerama.fr" tvg-name="LCP Public Sénat" tvg-logo="http://static.epg.best/fr/LaChaineParlementaire.fr.png" tvg-chno="15" channel-id="15",LCP Public Sénat HD
+#EXTREM rtp://239.186.84.35:10000
 #EXTINF:-1 tvg-id="C140.api.telerama.fr" tvg-name="Euronews" tvg-logo="http://static.epg.best/fr/Euronews.fr.png" tvg-chno="80" channel-id="80",euronews. F HD
 rtp://239.186.70.148:10000
 #EXTINF:-1 tvg-id="C529.api.telerama.fr" tvg-name="France 24" tvg-logo="http://static.epg.best/fr/France24f.fr.png" tvg-chno="63" channel-id="63",France24 HD
 rtp://239.186.70.125:10000
-#EXTINF:-1 tvg-id="C781.api.telerama.fr" tvg-name="I24news" tvg-logo="http://static.epg.best/il/i24news.il.png" tvg-chno="67" channel-id="67",i24 NEWS F HD
-rtp://239.186.70.102:10000
+#EXTREM #EXTINF:-1 tvg-id="C781.api.telerama.fr" tvg-name="I24news" tvg-logo="http://static.epg.best/il/i24news.il.png" tvg-chno="67" channel-id="67",i24 NEWS F HD
+#EXTREM rtp://239.186.70.102:10000
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="http://static.epg.best/ch/conseilnational.png" tvg-chno="" channel-id="",Conseil National Suisse
 rtp://239.186.70.127:10000
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="http://static.epg.best/ch/conseilnational.png" tvg-chno="" channel-id="",Conseil Etats Suisse
@@ -108,7 +108,7 @@ rtp://239.186.70.11:10000
 rtp://239.186.70.104:10000
 #EXTINF:-1 tvg-id="carac5.ch" tvg-name="carac5 CH" tvg-logo="http://static.epg.best/ch/carac5.ch.png" tvg-chno="" channel-id="87",carac5 HD
 rtp://239.186.68.208:10000
-#EXTINF:-1 ,tvg-id="RhoneTV.ch" tvg-name="	Rhone TV CH" tvg-logo="https://static.epg.best/ch/Rhone.ch.png" tvg-chno="" channel-id="", Rhone TV HD
+#EXTINF:-1 tvg-id="RhoneTV.ch" tvg-name="Rhone TV CH" tvg-logo="https://static.epg.best/ch/Rhone.ch.png" tvg-chno="" channel-id="",Rhône TV HD
 rtp://239.186.84.172:10000
 #EXTINF:-1 tvg-id="tvm3.ch" tvg-name="tvm3 CH" tvg-logo="http://static.epg.best/ch/tvm3.ch.png" tvg-chno="" channel-id="",tvm3 HD
 rtp://239.186.70.21:10000
