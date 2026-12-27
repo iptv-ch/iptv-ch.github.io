@@ -607,6 +607,7 @@ https://799d3689.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vk
 https://8af87da5.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X1N0aW5ncmF5REpBWlpfSExT/a1941365-77da-4bb2-98b2-307abbb35d4e/3.m3u8
 #EXTINF:-1 tvg-id="stingray_classica.us" tvg-logo="https://www.stingray.com/wp-content/uploads/2024/01/stingray_classica.svg" tvg-country="US" group-title="music",STINGRAY classica HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/stingray_classica/live.livx/playlist.m3u8
+http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="motorvision.uk@SD" tvg-logo="https://picserve.netplus.ch/channels/motorvision.png" tvg-country="UK" language="english" group-title="sport",MotorVision+ HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Tracebrasil.fr@SD" tvg-logo="https://pbs.twimg.com/profile_images/1410486042092843008/Nn8fyFta_400x400.jpg" tvg-country="FR" language="portuguese" group-title="music",TRACE BRASIL HD
@@ -809,6 +810,8 @@ https://padel-time.tv/hls/stream.m3u8
 https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAWAlPII_95m7sOlZkmHDShGnZEJ4a3SvqKXLwbWerdjN0B
 #EXTINF:-1 tvg-id=comedycentral.uk@SD" tvg-logo="https://admin.senderinfo.de/images/bMfVs6.png" tvg-country="UK" tvg-language="english" group-title="movie",Comedy Central
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="cineplusclassic.fr@SD" tvg-logo="https://admin.senderinfo.de/images/ydPg5a.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ classic
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
 #EXTREM #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
 #EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
@@ -847,8 +850,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/pla
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" tvg-country="FR" tvg-language="french" group-title="sport",EUROSPORT 2 fr
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
-#EXTREM #EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/ydPg5a.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ classic
-#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="cinefestival.fr@SD" tvg-logo="https://admin.senderinfo.de/images/Uo8VGB.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ festival
 #EXTREM http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_club/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="cinefamily.fr@SD" tvg-logo="https://admin.senderinfo.de/images/dUttbS.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ family
