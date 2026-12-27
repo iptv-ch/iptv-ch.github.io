@@ -71,3 +71,17 @@ http://edge01.cdn.omxx.net/live/en/uk/unit/stv/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
 #EXTINF:-1,EUROSPORT2
 http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
+#EXTINF:-1,ANIMAUX
+http://edge01.cdn.omxx.net/live/fr/fr/unit/animaux/index.m3u8
+#EXTINF:-1,TREK
+http://edge01.cdn.omxx.net/live/fr/fr/unit/trek/index.m3u8
+#EXTINF:-1,TF1
+http://edge01.cdn.omxx.net/live/fr/fr/unit/tf_1/index.m3u8
+#EXTINF:-1,France2 HD
+http://edge01.cdn.omxx.net/live/fr/fr/unit/france_2_hd/index.m3u8
+#EXTINF:-1,France4
+http://edge01.cdn.omxx.net/live/fr/fr/unit/france_4/index.m3u8
+#EXTINF:-1,M6 Music
+http://edge01.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
+#EXTINF:-1,arte fr HD
+http://edge01.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
