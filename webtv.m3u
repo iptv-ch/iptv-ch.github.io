@@ -290,8 +290,8 @@ https://viamotionhsi.netplus.ch/live/eds/bbc3cbbc/browser-HLS8/bbc3cbbc.m3u8
 https://viamotionhsi.netplus.ch/live/eds/bbc4cbeebies/browser-HLS8/bbc4cbeebies.m3u8
 #EXTINF:-1 tvg-id="bbcworld.uk" tvg-logo="https://picserve.netplus.ch/channels/bbcworld.png" tvg-country="EN" tvg-language="english" group-title="news",BBC NEWS HD
 https://viamotionhsi.netplus.ch/live/eds/bbcworld/browser-HLS8/bbcworld.m3u8
-#EXTINF:-1 tvg-id="itv.uk" tvg-logo="https://picserve.netplus.ch/channels/itv.png" tvg-country="EN" tvg-language="english" group-title="generalist",itv1 HD
-http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="itv.uk" tvg-logo="https://picserve.netplus.ch/channels/itv.png" tvg-country="EN" tvg-language="english" group-title="generalist",itv1 HD ?
+#EXTREM http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
 #EXTREM https://viamotionhsi.netplus.ch/live/eds/itv/browser-HLS8/itv.m3u8
 #EXTINF:-1 tvg-id="itv2.uk" tvg-logo="https://picserve.netplus.ch/channels/itv2.png" tvg-country="EN" tvg-language="english" group-title="generalist",itv2 HD
 https://viamotionhsi.netplus.ch/live/eds/itv2/browser-HLS8/itv2.m3u8
@@ -814,7 +814,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/pla
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
 #EXTREM #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
-#EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
+#EXTREM #EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
 #EXTREM http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="RFMTV@SD" tvg-logo="https://admin.senderinfo.de/images/2Kn8KR.png" tvg-country="FR" tvg-language="french" group-title="music",RFMTV
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
