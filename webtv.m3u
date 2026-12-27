@@ -805,59 +805,59 @@ https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 https://amg01866-amg01866c6-amgplt0201.playout.now3.amagi.tv/1080p-de/index.m3u8
 #EXTINF:-1 tvg-id="padel-time.tv" tvg-logo="https://padel-time.tv/brand/padeltime-mark.webp" tvg-country="NL" tvg-language="english" group-title="sport",Padel-time.tv
 https://padel-time.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
-http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
-#EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
-#EXTINF:-1 tvg-id="RFMTV@SD" tvg-logo="https://admin.senderinfo.de/images/2Kn8KR.png" tvg-country="FR" tvg-language="french" group-title="music",RFMTV
-http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
 #EXTINF:-1 tvg-id="moselle.tv@SD" tvg-logo="https://moselle.tv/wp-content/uploads/2026/01/Logo-Moselle-TV-Couleur-2026-scaled.png" tvg-country="FR" tvg-language="french" group-title="local",Moselle.tv
 https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAWAlPII_95m7sOlZkmHDShGnZEJ4a3SvqKXLwbWerdjN0B
-#EXTINF:-1 tvg-id="beinsports1.fr@SD" tvg-logo="https://i.imgur.com/Vtk2cGI.png" tvg-country="FR" tvg-language="french" group-title="sport",beIN Sports 1 
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
-#EXTINF:-1 tvg-id="canalplus.fr@SD" tvg-logo="https://admin.senderinfo.de/images/JZGXLW.png" tvg-country="FR" tvg-language="french" group-title="generalist",CANAL+
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
-#EXTINF:-1 tvg-id="canalplusdocs.fr@SD" tvg-logo="https://admin.senderinfo.de/images/K3YboT.png" tvg-country="FR" tvg-language="french" group-title="documentary",CANAL+ DOCS
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
-#EXTINF:-1 tvg-id="canalplusfoot.fr@SD" tvg-logo="https://admin.senderinfo.de/images/UOL8uB.png" tvg-country="FR" tvg-language="french" group-title="sport",CANAL+ FOOT
-http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
-#EXTINF:-1 tvg-id="cineemotion.fr@SD" tvg-logo="https://admin.senderinfo.de/images/94Njty.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ émotion
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
-#EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/yve41C.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ frisson
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
-#EXTINF:-1 tvg-id="discovery.fr@SD" tvg-logo="https://pbs.twimg.com/profile_images/2003133137920913408/1BoRwySS_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="lifestyle",Discovery
-http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
-#EXTINF:-1 tvg-id="piwiplus.fr@SD" tvg-logo="https://admin.senderinfo.de/images/lkVfNE.png" tvg-country="FR" tvg-language="french" group-title="cartoon",Piwi+
-http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
-#EXTINF:-1 tvg-id="tiji.fr@SD" tvg-logo="https://admin.senderinfo.de/images/NWb8Ym.png" tvg-country="FR" tvg-language="french" group-title="cartoon",TiJi
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
-#EXTINF:-1 tvg-id=rmcsport1.fr@SD" tvg-logo="https://i.imgur.com/NsFTG7u.png" tvg-country="FR" tvg-language="french" group-title="sport",RMC Sport1
-http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
-#EXTINF:-1 tvg-id=Warnertv.fr@SD" tvg-logo="https://admin.senderinfo.de/images/4UMgkC.png" tvg-country="FR" tvg-language="french" group-title="movie",WB TV
-http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 #EXTINF:-1 tvg-id=comedycentral.uk@SD" tvg-logo="https://admin.senderinfo.de/images/bMfVs6.png" tvg-country="UK" tvg-language="english" group-title="movie",Comedy Central
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id=berberetv.fr@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/487_b022f6cc64.png" tvg-country="MA" tvg-language="amazigh" group-title="generalist",Berbère TV
-http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
-#EXTINF:-1 tvg-id="ocs.fr@SD" tvg-logo="https://admin.senderinfo.de/images/i2t0l0.png" tvg-country="FR" tvg-language="french" group-title="movie",OCS
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_ocs/index.m3u8
-#EXTINF:-1 tvg-id="canal_cinema.fr@SD" tvg-logo="https://admin.senderinfo.de/images/wAfIHj.png" tvg-country="FR" tvg-language="french" group-title="movie",CANAL+ CINEMA(S)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8
-#EXTINF:-1 tvg-id="canal_box_office.fr@SD" tvg-logo="https://admin.senderinfo.de/images/h6CA7H.png" tvg-country="FR" tvg-language="french" group-title="movie",CANAL+ BOX OFFICE
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
-#EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" tvg-country="FR" tvg-language="french" group-title="sport",EUROSPORT 2 fr
-http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
-#EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/ydPg5a.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ classic
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8
-#EXTINF:-1 tvg-id="cinefestival.fr@SD" tvg-logo="https://admin.senderinfo.de/images/Uo8VGB.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ festival
-http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_club/index.m3u8
-#EXTINF:-1 tvg-id="cinefamily.fr@SD" tvg-logo="https://admin.senderinfo.de/images/dUttbS.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ family
-http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8
-#EXTINF:-1 tvg-id="udave.uk" tvg-logo="https://admin.senderinfo.de/images/UQu7g4.png" tvg-country="UK" tvg-language="english" group-title="movie",U&Dave
-http://edge01.cdn.omxx.net/live/en/uk/unit/dave/index.m3u8
-#EXTINF:-1 tvg-id="udrama.uk" tvg-logo="https://admin.senderinfo.de/images/9MIfTP.png" tvg-country="UK" tvg-language="english" group-title="movie",U&DRAMA
-http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8
-#EXTINF:-1 tvg-id="yesterday.uk" tvg-logo="https://pbs.twimg.com/profile_images/1812778382142099456/Oq3tYaO5_400x400.jpg" tvg-country="UK" tvg-language="english" group-title="movie",U&YESTERDAY
-http://edge01.cdn.omxx.net/live/en/uk/unit/yesterday/index.m3u8
-#EXTINF:-1 tvg-id="eurosport1.fr" tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" tvg-country="FR" tvg-language="french" group-title="sport",EUROSPORT1 HD
-http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
+#EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
+#EXTREM http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="RFMTV@SD" tvg-logo="https://admin.senderinfo.de/images/2Kn8KR.png" tvg-country="FR" tvg-language="french" group-title="music",RFMTV
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="beinsports1.fr@SD" tvg-logo="https://i.imgur.com/Vtk2cGI.png" tvg-country="FR" tvg-language="french" group-title="sport",beIN Sports 1 
+#EXTREM http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="canalplus.fr@SD" tvg-logo="https://admin.senderinfo.de/images/JZGXLW.png" tvg-country="FR" tvg-language="french" group-title="generalist",CANAL+
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="canalplusdocs.fr@SD" tvg-logo="https://admin.senderinfo.de/images/K3YboT.png" tvg-country="FR" tvg-language="french" group-title="documentary",CANAL+ DOCS
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="canalplusfoot.fr@SD" tvg-logo="https://admin.senderinfo.de/images/UOL8uB.png" tvg-country="FR" tvg-language="french" group-title="sport",CANAL+ FOOT
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="cineemotion.fr@SD" tvg-logo="https://admin.senderinfo.de/images/94Njty.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ émotion
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/yve41C.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ frisson
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="discovery.fr@SD" tvg-logo="https://pbs.twimg.com/profile_images/2003133137920913408/1BoRwySS_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="lifestyle",Discovery
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="piwiplus.fr@SD" tvg-logo="https://admin.senderinfo.de/images/lkVfNE.png" tvg-country="FR" tvg-language="french" group-title="cartoon",Piwi+
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="tiji.fr@SD" tvg-logo="https://admin.senderinfo.de/images/NWb8Ym.png" tvg-country="FR" tvg-language="french" group-title="cartoon",TiJi
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id=rmcsport1.fr@SD" tvg-logo="https://i.imgur.com/NsFTG7u.png" tvg-country="FR" tvg-language="french" group-title="sport",RMC Sport1
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id=Warnertv.fr@SD" tvg-logo="https://admin.senderinfo.de/images/4UMgkC.png" tvg-country="FR" tvg-language="french" group-title="movie",WB TV
+#EXTREM http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id=berberetv.fr@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/487_b022f6cc64.png" tvg-country="MA" tvg-language="amazigh" group-title="generalist",Berbère TV
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="ocs.fr@SD" tvg-logo="https://admin.senderinfo.de/images/i2t0l0.png" tvg-country="FR" tvg-language="french" group-title="movie",OCS
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_ocs/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="canal_cinema.fr@SD" tvg-logo="https://admin.senderinfo.de/images/wAfIHj.png" tvg-country="FR" tvg-language="french" group-title="movie",CANAL+ CINEMA(S)
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="canal_box_office.fr@SD" tvg-logo="https://admin.senderinfo.de/images/h6CA7H.png" tvg-country="FR" tvg-language="french" group-title="movie",CANAL+ BOX OFFICE
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" tvg-country="FR" tvg-language="french" group-title="sport",EUROSPORT 2 fr
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/ydPg5a.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ classic
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="cinefestival.fr@SD" tvg-logo="https://admin.senderinfo.de/images/Uo8VGB.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ festival
+#EXTREM http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_club/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="cinefamily.fr@SD" tvg-logo="https://admin.senderinfo.de/images/dUttbS.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ family
+#EXTREM http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="udave.uk" tvg-logo="https://admin.senderinfo.de/images/UQu7g4.png" tvg-country="UK" tvg-language="english" group-title="movie",U&Dave
+#EXTREM http://edge01.cdn.omxx.net/live/en/uk/unit/dave/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="udrama.uk" tvg-logo="https://admin.senderinfo.de/images/9MIfTP.png" tvg-country="UK" tvg-language="english" group-title="movie",U&DRAMA
+#EXTREM http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="yesterday.uk" tvg-logo="https://pbs.twimg.com/profile_images/1812778382142099456/Oq3tYaO5_400x400.jpg" tvg-country="UK" tvg-language="english" group-title="movie",U&YESTERDAY
+#EXTREM http://edge01.cdn.omxx.net/live/en/uk/unit/yesterday/index.m3u8
+#EXTREM #EXTINF:-1 tvg-id="eurosport1.fr" tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" tvg-country="FR" tvg-language="french" group-title="sport",EUROSPORT1 HD
+#EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
