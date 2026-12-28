@@ -540,8 +540,8 @@ https://amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01596-gongnetworks-gong-samsungfr/playlist.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="FRBB340000115" tvg-logo="https://picserve.netplus.ch/channels/fast_emotionl.png" tvg-country="FR" tvg-language="french" group-title="movie",EMOTION'L HD
 https://amg00711-zylo-france-zylo-emotional-rakuten-frukp.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-emotional-rakuten/CDN/master.m3u8
-#EXTINF:-1 tvg-id="matele.tv" tvg-logo="https://matele.tv/wp-content/uploads/2022/04/LOGO-MATELE-2021-HD-200DPI-FOND-277x156.png" tvg-country="FR" tvg-language="french" group-title="regional",MATELE HD
-https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="matele.tv" tvg-logo="https://matele.tv/wp-content/uploads/2022/04/LOGO-MATELE-2021-HD-200DPI-FOND-277x156.png" tvg-country="FR" tvg-language="french" group-title="regional",MATELE HD url fail 404
+#EXTREM https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist.m3u8
 #EXTINF:-1 tvg-id="riksat.cy" tvg-logo="https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png" tvg-language="greek" tvg-country="CY" group-title="generalist" ,RIK SAT HD
 https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 #EXTINF:-1 tvg-id="radioitalia.it" tvg-logo="https://pbs.twimg.com/profile_images/1848648446502215680/-RR46Knd_400x400.jpg" tvg-country="IT" tvg-language="italian" group-title="music",Radio Italia tv
