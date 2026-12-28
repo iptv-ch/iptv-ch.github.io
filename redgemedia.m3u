@@ -19,10 +19,14 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="action.fr" group-title="movie",ACTION
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="alarabiya." group-title="movie",Al Arabiya
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_arabiya/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="al_jazeera_arabic.qat" group-title="news",Al Jazeera arabic
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_arabic/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="al_jazeera_english.qat" group-title="news",Al Jazeera english
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_english/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="canalalgerie.fr" group-title="generalist",Canal Algérie2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="animaux.fr" group-title="lifestyle",Animaux
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="arte.de" group-title="generalist",arte de
@@ -39,8 +43,12 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="bbcnews.uk" group-title="news",BBC NEWS
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="bfmtv.fr" group-title="generalist",BFMTV
+#EXTINF:-1 tvg-id="bfmbusiness.fr" group-title="news",BFM Business
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_business/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="bfmtv.fr" group-title="news",BFMTV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="bloomberg.uk" group-title="news",Bloomberg
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bloomberg/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="bvn.nl" group-title="generalist",bvn.
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="canale5.it" group-title="generalist",Canale5
@@ -67,6 +75,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="daserste.de" group-title="generalist",Das Erste
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/das_erste/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="euronews.fr" group-title="news",euronews.fr
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/euronews_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="france2.fr" group-title="generalist",france tv 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="france3.fr" group-title="generalist",France tv 3
@@ -97,6 +107,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/kto/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="la7.it" group-title="generalist",La7
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/la_7/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="lbcsat.lb" group-title="generalist",LBC SAT
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="lci.fr" group-title="generalist",LCI
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="lcp.fr" group-title="generalist",LCP8
@@ -111,6 +123,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="melody.fr" group-title="music",Melody
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="tvmonaco.mc" group-title="generalist",Monaco tv
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_monaco/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="motorvision.uk" group-title="lifestyle",Motorvision en
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="mtv.fr" group-title="lifestyle",MTV France
