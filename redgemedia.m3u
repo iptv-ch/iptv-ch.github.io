@@ -11,8 +11,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="24h.es" group-title="news",24h
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="2m.dz" group-title="generalist",2M Monde
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="2m.dz" group-title="generalist",2M Monde fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="6ter.fr" group-title="generalist",6ter
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ab1.fr" group-title="lifestyle",AB1
@@ -51,20 +51,20 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_business/live.livx/playlist
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="bloomberg.uk" group-title="news",Bloomberg
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bloomberg/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="bvn.nl" group-title="generalist",bvn.
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="canale5.it" group-title="generalist",Canale5
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="bvn.nl" group-title="generalist",bvn. fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="canale5.it" group-title="generalist",Canale5 fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="channel4.uk" group-title="generalist",Channel4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="chasseetpeche.fr" group-title="lifestyle",Chasse&Pêche
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rmclife.fr" group-title="generalist",RMC LIFE
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="cnbc.uk" group-title="generalist",CNBC Europe
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="cnews.fr" group-title="generalist",CNEWS
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="cnbc.uk" group-title="generalist",CNBC Europe fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="cnews.fr" group-title="generalist",CNEWS fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="cgtn.cn" group-title="generalist",CGTN english
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cgtn/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="comedycentral.fr" group-title="lifestyle",Comedy Central fr
@@ -115,10 +115,10 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="lcp.fr" group-title="generalist",LCP8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="luxetv.fr" group-title="lifestyle",luxe tv
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/luxe_tv/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="m6.fr" group-title="generalist",M6
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="luxetv.fr" group-title="lifestyle",luxe tv fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/luxe_tv/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="m6.fr" group-title="generalist",M6 fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="m6music.fr" group-title="music",M6 music
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="mangas.fr" group-title="cartoon",Mangas
@@ -127,8 +127,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="melody.fr" group-title="music",Melody
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="tvmonaco.mc" group-title="generalist",Monaco tv
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_monaco/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="tvmonaco.mc" group-title="generalist",Monaco tv fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_monaco/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="motorvision.uk" group-title="lifestyle",Motorvision en
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="mtv.fr" group-title="lifestyle",MTV France
@@ -173,8 +173,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rtpmundo.pt" group-title="generalist",RTP mundo_
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="rts1.ch" group-title="generalist",RTS un
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="rts1.ch" group-title="generalist",RTS un fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="scienceetvie.fr" group-title="documentary",Science&VieTV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="serieclub.fr" group-title="movie",serie club
@@ -227,12 +227,12 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/stingray_classica/live.livx/pla
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="trtturk.tr" group-title="generalist",TRT TURK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="nautical.uk" group-title="sport",NAUTICAL CHANNEL
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nautical/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="nautical.uk" group-title="sport",NAUTICAL CHANNEL fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nautical/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="i24news.fr" group-title="news",i24news fr
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/i24_news_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="i24news.uk" group-title="news",i24news en
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/i24_news_en/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="i24news.uk" group-title="news",i24news en fail
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/i24_news_en/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="mediaset_italia.it" group-title="generalist",Mediaset Italia scrambled
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_italia/live.livx/playlist.m3u8
 #EXTREM #EXTREM #EXTINF:-1 tvg-id="rtl.de" group-title="generalist",RTL scrambled
