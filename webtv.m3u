@@ -271,13 +271,15 @@ https://viamotionhsi.netplus.ch/live/eds/raistoria/browser-HLS8/raistoria.m3u8
 #EXTINF:-1 tvg-id="italiana.it" tvg-logo="https://picserve.netplus.ch/channels/raiscuola.png" tvg-country="IT" tvg-language="Italian" group-title="generalist",Italiana HD
 https://viamotionhsi.netplus.ch/live/eds/raiscuola/browser-HLS8/raiscuola.m3u8
 #EXTINF:-1 tvg-id="dmax.it" tvg-logo="https://picserve.netplus.ch/channels/dmaxitalia.png" tvg-country="IT" tvg-language="Italian" group-title="generalist",DMAX Italia HD 720p
-https://viamotionhsi.netplus.ch/live/eds/dmaxitalia/browser-HLS8/dmaxitalia.m3u8
+#EXTREM https://viamotionhsi.netplus.ch/live/eds/dmaxitalia/browser-HLS8/dmaxitalia.m3u8
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="la5.it" tvg-logo="https://picserve.netplus.ch/channels/la5.png" tvg-country="IT" tvg-language="Italian" group-title="generalist",LA5 HD
 https://viamotionhsi.netplus.ch/live/eds/la5/browser-HLS8/la5.m3u8
 #EXTINF:-1 tvg-id="videoitalia.it" tvg-logo="https://picserve.netplus.ch/channels/videoitalia.png" tvg-country="IT" tvg-language="Italian" group-title="music",VIDEO ITALIA HD
 https://viamotionhsi.netplus.ch/live/eds/videoitalia/browser-HLS8/videoitalia.m3u8
 #EXTINF:-1 tvg-id="nove.it" tvg-logo="https://picserve.netplus.ch/channels/nove.png" tvg-country="IT" tvg-language="Italian" group-title="generalist",nove HD 720p
-https://viamotionhsi.netplus.ch/live/eds/nove/browser-HLS8/nove.m3u8
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
+#EXTREM https://viamotionhsi.netplus.ch/live/eds/nove/browser-HLS8/nove.m3u8
 #EXTINF:-1 tvg-id="la7cinema.it" tvg-logo="https://picserve.netplus.ch/channels/la7d.png" tvg-country="IT" tvg-language="Italian" group-title="movie",LA7 CINEMA HD 720p
 https://viamotionhsi.netplus.ch/live/eds/la7d/browser-HLS8/la7d.m3u8
 #EXTINF:-1 tvg-id="bbc1.uk@SD"tvg-logo="https://picserve.netplus.ch/channels/bbc1.png" tvg-country="EN" tvg-language="english" group-title="generalist",BBC ONE HD
@@ -558,6 +560,8 @@ https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8
 https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist.m3u8
 #EXTINF:-1 tvg-id="kisskiss.it" tvg-logo="https://kisskiss.it/wp-content/uploads/2026/01/logo_radio.png.webp" tvg-country="IT" tvg-language="italian" group-title="music",KISS KISS HD
 https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8?FLID=1
+#EXTINF:-1 tvg-id="kisskiss.it" tvg-logo="https://pbs.twimg.com/profile_images/2135415859900227584/_rlJqi2v_400x400.jpg" tvg-country="IT" tvg-language="italian" group-title="generalist",TV2000
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 #EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-name="More Than Sports TV" tvg-logo="https://morethansports.tv/wp-content/themes/morethansports-theme/assets/images/logo.png" group-title="sport",More Than Sports TV HD
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 tvg-id="tagesschaulive.de" tvg-logo="https://pbs.twimg.com/profile_images/469051707729518593/oYFP61lO_400x400.png" tvg-country="DE" group-title="news",ARD tagesschau LIVE HD
@@ -647,22 +651,22 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
 https://jmp2.uk/stvp-CH700006GD
 #EXTINF:-1 tvg-id="radioitalialive.it" tvg-logo="https://www.radioitalia.it/images/logo-radioitalia-200.png" tvg-country="IT" tvg-language="italia" group-title="music",Radio Italia live
 https://radioitalialive.akamaized.net/hls/live/2124228/radioitalialive/stream03/streamPlaylist.m3u8
-#EXTINF:-1 tvg-id="foodnetwork.it" tvg-logo="https://admin.senderinfo.de/images/JKA5NO.png" tvg-country="IT" tvg-language="italia" group-title="lifestyle",Food Network IT HD
-https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="classtvmoda.it" tvg-logo="https://admin.senderinfo.de/images/MAO0VS.png" tvg-country="IT" tvg-language="italia" group-title="lifestyle",ClassTV MODA IT HD
+#EXTINF:-1 tvg-id="foodnetwork.it" tvg-logo="https://admin.senderinfo.de/images/JKA5NO.png" tvg-country="IT" tvg-language="italia" group-title="lifestyle",Food Network HD
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="classtvmoda.it" tvg-logo="https://admin.senderinfo.de/images/MAO0VS.png" tvg-country="IT" tvg-language="italia" group-title="lifestyle",ClassTV MODA HD
 https://de7w7o1fgdvs4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98ub43liqixi4/0e8e584b-60e7-4c2b-ab88-9db01211bf55/0.m3u8
 #EXTINF:-1 tvg-id="sportitalia.it" tvg-logo="https://admin.senderinfo.de/images/O6OAb2.png" tvg-country="IT" tvg-language="italia" group-title="sport",Sportitalia HD
 https://d2jkw86a67nj1h.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-dbb29xswlo1zn/9bbb3446-b6a8-411b-aca3-89273004b2c4/3.m3u8
 #EXTINF:-1 tvg-id="automoto.it" tvg-logo="https://pbs.twimg.com/profile_images/1180132667964219392/D-g5L2SW_400x400.jpg" tvg-country="IT" tvg-language="italia" group-title="sport",AUTOMOTO IT
 https://d2d70kuzq4qhmm.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nwqkjgrx3umyk/726c5407-75a8-4485-909e-c1d4d05c6754/1.m3u8
-#EXTINF:-1 tvg-id="discovery.it" tvg-logo="https://admin.senderinfo.de/images/HeLTXW.png" tvg-country="IT" tvg-language="italia" group-title="generalist",DISCOVERY IT
-https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="giallo.it" tvg-logo="https://admin.senderinfo.de/images/lo9ABk.png" tvg-country="IT" tvg-language="italia" group-title="generalist",Giallo IT
-https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="realtime.it" tvg-logo="https://admin.senderinfo.de/images/EdDfSY.png" tvg-country="IT" tvg-language="italia" group-title="generalist",Real Time IT HD
-https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="discovery.it" tvg-logo="https://admin.senderinfo.de/images/HeLTXW.png" tvg-country="IT" tvg-language="italia" group-title="generalist",DISCOVERY
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="giallo.it" tvg-logo="https://admin.senderinfo.de/images/lo9ABk.png" tvg-country="IT" tvg-language="italia" group-title="generalist",Giallo
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="realtime.it" tvg-logo="https://admin.senderinfo.de/images/EdDfSY.png" tvg-country="IT" tvg-language="italia" group-title="generalist",Real Time HD
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="hgtv.it" tvg-logo="https://admin.senderinfo.de/images/ghzTWe.png" tvg-country="IT" tvg-language="italia" group-title="lifestyle",HGTV HD
-https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="rtl1025.it" tvg-logo="https://pbs.twimg.com/profile_images/1430098129702080512/nFxExVNB_400x400.jpg" tvg-country="IT" tvg-language="italia" group-title="music",RTL102.5 HD
 https://pb-xr8iccrw35yso.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-xr8iccrw35yso/4baf5509-b693-48bc-8e22-12496209477d/1.m3u8
 #EXTINF:-1 tvg-id="euronews.it" tvg-logo="https://admin.senderinfo.de/images/9dy1XT.png" tvg-country="IT" tvg-language="italia" group-title="news",euronews. it HD
@@ -803,6 +807,8 @@ https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAW
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="cineplusclassic.fr@SD" tvg-logo="https://admin.senderinfo.de/images/ydPg5a.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ classic
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
+#EXTINF:-1 tvg-id="turbo.it" tvg-logo="https://services.sg101.prd.sctv.ch/content/images/tv/channel/1384_image_W150.png" tvg-country="IT" tvg-language="Italian" group-title="lifestyle",turbo HD
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
