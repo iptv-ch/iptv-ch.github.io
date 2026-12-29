@@ -572,7 +572,7 @@ https://kalactv.vedge.infomaniak.com/livecast/ik:kalactv/manifest.m3u8
 https://tv.musig24.tv/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="tvpinfo.pl" tvg-logo="https://s.tvp.pl/files/portale-v4/tvp-info-v2/assets/images/tvp_info-2024.feb2d591.svg" tvg-country="PL" tvg-language="Polonia" group-title="news",TVP info_ HD
 https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
-#EXTINF:-1 tvg-id="euronews.uk" tvg-logo="tvg-logo="https://picserve.netplus.ch/channels/euronews.png"" tvg-country="UK" tvg-language="english" group-title="news",euronews. en HD
+#EXTINF:-1 tvg-id="euronews.uk" tvg-logo="https://picserve.netplus.ch/channels/euronews.png" tvg-country="UK" tvg-language="english" group-title="news",euronews.en HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
 #EXTINF:-1 tvg-id="iconcerts.us" tvg-logo="https://www.stingray.com/wp-content/uploads/2026/04/iconcerts_logo.svg" tvg-country="US" group-title="music",STINGRAY iConcerts HD
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
@@ -645,7 +645,7 @@ https://stream.rtl.lu/data/live/tele/channel1/720p.m3u8
 https://1936287162.rsc.cdn77.org/hls/54jCArWE/stream.m3u8
 #EXTINF:-1 tvg-id="funbox.uk" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/logo/fastandfunbox-logo.png" tvg-country="UK" tvg-language="english" group-title="sport",FAST & FUNBOX HD
 https://dash4.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="euronews.de" tvg-logo="https://admin.senderinfo.de/images/1b5Gi8.png" tvg-country="DE" tvg-language="german" group-title="news",euronews. de HD
+#EXTINF:-1 tvg-id="euronews.de" tvg-logo="https://admin.senderinfo.de/images/1b5Gi8.png" tvg-country="DE" tvg-language="german" group-title="news",euronews.de HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
 #EXTINF:-1 tvg-id="CH700006GD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH700006GD_20260622T063136SQUARE.png" tvg-country="FR" tvg-language="french" group-title="documentary",Brut.
 https://jmp2.uk/stvp-CH700006GD
