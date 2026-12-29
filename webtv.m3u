@@ -812,9 +812,9 @@ https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="MBC1.ae" tvg-logo="https://i.imgur.com/CiA3plN.png" tvg-country="AE" tvg-language="arabic" group-title="generalist",MBC HD
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
-#EXTINF:-1 tvg-id="euronews.es" tvg-logo="tvg-logo="https://picserve.netplus.ch/channels/euronews.png"" tvg-country="ES" tvg-language="spanish" group-title="news",euronews.es
+#EXTINF:-1 tvg-id="euronews.es" tvg-logo="https://picserve.netplus.ch/channels/euronews.png" tvg-country="ES" tvg-language="spanish" group-title="news",euronews.es
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
-#EXTINF:-1 tvg-id="euronews.pt" tvg-logo="tvg-logo="https://picserve.netplus.ch/channels/euronews.png" tvg-country="PT" tvg-language="portuguese" group-title="news",euronews.pt
+#EXTINF:-1 tvg-id="euronews.pt" tvg-logo="https://picserve.netplus.ch/channels/euronews.png" tvg-country="PT" tvg-language="portuguese" group-title="news",euronews.pt
 https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
