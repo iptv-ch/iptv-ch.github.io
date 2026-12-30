@@ -257,6 +257,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rotanaclip.lb" group-title="music",Rotana clip
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="rotanamusic.lb" group-title="music",Rotana music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="mtv_lebanon.lb" group-title="lifestyle",MTV Lebanon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="telepace.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="religion",Telepace
