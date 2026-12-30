@@ -576,7 +576,7 @@ https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
 #EXTINF:-1 tvg-id="iconcerts.us" tvg-logo="https://www.stingray.com/wp-content/uploads/2026/04/iconcerts_logo.svg" tvg-country="US" group-title="music",STINGRAY iConcerts HD
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
-#EXTINF:-1 tvg-id="englishclub.tv" tvg-logo="https://english-club.tv/wp-content/uploads/2015/09/logo-round.png" tvg-country="UK" tvg-language="UK" group-title="lifestyle",english Club TV
+#EXTINF:-1 tvg-id="englishclub.tv" tvg-logo="https://pbs.twimg.com/profile_images/771256801819897856/J6M1HYfF_400x400.jpg" tvg-country="UK" tvg-language="UK" group-title="lifestyle",english Club TV
 https://dash4.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="tvdecouverte.ch" tvg-logo="https://tvdecouverte.ch/wp-content/uploads/2022/11/Couleur_2_TVDecouverte-1536x277.png" tvg-country="CH" tvg-language="french" group-title="regional",TVD TV Découverte
 https://tvdecouverte.vedge.infomaniak.com/livecast/ik:tvdecouverte/manifest.m3u8
@@ -816,6 +816,26 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfef
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
 #EXTINF:-1 tvg-id="euronews.pt" tvg-logo="https://picserve.netplus.ch/channels/euronews.png" tvg-country="PT" tvg-language="portuguese" group-title="news",euronews.pt
 https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
+#EXTINF:-1 tvg-id="monacoinfo.mc" tvg-logo="https://pbs.twimg.com/profile_images/2133183916617949184/u1fyFZfd_400x400.jpg" tvg-country="MC" tvg-language="french" group-title="news",Monaco info
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/monaco_info/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="azurtv.fr" tvg-logo="" tvg-country="FR" tvg-language="french" group-title="regional",Azur tv
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/azur_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="gem_tv.uk" tvg-logo="" tvg-country="UK" tvg-language="english" group-title="lifestyle",GEM TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/gem_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="gem_tv.uk" tvg-logo="https://pbs.twimg.com/profile_images/1328910145783414785/MKeuNn8V_400x400.jpg" tvg-country="CN" tvg-language="espanol" group-title="news",CGTN espanol
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cgtn_espanol/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="gametoon.uk" tvg-logo="http://gametoon.com/images/logo.png" tvg-country="UK" tvg-language="english" group-title="sport",GAME TOON
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/gametoon/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="tunisiatv.tn" tvg-logo="https://pbs.twimg.com/profile_images/1142004165792751616/WpYzO0ZW_400x400.jpg" tvg-country="TN" tvg-language="arabe" group-title="generalist",TV Tunisienne
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist_w1580226866_DVR.m3u8
+#EXTINF:-1 tvg-id="aljadeed.lb" tvg-logo="https://pbs.twimg.com/profile_images/1524720445257355265/26ZXyiPc_400x400.jpg" tvg-country="LB" tvg-language="arabe" group-title="news",Al Jadeed
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="rotanacinema.lb" tvg-logo="https://pbs.twimg.com/profile_images/378800000282768517/567c96f17bf5a5941b92756b5e5c476e_400x400.jpeg" tvg-country="LB" tvg-language="arabe" group-title="movie",Rotana cinema
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="rotanaclip.lb" tvg-logo="https://pbs.twimg.com/profile_images/1270293385/rotana-clip_400x400.jpg" tvg-country="LB" tvg-language="arabe" group-title="music",Rotana clip
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="superyacht.tv" tvg-logo="https://pbs.twimg.com/profile_images/1052852663749099520/qxy4hmiU_400x400.jpg" tvg-country="MC" tvg-language="english" group-title="lifestyle",SUPER YACHT TV
+https://sy.wns.live/hls/stream.m3u8
 #EXTREM #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
