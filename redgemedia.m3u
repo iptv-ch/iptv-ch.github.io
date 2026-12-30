@@ -243,8 +243,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/gem_tv/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/class_tv_moda/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="superyacht.tv" group-title="lifestyle",SUPER YACHT TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/superyacht_tv/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="cartoonito.fr" tvg-logo="https://pbs.twimg.com/profile_images/1420633973680705539/2I-jDhPq_400x400.png" group-title="cartoon", Cartoonito fr
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cartoonito_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="cgtnespanol.cn" group-title="news",CGTN espanol
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cgtn_espanol/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="englishclub.tv" group-title="lifestyle",English Club TV
@@ -267,8 +265,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bet/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="tvartlive.it" tvg-logo="" group-title="lifestyle",tv art live
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_art_live/live.livx/playlist.m3u8
-#EXTREM #EXTINF:-1 tvg-id="cartoonito.fr" tvg-logo="https://pbs.twimg.com/profile_images/1420633973680705539/2I-jDhPq_400x400.png" group-title="cartoon", Cartoonito english scrambled
-#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cartoonito_en/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="gameone.fr" group-title="cartoon",Game One
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/game_one/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="paramountchannel.fr" group-title="movie",Paramount channel
@@ -307,10 +303,10 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_j/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="cartoonnetwork.fr" group-title="cartoon",Cartoon Network scrambled
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cartoon_network/live.livx/playlist.m3u8
-#EXTREM #EXTINF:-1 tvg-id="cartoonito.it" group-title="cartoon",cartoonito it scrambled
-#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cartoonito/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="cartoonito.fr" group-title="cartoon",cartoonito fr scrambled
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cartoonito_fr/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="cartoonito.uk" group-title="cartoon",cartoonito en scrambled
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cartoonito_en/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="discoverychannel.fr" group-title="documentary",discovery channel scrambled
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/discovery_channel/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="discoveryscience.fr" group-title="documentary",discovery science scrambled
