@@ -227,6 +227,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/stingray_classica/live.livx/pla
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="trtturk.tr" group-title="generalist",TRT TURK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="fastandfunbox.com" group-title="sport",FAST & FUN BOX HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/fast_and_fun_box/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="nautical.uk" group-title="sport",NAUTICAL CHANNEL fail
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nautical/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="i24news.fr" group-title="news",i24news fr
@@ -311,7 +313,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cartoonito_en/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="discoverychannel.fr" group-title="documentary",discovery channel scrambled
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/discovery_channel/live.livx/playlist.m3u8
-#EXTREM #EXTINF:-1 tvg-id="discoveryscience.fr" group-title="documentary",discovery science scrambled
+#EXTREM #EXTINF:-1 tvg-id="discoveryscience.fr" group-title="documentary",TLC discovery science scrambled
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/discovery_science/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="eurochannel.fr" group-title="movie",eurochannel fr scrambled
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurochannel/live.livx/playlist.m3u8
