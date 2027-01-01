@@ -51,12 +51,8 @@ rtp://239.186.66.225:10000
 rtp://239.186.64.41:10000
 #EXTINF:-1 tvg-id="Gulli.fr@SD" tvg-name="Gulli" tvg-logo="https://static.epg.best/fr/Gulli.fr.png" tvg-chno="64" channel-id="64",gulli
 rtp://239.186.66.23:10000
-#EXTINF:-1 tvg-id="i24NEWSFrench.il@SD" tvg-name="i24 News Français" tvg-logo="https://i.ibb.co/BKjhDWRs/i24-NEWSFrench-il.png" tvg-chno="66" channel-id="66",i24 NEWS F
-rtp://239.186.66.174:10000
 #EXTINF:-1 tvg-id="CNews.fr@SD" tvg-name="CNEWS" tvg-logo="https://static.epg.best/fr/CNews.fr.png" tvg-chno="68" channel-id="68",CNEWS
 rtp://239.186.66.25:10000
-#EXTINF:-1 tvg-id="KTO.fr@SD" tvg-name="KTO" tvg-logo="https://static.epg.best/fr/KTO.fr.png" tvg-chno="70" channel-id="70",KtO
-rtp://239.186.64.148:10000
 #EXTINF:-1 tvg-id="LaTele.ch@SD" tvg-name="La Télé - Fribourg" tvg-logo="https://i.imgur.com/DdCfl4n.png" tvg-chno="72" channel-id="72",LA TELE
 rtp://239.186.64.104:10000
 #EXTINF:-1 tvg-id="LCI.fr@SD" tvg-name="La Chaine Info - LCI" tvg-logo="https://i.imgur.com/DED8EXs.png" tvg-chno="74" channel-id="74",LCI La Chaine Info
@@ -67,7 +63,7 @@ rtp://239.186.64.89:10000
 rtp://239.186.64.102:10000
 #EXTINF:-1 tvg-id="NRTV.ch@SD" tvg-name="NRTV" tvg-logo="https://i.imgur.com/sXiFPfk.png" tvg-chno="85" channel-id="85",nrtv
 rtp://239.186.66.198:10000
-#EXTINF:-1 tvg-id="TeleBielingue.ch@SD" tvg-name="Tele Bielingue" tvg-logo="https://i.ibb.co/My2wQrxC/Tele-Bielingue-ch.png" tvg-chno="302" channel-id="302",TeleBielingue
+#EXTINF:-1 tvg-id="TeleBielingue.ch@SD" tvg-name="Tele Bielingue" tvg-logo="https://i.ibb.co/My2wQrxC/Tele-Bielingue-ch.png" tvg-chno="302" channel-id="302",TB2
 rtp://239.186.64.95:10000
 #EXTINF:-1 tvg-id="Carac1.ch@SD" tvg-name="CARAC 1" tvg-logo="https://i.imgur.com/TSc35U6.png" tvg-chno="88" channel-id="88",carac1
 rtp://239.186.64.145:10000
@@ -81,49 +77,17 @@ rtp://239.186.64.150:10000
 rtp://239.186.64.98:10000
 #EXTINF:-1 tvg-id="6terSwitzerland.ch@SD" tvg-name="6ter" tvg-logo="https://static.epg.best/fr/6ter.fr.png" tvg-chno="111" channel-id="111",6ter
 rtp://239.186.66.130:10000
-#EXTINF:-1 tvg-id="ORTBTV.bj@SD" tvg-name="Benin TV" tvg-logo="https://i.ibb.co/pv7BHsKG/ORTBTV-bj.png" tvg-chno="111" channel-id="111",Benin TV
-rtp://239.186.74.97:10000
 #EXTREM:english
 #EXTINF:-1 tvg-id="BBCOne.uk@London" tvg-name="BBC One" tvg-logo="https://i.ibb.co/C31C3grs/BBCOne-uk.png" tvg-chno="118" channel-id="118",BBC ONE
 rtp://239.186.64.51:10000
 #EXTINF:-1 tvg-id="BBCTwo.uk@England" tvg-name="BBC Two" tvg-logo="https://i.ibb.co/HfvP9Fr8/BBCTwo-uk.png" tvg-chno="120" channel-id="120",BBC TWO
 rtp://239.186.64.165:10000
-#EXTINF:-1 tvg-id="BBCThreeCBBC.uk@HD" tvg-name="BBC Three / CBBC" tvg-logo="https://i.ibb.co/ZzHZPzQw/BBCThree-CBBC-uk.png" tvg-chno="122" channel-id="122",BBC CBBC / BBC THREE
-rtp://239.186.64.166:10000
-#EXTINF:-1 tvg-id="BBCFour.uk@UK" tvg-name="BBC Four" tvg-logo="https://i.ibb.co/QvrfqPWj/BBCFour-uk.png" tvg-chno="124" channel-id="124",BBC FOUR /Cbeebies
-rtp://239.186.64.52:10000
-#EXTINF:-1 tvg-id="CBeebies.uk@SD" tvg-name="CBeebies" tvg-logo="https://i.ibb.co/XxgrxCvG/CBeebies-uk.png" tvg-chno="126" channel-id="126",BBC CBeebies / BBC Four
-rtp://239.186.64.113:10000
 #EXTINF:-1 tvg-id="BBCNews.uk@UK" tvg-name="BBC News" tvg-logo="https://i.imgur.com/vSz2WEp.png" tvg-chno="129" channel-id="129",BBC NEWS (UK)
 rtp://239.186.64.176:10000
-#EXTINF:-1 tvg-id="BloombergTV.us@Europe" tvg-name="Bloomberg TV" tvg-logo="https://static.epg.best/gb/BloombergTV.uk.png" tvg-chno="131" channel-id="131",Bloomberg TV
-rtp://239.186.64.177:10000
-#EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="CGTN" tvg-logo="https://static.epg.best/au/CGTN.au.png" tvg-chno="135" channel-id="135",CGTN
-rtp://239.186.66.114:10000
 #EXTINF:-1 tvg-id="Channel4.uk@UK" tvg-name="Channel 4" tvg-logo="https://static.epg.best/gb/Channel4.uk.png" tvg-chno="137" channel-id="137",Channel4
 rtp://239.186.64.183:10000
-#EXTINF:-1 tvg-id="Now70s.uk@SD" tvg-name="Now 70s" tvg-logo="https://static.epg.best/gb/Now70s.uk.png" tvg-chno="" channel-id="",NOW 70s
-rtp://239.186.74.108:10000
-#EXTINF:-1 tvg-id="Now80s.uk@SD" tvg-name="Now 80s" tvg-logo="https://static.epg.best/gb/Now80s.uk.png" tvg-chno="" channel-id="",NOW 80s
-rtp://239.186.74.106:10000
-#EXTINF:-1 tvg-id="NOWRock.uk@SD" tvg-name="Now Rock" tvg-logo="https://static.epg.best/gb/Nowrock.uk.png" tvg-chno="140" channel-id="140",NOW Rock
-rtp://239.186.66.133:10000
-#EXTINF:-1 tvg-id="ClublandTV.uk@SD" tvg-name="Clubland TV" tvg-logo="https://static.epg.best/gb/ClublandTV.uk.png" tvg-chno="141" channel-id="141",Clubland
-rtp://239.186.66.116:10000
-#EXTINF:-1 tvg-id="CNBCEurope.uk@SD" tvg-name="CNBC UK" tvg-logo="https://static.epg.best/gb/CNBC.uk.png" tvg-chno="142" channel-id="142",CNBC EU
-rtp://239.186.64.167:10000
 #EXTINF:-1 tvg-id="CNNInternational.us@MENA" tvg-name="CNN" tvg-logo="https://static.epg.best/gb/CNN.uk.png" tvg-chno="144" channel-id="144",CNN International
 rtp://239.186.64.175:10000
-#EXTINF:-1 tvg-id="DW.de@English" tvg-name="DW English" tvg-logo="https://static.epg.best/de/DeutscheWelleEn.de.png" tvg-chno="207" channel-id="207",DEUTSCHE WELLE En
-rtp://239.186.64.135:10000
-#EXTINF:-1 tvg-id="UDrama.uk@SD" tvg-name="U&Drama" tvg-logo="https://i.imgur.com/cGBJx59.png" tvg-chno="146" channel-id="146",U&DRAMA
-rtp://239.186.66.140:10000
-#EXTINF:-1 tvg-id="E4.uk@SD" tvg-name="E4" tvg-logo="https://static.epg.best/gb/E4.uk.png" tvg-chno="147" channel-id="147",E4
-rtp://239.186.64.53:10000
-#EXTINF:-1 tvg-id="EuronewsAlbania.al@SD" tvg-name="Euronews AL" tvg-logo="https://static.epg.best/gb/EuroNews.uk.png" tvg-chno="148" channel-id="148",euronews E
-rtp://239.186.64.178:10000
-#EXTINF:-1 tvg-id="FashionTVEurope.fr@SD" tvg-name="Fashion TV" tvg-logo="https://static.epg.best/fr/FashionTV.fr.png" tvg-chno="150" channel-id="150",Fashion TV
-rtp://239.186.64.174:10000
 #EXTINF:-1 tvg-id="Film4.uk@SD" tvg-name="Film4" tvg-logo="https://static.epg.best/uk/Film4.uk.png" tvg-chno="152" channel-id="152",Film4
 rtp://239.186.64.172:10000
 #EXTINF:-1 tvg-id="Channel5.uk@SD" tvg-name="Channel 5" tvg-logo="https://static.epg.best/gb/Channel5.uk.png" tvg-chno="153" channel-id="153",Channel5
@@ -134,48 +98,18 @@ rtp://239.186.66.58:10000
 rtp://239.186.66.126:10000
 #EXTINF:-1 tvg-id="ITV1.uk@London" tvg-name="ITV1" tvg-logo="https://i.imgur.com/xwPekCF.png" tvg-chno="159" channel-id="159",itv1
 rtp://239.186.64.169:10000
-#EXTINF:-1 tvg-id="ITV2.uk@SD" tvg-name="ITV2" tvg-logo="https://i.imgur.com/2BpUK0W.png" tvg-chno="161" channel-id="161",itv2
-rtp://239.186.64.170:10000
-#EXTINF:-1 tvg-id="ITV3.uk@SD" tvg-name="ITV3" tvg-logo="https://i.imgur.com/JuyM2z5.png" tvg-chno="162" channel-id="162",itv3
-rtp://239.186.64.180:10000
-#EXTINF:-1 tvg-id="ITV4.uk@SD" tvg-name="ITV4" tvg-logo="https://i.imgur.com/DYI4IA2.png" tvg-chno="163" channel-id="163",itv4
-rtp://239.186.64.171:10000
-#EXTINF:-1 tvg-id="More4.uk@SD" tvg-name="More 4" tvg-logo="https://static.epg.best/gb/More4.uk.png" tvg-chno="167" channel-id="167",More4
-rtp://239.186.64.185:10000
-#EXTINF:-1 tvg-id="SkyNewsInternational.uk@SD" tvg-name="Sky News International" tvg-logo="https://static.epg.best/gb/SkyNews.uk.png" tvg-chno="170" channel-id="170",sky news international
-rtp://239.186.64.179:10000
-#EXTINF:-1 tvg-id="5USA.uk@SD" tvg-name="5USA" tvg-logo="https://static.epg.best/gb/FiveUSA.uk.png" tvg-chno="" channel-id="",5USA UK
-rtp://239.186.66.242:10000
 #EXTINF:-1 tvg-id="BBCParliament.uk@SD" tvg-name="BBC Parliament" tvg-logo="https://i.ibb.co/1tQw2W5b/BBCParliament-uk.png" tvg-chno="" channel-id="",BBC PARLIAMENT
 rtp://239.186.74.25:10000
 #EXTINF:-1 tvg-id="PBSAmerica.uk@SD" tvg-name="PBS America" tvg-logo="https://static.epg.best/gb/PBSAmerica.uk.png" tvg-chno="" channel-id="",PBS America UK
 rtp://239.186.66.243:10000
-#EXTINF:-1 tvg-id="UDave.uk@SD" tvg-name="U&Dave" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2306.png" tvg-chno="" channel-id="",U&Dave
-rtp://239.186.66.253:10000
 #EXTINF:-1 tvg-id="5STAR.uk@SD" tvg-name="5Star" tvg-logo="https://static.epg.best/gb/5star.uk.png" tvg-chno="" channel-id="",5STAR
 rtp://239.186.74.72:10000
-#EXTINF:-1 tvg-id="5SELECT.uk@SD" tvg-name="5SELECT" tvg-logo="https://static.epg.best/gb/5select.uk.png" tvg-chno="" channel-id="",5SELECT
-rtp://239.186.74.88:10000
-#EXTINF:-1 tvg-id="DMAX.uk@UK" tvg-name="DMAX UK" tvg-logo="https://static.epg.best/gb/DiscoveryDMAX.uk.png" tvg-chno="" channel-id="",DMAX UK
-rtp://239.186.74.74:10000
-#EXTINF:-1 tvg-id="5Action.uk@SD" tvg-name="5Action" tvg-logo="https://static.epg.best/gb/5ACTION.uk.png" tvg-chno="" channel-id="",5ACTION
-rtp://239.186.74.84:10000
 #EXTINF:-1 tvg-id="UYesterday.uk@SD" tvg-name="U&Yesterday" tvg-logo="https://i.imgur.com/r3pqSHl.png" tvg-chno="" channel-id="",U&Yesterday
 rtp://239.186.74.87:10000
-#EXTINF:-1 tvg-id="4seven.uk@SD" tvg-name="4Seven" tvg-logo="https://static.epg.best/gb/4Seven.uk.png" tvg-chno="" channel-id="",Channel4 7
-rtp://239.186.74.93:10000
-#EXTINF:-1 tvg-id="SkyMix.uk@SD" tvg-name="Sky Mix" tvg-logo="https://static.epg.best/uk/skymix.uk.png" tvg-chno="" channel-id="",sky mix
-rtp://239.186.74.94:10000
 #EXTINF:-1 tvg-id="Challenge.uk@SD" tvg-name="Challenge" tvg-logo="https://static.epg.best/gb/Challenge.uk.png" tvg-chno="" channel-id="",Challenge
 rtp://239.186.74.95:10000
-#EXTINF:-1 tvg-id="CBSRealityEMEA.uk@SD" tvg-name="True Crime" tvg-logo="https://static.epg.best/gb/truecrime.uk.png" tvg-chno="" channel-id="",TRUE CRIME UK
-rtp://239.186.74.107:10000
 #EXTINF:-1 tvg-id="GREATromance.uk@UK" tvg-name="Great! Romance" tvg-logo="https://static.epg.best/gb/GreatRomance.uk.png" tvg-chno="" channel-id="",GREAT! romance
 rtp://239.186.74.53:10000
-#EXTINF:-1 tvg-id="Action.fr@SD" tvg-name="Action" tvg-logo="https://static.epg.best/gb/GreatAction.uk.png" tvg-chno="" channel-id="",GREAT! action
-rtp://239.186.74.58:10000
-#EXTINF:-1 tvg-id="GREATmystery.uk@SD" tvg-name="Great! Mystery" tvg-logo="https://static.epg.best/gb/GreatMystery.uk.png" tvg-chno="" channel-id="",GREAT! Mystery
-rtp://239.186.74.11:10000
 #EXTREM:german
 #EXTINF:-1 tvg-id="SRF1.ch@SD" tvg-name="SRF 1" tvg-logo="https://static.epg.best/ch/SRF1.ch.png" tvg-chno="281" channel-id="281",SRF1
 rtp://239.186.64.2:10000
@@ -187,20 +121,14 @@ rtp://239.186.64.4:10000
 rtp://239.186.64.55:10000
 #EXTINF:-1 tvg-id="3Plus.ch@SD" tvg-name="3+" tvg-logo="https://static.epg.best/ch/3Plus.ch.png" tvg-chno="172" channel-id="172",3+
 rtp://239.186.64.56:10000
-#EXTINF:-1 tvg-id="4Plus.ch@SD" tvg-name="4+" tvg-logo="https://static.epg.best/ch/4Plus.ch.png" tvg-chno="176" channel-id="176",4+
+#EXTINF:-1 tvg-id="4Plus.ch@SD" tvg-name="4+" tvg-logo="https://static.epg.best/ch/4Plus.ch.png" tvg-chno="176" channel-id="176",3+ MOVIES
 rtp://239.186.64.142:10000
 #EXTINF:-1 tvg-id="AlpenlandTV.ch@SD" tvg-name="AW1 TV" tvg-logo="https://i.imgur.com/NPB6ciB.png" tvg-chno="179" channel-id="179",AW1 TV
 rtp://239.186.64.112:10000
 #EXTINF:-1 tvg-id="DasErste.de@SD" tvg-name="Das Erste" tvg-logo="https://static.epg.best/de/ARD.de.png" tvg-chno="182" channel-id="182",ARD Das Erste
 rtp://239.186.64.11:10000
-#EXTINF:-1 tvg-id="ARDalpha.de@SD" tvg-name="ARD-alpha" tvg-logo="https://static.epg.best/de/ARDalpha.de.png" tvg-chno="184" channel-id="184",ARD alpha
-rtp://239.186.64.119:10000
-#EXTINF:-1 tvg-id="One.de@SD" tvg-name="One" tvg-logo="https://static.epg.best/de/One.de.png" tvg-chno="185" channel-id="185",ARD one
-rtp://239.186.64.121:10000
 #EXTINF:-1 tvg-id="arte.de@SD" tvg-name="Arte Deutsch" tvg-logo="https://static.epg.best/de/ARTE.de.png" tvg-chno="187" channel-id="187",arte D
 rtp://239.186.64.23:10000
-#EXTINF:-1 tvg-id="BibelTV.de@SD" tvg-name="Bibel TV" tvg-logo="https://static.epg.best/de/BibelTV.de.png" tvg-chno="191" channel-id="191",bibel.TV
-rtp://239.186.64.131:10000
 #EXTINF:-1 tvg-id="hrfernsehen.de@SD" tvg-name="HR" tvg-logo="https://static.epg.best/de/BR.de.png" tvg-chno="194" channel-id="194",BR
 rtp://239.186.64.26:10000
 #EXTINF:-1 tvg-id="HelvetiaOneTV.ch@SD" tvg-name="Helvetia One TV" tvg-logo="https://static.epg.best/ch/Helvetiaone.ch.png" tvg-chno="198" channel-id="198",HELVETIA ONE
@@ -209,30 +137,20 @@ rtp://239.186.66.238:10000
 rtp://239.186.66.118:10000
 #EXTINF:-1 tvg-id="DisneyChannel.de@SD" tvg-name="Disney Channel D" tvg-logo="https://static.epg.best/de/DisneyChannel.de.png" tvg-chno="203" channel-id="203",Disney Channel
 rtp://239.186.64.116:10000
-#EXTINF:-1 tvg-id="RiC.de@SD" tvg-name="RIC TV" tvg-logo="https://static.epg.best/de/RiC.de.png" tvg-chno="206" channel-id="206",RiC
-rtp://239.186.64.129:10000
 #EXTINF:-1 tvg-id="EuronewsAlbania.al@SD" tvg-name="Euronews AL" tvg-logo="https://static.epg.best/de/Euronews.de.png" tvg-chno="208" channel-id="208",euronews. D
 rtp://239.186.64.137:10000
-#EXTINF:-1 tvg-id="HopeChannelGerman.de@SD" tvg-name="Hope TV" tvg-logo="https://static.epg.best/de/HopeChannelInt.de.png" tvg-chno="214" channel-id="214",HopeTV
-rtp://239.186.64.115:10000
 #EXTINF:-1 tvg-id="hrfernsehen.de@SD" tvg-name="HR" tvg-logo="https://static.epg.best/de/HR.de.png" tvg-chno="216" channel-id="216",hr
 rtp://239.186.64.28:10000
-#EXTINF:-1 tvg-id="HSE.de@SD" tvg-name="HSE" tvg-logo="https://static.epg.best/de/HSE.de.png" tvg-chno="218" channel-id="218",HSE
-rtp://239.186.64.123:10000
 #EXTINF:-1 tvg-id="kabeleins.de@SD" tvg-name="Kabel 1 DE" tvg-logo="https://static.epg.best/de/Kabel1.de.png" tvg-chno="220" channel-id="220",kabel eins
 rtp://239.186.64.20:10000
 #EXTINF:-1 tvg-id="Kanal9.ch@SD" tvg-name="Kanal 9" tvg-logo="https://static.epg.best/ch/Kanal9.ch.png" tvg-chno="223" channel-id="223",Kanal9
 rtp://239.186.64.109:10000
 #EXTINF:-1 tvg-id="KiKA.de@SD" tvg-name="KiKa" tvg-logo="https://static.epg.best/de/Kika.de.png" tvg-chno="225" channel-id="225",KiKA
 rtp://239.186.64.31:10000
-#EXTINF:-1 tvg-id="KTV.at@SD" tvg-name="K-TV" tvg-logo="https://static.epg.best/de/KTV.de.png" tvg-chno="227" channel-id="227",k-tv
-rtp://239.186.64.133:10000
 #EXTINF:-1 tvg-id="LolyTV.ch@SD" tvg-name="Loly TV" tvg-logo="https://static.epg.best/ch/Loly.ch.png" tvg-chno="228" channel-id="228",LOLY
 rtp://239.186.66.231:10000
 #EXTINF:-1 tvg-id="MDRFernsehen.de@Sachsen" tvg-name="MDR" tvg-logo="https://static.epg.best/de/MDR.de.png" tvg-chno="229" channel-id="229",mdr
 rtp://239.186.64.63:10000
-#EXTINF:-1 tvg-id="MelodieTV.at@SD" tvg-name="MelodieTV" tvg-logo="https://i.imgur.com/UzsmVhI.png" tvg-chno="231" channel-id="231",Melodie.tv
-rtp://239.186.74.15:10000
 #EXTINF:-1 tvg-id="N24Doku.de@SD" tvg-name="N24 Doku" tvg-logo="https://static.epg.best/de/N24Doku.de.png" tvg-chno="235" channel-id="235",N24 Doku
 rtp://239.186.66.232:10000
 #EXTINF:-1 tvg-id="NDRFernsehen.de@Hamburg" tvg-name="NDR" tvg-logo="https://static.epg.best/de/ndr.de.png" tvg-chno="236" channel-id="236",NDR
@@ -281,8 +199,6 @@ rtp://239.186.64.87:10000
 rtp://239.186.64.17:10000
 #EXTINF:-1 tvg-id="SWRFernsehenBadenWurttemberg.de@SD" tvg-name="SWR" tvg-logo="https://static.epg.best/de/SWRSR.de.png" tvg-chno="293" channel-id="293",SWR >>
 rtp://239.186.64.27:10000
-#EXTINF:-1 tvg-id="tagesschau24.de@SD" tvg-name="Tagesschau24" tvg-logo="https://static.epg.best/de/Tagesschau24.de.png" tvg-chno="295" channel-id="295",Tagesschau24
-rtp://239.186.64.120:10000
 #EXTINF:-1 tvg-id="Tele1.ch@SD" tvg-name="Tele 1" tvg-logo="https://static.epg.best/ch/Tele1.ch.png" tvg-chno="297" channel-id="297",Tele1
 rtp://239.186.64.91:10000
 #EXTINF:-1 tvg-id="TeleBarn.ch@SD" tvg-name="Tele Bärn" tvg-logo="https://static.epg.best/ch/TeleBaern.ch.png" tvg-chno="300" channel-id="300",tele baern
@@ -313,37 +229,19 @@ rtp://239.186.64.24:10000
 rtp://239.186.64.30:10000
 #EXTINF:-1 tvg-id="ZDF.de@SD" tvg-name="ZDF" tvg-logo="https://static.epg.best/de/ZDF.de.png" tvg-chno="339" channel-id="339",ZDF CH
 rtp://239.186.64.12:10000
-#EXTINF:-1 tvg-id="ZDFinfo.de@SD" tvg-name="ZDFinfo" tvg-logo="https://static.epg.best/de/ZDFinfo.de.png" tvg-chno="341" channel-id="341",zdf info
+#EXTINF:-1 tvg-id="ZDFinfo.de@SD" tvg-name="ZDFinfo" tvg-logo="https://static.epg.best/de/ZDFinfo.de.png" tvg-chno="341" channel-id="341",INFO
 rtp://239.186.64.118:10000
-#EXTINF:-1 tvg-id="ZDFneo.de@SD" tvg-name="ZDFneo" tvg-logo="https://static.epg.best/de/ZDFneo.de.png" tvg-chno="343" channel-id="343",zdf_neo
+#EXTINF:-1 tvg-id="ZDFneo.de@SD" tvg-name="ZDFneo" tvg-logo="https://static.epg.best/de/ZDFneo.de.png" tvg-chno="343" channel-id="343",neo
 rtp://239.186.64.66:10000
 #EXTINF:-1 tvg-id="HGTV.de@SD" tvg-name="HGTV DE" tvg-logo="https://static.epg.best/de/HGTV.de.png" tvg-chno="" channel-id="",HGTV DE
 rtp://239.186.74.40:10000
 #EXTINF:-1 tvg-id="Voxup.de@SD" tvg-name="VOXup" tvg-logo="https://static.epg.best/de/voxup.de.png" tvg-chno="" channel-id="",VOXup
 rtp://239.186.74.70:10000
-#EXTINF:-1 tvg-id="SchlagerDeluxe.de@SD" tvg-name="Schlager Deluxe" tvg-logo="https://static.epg.best/de/schlagerdeluxe.de.png" tvg-chno="" channel-id="",SCHLAGER DELUXE
-rtp://239.186.74.105:10000
-#EXTINF:-1 tvg-id="VolksmusikTV.de@SD" tvg-name="Volksmusik.TV" tvg-logo="https://static.epg.best/de/volksmusik.de.png" tvg-chno="" channel-id="",volksmusik.tv
-rtp://239.186.74.113:10000
-#EXTINF:-1 tvg-id="MoreThanSportsTV.de@SD" tvg-name="More Than Sports TV" tvg-logo="https://static.epg.best/de/morethansports.de.png" tvg-chno="205" channel-id="205",More Than Sports D
-rtp://239.186.66.241:10000
-#EXTINF:-1 tvg-id="StimmungsgartenTV.at@SD" tvg-name="Stimmungsgarten TV",stimmungsgarten.tv (deu)
-rtp://239.186.74.148:10000
-#EXTINF:-1 tvg-id="" tvg-name="Just Cooking",justcooking.tv (deu)
-rtp://239.186.74.150:10000
-#EXTINF:-1 tvg-id="" tvg-name="Just.fishing",just.fishing (deu)
-rtp://239.186.74.157:10000
 #EXTREM:italian
 #EXTINF:-1 tvg-id="RSILa1.ch@SD" tvg-name="RSI LA 1" tvg-logo="https://static.epg.best/ch/RSILA1.ch.png" tvg-chno="402" channel-id="402",RSI LA1
 rtp://239.186.64.7:10000
 #EXTINF:-1 tvg-id="RSILa2.ch@SD" tvg-name="RSI LA 2" tvg-logo="https://static.epg.best/ch/RSILA2.ch.png" tvg-chno="404" channel-id="404",RSI LA2
 rtp://239.186.64.8:10000
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" tvg-chno="346" channel-id="346",7G Telecity
-rtp://239.186.74.23:10000
-#EXTINF:-1 tvg-id="AlmaTV.it@SD" tvg-name="ALMA TV" tvg-logo="https://static.epg.best/it/Almatv.it.png" tvg-chno="347" channel-id="347",ALMA TV
-rtp://239.186.66.107:10000
-#EXTINF:-1 tvg-id="AntennaTre.it@SD" tvg-name="Antenna 3" tvg-logo="" tvg-chno="348" channel-id="348",ANTENNA3 A3
-rtp://239.186.74.18:10000
 #EXTINF:-1 tvg-id="Boing.it@SD" tvg-name="Boing I" tvg-logo="https://static.epg.best/it/Boing.it.png" tvg-chno="349" channel-id="349",Boing I
 rtp://239.186.64.74:10000
 #EXTINF:-1 tvg-id="CanaleItalia.it@SD" tvg-name="Canale Italia" tvg-logo="https://i.imgur.com/ZqxOFkN.png" tvg-chno="350" channel-id="350",CANALE Italia
@@ -352,28 +250,13 @@ rtp://239.186.64.160:10000
 rtp://239.186.66.176:10000
 #EXTINF:-1 tvg-id="Cielo.it@SD" tvg-name="Cielo" tvg-logo="https://static.epg.best/it/Cielo.it.png" tvg-chno="352" channel-id="352",cielo
 rtp://239.186.64.76:10000
-#EXTINF:-1 tvg-id="ClassTVModa.it@SD" tvg-name="Class TV Moda" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Class-tv-moda.png" tvg-chno="354" channel-id="354",ClassTV Moda
-rtp://239.186.66.189:10000
 #EXTINF:-1 tvg-id="DMAX.uk@UK" tvg-name="DMAX UK" tvg-logo="https://static.epg.best/it/DMAX.it.png" tvg-chno="355" channel-id="355",Warner Bros Discovery DMAX
 rtp://239.186.66.110:10000
-#EXTINF:-1 tvg-id="Frisbee.it@SD" tvg-name="Frisbee" tvg-logo="https://static.epg.best/it/Frisbee.it.png" tvg-chno="356" channel-id="356",Warner Bros Discovery FRISBEE
-rtp://239.186.66.188:10000
-#EXTINF:-1 tvg-id="Giallo.it@SD" tvg-name="Giallo" tvg-logo="https://static.epg.best/it/Giallo.it.png" tvg-chno="357" channel-id="357",Warner Bros Discovery Giallo
-rtp://239.186.66.187:10000
-#EXTINF:-1 tvg-id="K2.it@SD" tvg-name="K2" tvg-logo="https://static.epg.best/it/K2.it.png" tvg-chno="358" channel-id="358",Warner Bros Discovery K2
-rtp://239.186.66.186:10000
-#EXTINF:-1 tvg-id="MotorTrend.it@SD" tvg-name="Discovery Turbo" tvg-logo="https://static.epg.best/it/MotorTrend.it.png" tvg-chno="359" channel-id="359",Warner Bros Discovery MOTOR TREND
-rtp://239.186.74.21:10000
-#EXTINF:-1 tvg-id="FoodNetwork.it@SD" tvg-name="Food Network IT" tvg-logo="https://static.epg.best/it/FoodNetwork.it.png" tvg-chno="364" channel-id="364",Warner Bros Discovery food network I
 rtp://239.186.66.122:10000
 #EXTINF:-1 tvg-id="Nove.it@SD" tvg-name="NOVE" tvg-logo="https://static.epg.best/it/NOVE.it.png" tvg-chno="360" channel-id="360",Warner Bros Discovery NOVE
 rtp://239.186.64.158:10000
 #EXTINF:-1 tvg-id="RealTime.it@SD" tvg-name="Real Time" tvg-logo="https://static.epg.best/it/RealTime.it.png" tvg-chno="362" channel-id="362",Warner Bros Discovery Real Time
 rtp://239.186.66.43:10000
-#EXTINF:-1 tvg-id="EuronewsAlbania.al@SD" tvg-name="Euronews AL" tvg-logo="https://static.epg.best/it/Euronews.it.png" tvg-chno="363" channel-id="363",euronews. I
-rtp://239.186.64.153:10000
-#EXTINF:-1 tvg-id="ItaliaChannel.it@SD" tvg-name="Italia Channel" tvg-logo="https://i.imgur.com/AVDkd2K.png" tvg-chno="365" channel-id="365",ITALIA CHANNEL 123
-rtp://239.186.74.19:10000
 #EXTINF:-1 tvg-id="LA7.it@SD" tvg-name="La 7" tvg-logo="https://static.epg.best/it/La7.it.png" tvg-chno="366" channel-id="366",LA7
 rtp://239.186.64.49:10000
 #EXTINF:-1 tvg-id="LA7d.it@SD" tvg-name="La7 Cinema" tvg-logo="https://static.epg.best/it/La7cinema.it.png" tvg-chno="368" channel-id="368",LA7 CINEMA
@@ -384,8 +267,6 @@ rtp://239.186.74.67:10000
 rtp://239.186.64.46:10000
 #EXTINF:-1 tvg-id="MediasetExtra.it@SD" tvg-name="Mediaset Extra" tvg-logo="https://static.epg.best/it/MediasetExtra.it.png" tvg-chno="373" channel-id="373",MEDIASET EXTRA
 rtp://239.186.66.37:10000
-#EXTINF:-1 tvg-id="Focus.it@SD" tvg-name="Focus" tvg-logo="https://static.epg.best/it/FocusTv.it.png" tvg-chno="374" channel-id="374",MEDIASET Focus
-rtp://239.186.66.69:10000
 #EXTINF:-1 tvg-id="Italia1.it@SD" tvg-name="Italia 1" tvg-logo="https://static.epg.best/it/Italia1.it.png" tvg-chno="375" channel-id="375",MEDIASET ITALIA1
 rtp://239.186.64.48:10000
 #EXTINF:-1 tvg-id="Italia2.it@SD" tvg-name="Italia 2" tvg-logo="https://static.epg.best/it/Italia2.it.png" tvg-chno="377" channel-id="377",MEDIASET ITALIA2
@@ -396,8 +277,6 @@ rtp://239.186.64.75:10000
 rtp://239.186.64.73:10000
 #EXTINF:-1 tvg-id="ReteQuattro.it" tvg-name="ReteQuattro IT" tvg-logo="https://static.epg.best/it/ReteQuattro.it.png" tvg-chno="380" channel-id="380",MEDIASET Rete4
 rtp://239.186.64.47:10000
-#EXTINF:-1 tvg-id="TGCom24.it@SD" tvg-name="TGCom24" tvg-logo="https://static.epg.best/it/Tgcom24.it.png" tvg-chno="381" channel-id="381",MEDIASET TGCOM24
-rtp://239.186.64.214:10000
 #EXTINF:-1 tvg-id="TopCrime.it@SD" tvg-name="Top Crime" tvg-logo="https://static.epg.best/it/TopCrime.it.png" tvg-chno="382" channel-id="382",MEDIASET TOP crime
 rtp://239.186.66.180:10000
 #EXTINF:-1 tvg-id="Cine34.it@SD" tvg-name="Cine34" tvg-logo="https://static.epg.best/it/Cine34.it.png" tvg-chno="" channel-id="",MEDIASET Cine34
@@ -420,48 +299,18 @@ rtp://239.186.66.35:10000
 rtp://239.186.66.185:10000
 #EXTINF:-1 tvg-id="RaiNews24.it@SD" tvg-name="Rai News 24" tvg-logo="https://static.epg.best/it/RaiNews.it.png" tvg-chno="394" channel-id="394",Rai News24
 rtp://239.186.64.156:10000
-#EXTINF:-1 tvg-id="RaiPremium.it@SD" tvg-name="Rai Premium" tvg-logo="https://static.epg.best/it/RaiPremium.it.png" tvg-chno="395" channel-id="395",Rai Premium
-rtp://239.186.66.183:10000
-#EXTINF:-1 tvg-id="Italiana.it@SD" tvg-name="Italiana" tvg-logo="https://static.epg.best/it/Italiana.it.png" tvg-chno="396" channel-id="396",Italiana
-rtp://239.186.66.34:10000
-#EXTINF:-1 tvg-id="RaiSport.it@HD" tvg-name="Rai Sport +" tvg-logo="https://static.epg.best/it/RaiSportPlus.it.png" tvg-chno="397" channel-id="397",Rai Sport
-rtp://239.186.64.157:10000
 #EXTINF:-1 tvg-id="RaiStoria.it@SD" tvg-name="Rai Storia" tvg-logo="https://static.epg.best/it/RaiStoria.it.png" tvg-chno="400" channel-id="400",Rai Storia
 rtp://239.186.64.162:10000
 #EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-name="Rai Yoyo" tvg-logo="https://static.epg.best/it/RaiYoyo.it.png" tvg-chno="401" channel-id="401",Rai Yoyo
 rtp://239.186.66.182:10000
-#EXTINF:-1 tvg-id="SkyTG24.it@SD" tvg-name="sky TG 24" tvg-logo="https://static.epg.best/it/SkyTG24.it.png" tvg-chno="406" channel-id="406",sky tg24
-rtp://239.186.66.177:10000
-#EXTINF:-1 tvg-id="Sportitalia.it@SD" tvg-name="SPORTITALIA" tvg-logo="https://static.epg.best/it/Sportitalia.it.png" tvg-chno="408" channel-id="408",Sportitalia plus
-rtp://239.186.74.24:10000
-#EXTINF:-1 tvg-id="Super.it@SD" tvg-name="Super!" tvg-logo="https://static.epg.best/it/Super.it.png" tvg-chno="291" channel-id="291",SUPER!
-rtp://239.186.66.181:10000
 #EXTINF:-1 tvg-id="TeleTicino.ch@SD" tvg-name="Tele Ticino" tvg-logo="https://static.epg.best/ch/teleticino.ch.png" tvg-chno="410" channel-id="410",teleticino
 rtp://239.186.64.99:10000
 #EXTINF:-1 tvg-id="Telelombardia.it@SD" tvg-name="Telelombardia" tvg-logo="https://i.imgur.com/GZLRBfx.png" tvg-chno="412" channel-id="412",TELELOMBARDIA
 rtp://239.186.64.154:10000
-#EXTINF:-1 tvg-id="Telenova.it@SD" tvg-name="Telenova" tvg-logo="https://i.imgur.com/lo9OiWg.png" tvg-chno="413" channel-id="413",TELENOVA
-rtp://239.186.64.152:10000
 #EXTINF:-1 tvg-id="TV8.it@SD" tvg-name="TV8" tvg-logo="https://static.epg.best/it/TV8.it.png" tvg-chno="416" channel-id="416",tv8 Italia
 rtp://239.186.64.161:10000
 #EXTINF:-1 tvg-id="UniNettunoUniversityTV.it@SD" tvg-name="UniNettuno University TV" tvg-logo="https://i.imgur.com/c9So8nf.png" tvg-chno="417" channel-id="417",UNINETTUNO.TV
 rtp://239.186.66.184:10000
-#EXTINF:-1 tvg-id="TV2000.it@SD" tvg-name="TV2000" tvg-logo="https://static.epg.best/it/TV2000.it.png" tvg-chno="415" channel-id="415",TV2000
-rtp://239.186.66.108:10000
-#EXTINF:-1 tvg-id="EspansioneTV.it@SD" tvg-name="Espansione TV" tvg-logo="https://static.epg.best/it/espansione.it.png",Espansione TV
-rtp://239.186.74.22:10000
-#EXTINF:-1 tvg-id="HGTV.it@SD" tvg-name="Home & Garden TV IT" tvg-logo="https://static.epg.best/it/HGTV.it.png" tvg-chno="" channel-id="",Warner Bros Discovery HGTV I
-rtp://239.186.74.71:10000
-#EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" tvg-name="Discovery F" tvg-logo="http://static.epg.best/it/discovery.it.png" tvg-chno="" channel-id="",Discovery I
-rtp://239.186.64.191:10000
-#EXTINF:-1 tvg-id="TopCalcio24.it@SD" tvg-name="Top Calcio 24" tvg-logo="https://i.imgur.com/qYPiXlB.png",TOP CALCIO 24
-rtp://239.186.74.79:10000
-#EXTINF:-1 tvg-id="SenatoTV.it@SD" tvg-name="Senato TV" tvg-logo="https://i.imgur.com/h4NyN5d.png",senato italiano tv
-rtp://239.186.74.85:10000
-#EXTINF:-1 tvg-id="CameradeiDeputati.it@SD" tvg-name="Camera dei Deputati" tvg-logo="https://i.imgur.com/hv4zi9N.png",camera dei deputati
-rtp://239.186.74.59:10000
-#EXTINF:-1 tvg-id="Twentyseven.it@SD" tvg-name="Twentyseven" tvg-logo="https://static.epg.best/it/twentyseven.it.png" tvg-chno="" channel-id="",MEDIASET twenty seven 27 italian
-rtp://239.186.74.114:10000
 #EXTREM:portuguese
 #EXTINF:-1 tvg-id="RecordTVEuropa.pt@SD" tvg-name="Record TV" tvg-logo="https://static.epg.best/br/RecordTV.br.png" tvg-chno="470" channel-id="470",Record TV
 rtp://239.186.64.83:10000
@@ -474,87 +323,24 @@ rtp://239.186.66.62:10000
 rtp://239.186.64.196:10000
 #EXTINF:-1 tvg-id="CanalSurAndalucia.es@SD" tvg-name="Canal Sur Andalucía" tvg-logo="https://i.imgur.com/lznnA4v.png" tvg-chno="467" channel-id="467",Andalucia
 rtp://239.186.64.197:10000
-#EXTINF:-1 tvg-id="GaliciaTVEuropa.es@SD" tvg-name="Televisión de Galicia" tvg-logo="https://static.epg.best/es/TVGalicia.es.png" tvg-chno="468" channel-id="468",Galicia
-rtp://239.186.64.187:10000
 #EXTINF:-1 tvg-id="TVEInternacionalEurope.es@SD" tvg-name="TVE Internacional" tvg-logo="https://static.epg.best/es/tve.es.png" tvg-chno="469" channel-id="469",tve international
 rtp://239.186.64.54:10000
 #EXTREM:turkish
-#EXTINF:-1 tvg-id="360.tr@SD"360.tr tvg-name="360" tvg-logo="https://static.epg.best/tr/360.tr.png" tvg-chno="420" channel-id="420",360 Turk
-rtp://239.186.64.204:10000
-#EXTINF:-1 tvg-id="ATV.tr@SD" tvg-name="ATV (TR)" tvg-logo="https://i.imgur.com/HyVUwFC.png" tvg-chno="421" channel-id="421",atv turk
-rtp://239.186.64.201:10000
-#EXTINF:-1 tvg-id="ShowMax.tr@SD" tvg-name="Showmax" tvg-logo="https://static.epg.best/tr/Showmax.tr.png" tvg-chno="428" channel-id="428",SHOW MAX
-rtp://239.186.64.209:10000
-#EXTINF:-1 tvg-id="ShowTV.tr@SD" tvg-name="Show Türk" tvg-logo="https://static.epg.best/tr/ShowTV.tr.png" tvg-chno="429" channel-id="429",SHOW TURK
-rtp://239.186.64.200:10000
 #EXTINF:-1 tvg-id="TRTTurk.tr@SD" tvg-name="TRT Türk" tvg-logo="https://static.epg.best/tr/TRTTurk.tr.png" tvg-chno="430" channel-id="430",TRT TURK
 rtp://239.186.64.188:10000
-#EXTINF:-1 tvg-id="TV8.it@SD" tvg-name="TV8" tvg-logo="https://static.epg.best/tr/TV8.tr.png" tvg-chno="431" channel-id="431",TV8int Turkey
-rtp://239.186.64.205:10000
-#EXTINF:-1 tvg-id="EuroStar.tr@SD" tvg-name="Euro Star" tvg-logo="https://static.epg.best/tr/Eurostar.tr.png" tvg-chno="425" channel-id="425",EURO STAR
-rtp://239.186.66.121:10000
-#EXTINF:-1 tvg-id="EuroD.tr@SD" tvg-name="Euro D" tvg-logo="https://static.epg.best/tr/EuroD.tr.png" tvg-chno="424" channel-id="424",EURO D
-rtp://239.186.64.199:10000
-#EXTINF:-1 tvg-id="TGRTEurope.tr@SD" tvg-name="TGRT EU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/13/TGRT_EU.png" tvg-chno="462" channel-id="462",TGRT EU
-rtp://239.186.64.203:10000
 #EXTINF:-1 tvg-id="TRTKurdi.tr@SD" tvg-name="TRT Kurdi" tvg-logo="https://static.epg.best/tr/TRTKurdi.tr.png" tvg-chno="463" channel-id="463",TRT KURDI
 rtp://239.186.66.204:10000
-#EXTINF:-1 tvg-id="CNNTurk.tr@SD" tvg-name="CNN Türk" tvg-logo="https://static.epg.best/tr/CNNTurk.tr.png" tvg-chno="" channel-id="",CNN Turk
-rtp://239.186.74.75:10000
 #EXTREM:others foreign language not listed above
-#EXTINF:-1 tvg-id="2MMonde.ma@SD" tvg-name="2M Monde" tvg-logo="https://static.epg.best/ma/2MMonde.ma.png" tvg-chno="419" channel-id="419",2M MONDE
-rtp://239.186.64.194:10000
-#EXTINF:-1 tvg-id="Alarabiya.ae@SD" tvg-name="Al Arabiya" tvg-logo="https://static.epg.best/sa/Alarabiya.sa.png" tvg-chno="432" channel-id="432",Al Arabiya
-rtp://239.186.64.192:10000
 #EXTINF:-1 tvg-id="BVN.nl@SD" tvg-name="BVN TV" tvg-logo="https://static.epg.best/nl/BVN.nl.png" tvg-chno="434" channel-id="434",bvn.
 rtp://239.186.64.189:10000
-#EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-name="CCTV4" tvg-logo="https://static.epg.best/cn/CCTV4Europe.cn.png" tvg-chno="435" channel-id="435",CCTV4
-rtp://239.186.64.195:10000
-#EXTINF:-1 tvg-id="DMSat.rs@SD" tvg-name="DM Sat TV" tvg-logo="https://i.imgur.com/LdeA1Cn.png" tvg-chno="439" channel-id="439",DM SAT
-rtp://239.186.64.79:10000
-#EXTINF:-1 tvg-id="DubaiTV.ae@SD" tvg-name="Dubai TV" tvg-logo="https://static.epg.best/ae/DubaiTV.ae.png" tvg-chno="440" channel-id="440",DUBAI TV
-rtp://239.186.66.119:10000
 #EXTINF:-1 tvg-id="Duna.hu@SD" tvg-name="Duna TV" tvg-logo="https://static.epg.best/hu/DunaTV.hu.png" tvg-chno="441" channel-id="441",DUNA
 rtp://239.186.74.52:10000
 #EXTINF:-1 tvg-id="DunaWorld.hu@SD" tvg-name="Duna World" tvg-logo="https://static.epg.best/hu/DunaWorld.hu.png" tvg-chno="442" channel-id="442",DUNA WORLD
 rtp://239.186.66.85:10000
-#EXTINF:-1 tvg-id="AlMasriyah.eg@SD" tvg-name="Al Masriya" tvg-logo="https://static.epg.best/eg/Almasriya.eg.png" tvg-chno="443" channel-id="443",Al Masriya
-rtp://239.186.64.193:10000
-#EXTINF:-1 tvg-id="ERTWorld.gr@SD" tvg-name="ERT Cosmos" tvg-logo="https://static.epg.best/gr/ERTWorld.gr.png" tvg-chno="444" channel-id="444",ERT world
-rtp://239.186.66.227:10000
 #EXTINF:-1 tvg-id="HRT1.hr@SD" tvg-name="HRT 1" tvg-logo="https://i.imgur.com/lDSctzX.png" tvg-chno="446" channel-id="446",HRT1
 rtp://239.186.66.125:10000
-#EXTINF:-1 tvg-id="TVKCN3.rs@SD" tvg-name="K::CN 3" tvg-logo="https://i.imgur.com/F89h2Bp.png" tvg-chno="447" channel-id="447",K::CN 3
-rtp://239.186.66.141:10000
-#EXTINF:-1 tvg-id="KurdistanTV.iq@SD" tvg-name="Kurdistan TV" tvg-logo="https://i.imgur.com/mjQptpc.png" tvg-chno="448" channel-id="448",KURDISTAN tv
-rtp://239.186.66.203:10000
-#EXTINF:-1 tvg-id="phoenix.de@HD" tvg-name="Phoenix TV" tvg-logo="https://i.imgur.com/T1532t9.png" tvg-chno="451" channel-id="451",PHOENIX NEWS taiwan
-rtp://239.186.66.132:10000
-#EXTINF:-1 tvg-id="PlanetaRTR.ru" tvg-name="Planeta RTR " tvg-logo="https://static.epg.best/tr/PlanetaRTR.ru.png" tvg-chno="452" channel-id="452",PLANETA RTR
-rtp://239.186.66.138:10000
-#EXTINF:-1 tvg-id="PROTVInternational.ro@SD" tvg-name="Pro TV International" tvg-logo="https://static.epg.best/ro/ProTV.ro.png" tvg-chno="455" channel-id="455",PRO TV INTERNATIONAL
-rtp://239.186.66.135:10000
-#EXTINF:-1 tvg-id="RiK.sk" tvg-name="RiK SK" tvg-logo="https://static.epg.best/sk/RiK.sk.png" tvg-chno="456" channel-id="456",RiK Sat
-rtp://239.186.66.137:10000
-#EXTINF:-1 tvg-id="RTK1Sat.xk@SD" tvg-name="RTK 1 Sat" tvg-logo="https://static.epg.best/al/RTK.al.png" tvg-chno="457" channel-id="457",RTK1
-rtp://239.186.64.81:10000
 #EXTINF:-1 tvg-id="TVPPolonia.pl@SD" tvg-name="TVP Polonia" tvg-logo="https://static.epg.best/pl/TVPPolonia.pl.png" tvg-chno="464" channel-id="464",TVP POLONIA
 rtp://239.186.66.147:10000
 #EXTINF:-1 tvg-id="TVRInternational.ro@SD" tvg-name="TV Romania International" tvg-logo="https://static.epg.best/ro/TVRi.ro.png" tvg-chno="465" channel-id="465",TVRi TV Romania International
 rtp://239.186.66.148:10000
-#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-name="Al Jazeera" tvg-logo="https://static.epg.best/qa/AlJazeera.qa.png" tvg-chno="115" channel-id="115",Al Jazeera Arabic
-rtp://239.186.64.173:10000
-#EXTINF:-1 tvg-id="TVDugaPlus.rs@SD" tvg-name="TV Duga+" tvg-logo="https://i.imgur.com/qZV3JW5.png",TV Duga+ (bos)
-rtp://239.186.74.77:10000
-#EXTINF:-1 tvg-id="HRTInternational.hr@SD" tvg-name="HRT Int." tvg-logo="https://i.imgur.com/useLwHV.png",HRT int. (hrv)
-rtp://239.186.74.83:10000
-#EXTINF:-1 tvg-id="ElWatania1.tn@SD" tvg-name="Tunisie Nationale" tvg-logo="https://i.imgur.com/gNr2V14.png",Tunisie Nationale (ara)
-rtp://239.186.74.89:10000
-#EXTINF:-1 tvg-id="FREEDOM.ua@SD" tvg-name="FreeDOM" tvg-logo="https://i.ibb.co/Mk40G0qQ/FREEDOM-ua.png",YKPAÏHA 24  / FREEDOM UA (ukr)
-rtp://239.186.74.98:10000
-#EXTINF:-1 tvg-id="EspresoTV.ua@SD" tvg-name="Espreso TV" tvg-logo="https://i.imgur.com/xNatV8K.png",Espreso TV (ukr)
-rtp://239.186.74.158:10000
-#EXTINF:-1 tvg-id="1Plus1@ua,SD" tvg-name="1+1",1+1 int. (ukr)
-rtp://239.186.74.9:10000
-#EXTINF:-1 tvg-id="RTVi.ru@SD" tvg-name="RTVi" tvg-logo="https://i.imgur.com/1AEhXyS.png",RTVI (rus)
-rtp://239.186.74.2:10000
+
