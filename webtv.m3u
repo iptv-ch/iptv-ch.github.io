@@ -161,7 +161,7 @@ https://viamotionhsi.netplus.ch/live/eds/3sathd/browser-HLS8/3sathd.m3u8
 https://viamotionhsi.netplus.ch/live/eds/swrbw/browser-HLS8/swrbw.m3u8
 #EXTINF:-1 tvg-id="superrtl.de@SD" tvg-logo="https://picserve.netplus.ch/channels/superrtl.png" tvg-country="DE" tvg-language="german" group-title="kids",RTL SUPER HD
 https://viamotionhsi.netplus.ch/live/eds/superrtl/browser-HLS8/superrtl.m3u8
-#EXTINF:-1 tvg-id="kika.de@SD" tvg-logo="https://picserve.netplus.ch/channels/kikahd.png" tvg-country="DE" tvg-language="german" group-title="kids",KIKA HD
+#EXTINF:-1 tvg-id="kika.de@SD" tvg-logo="https://picserve.netplus.ch/channels/kikahd.png" tvg-country="DE" tvg-language="german" group-title="kids",KiKA HD
 https://viamotionhsi.netplus.ch/live/eds/kikahd/browser-HLS8/kikahd.m3u8
 #EXTINF:-1 tvg-id="sport1.de@SD" tvg-logo="https://picserve.netplus.ch/channels/sport1.png" tvg-country="DE" tvg-language="german" group-title="sport",sport1 HD
 https://viamotionhsi.netplus.ch/live/eds/sport1/browser-HLS8/sport1.m3u8
@@ -193,9 +193,9 @@ https://viamotionhsi.netplus.ch/live/eds/ndr/browser-HLS8/ndr.m3u8
 https://viamotionhsi.netplus.ch/live/eds/hr/browser-HLS8/hr.m3u8
 #EXTINF:-1 tvg-id="mdr.de@SD" tvg-logo="https://picserve.netplus.ch/channels/mdr.png" tvg-country="DE" tvg-language="german" group-title="generalist",mdr HD
 https://viamotionhsi.netplus.ch/live/eds/mdr/browser-HLS8/mdr.m3u8
-#EXTINF:-1 tvg-id="zdfneo.de@SD" tvg-logo="https://picserve.netplus.ch/channels/zdfneohd.png" tvg-country="DE" tvg-language="german" group-title="generalist",zdf neo HD
+#EXTINF:-1 tvg-id="zdfneo.de@SD" tvg-logo="https://picserve.netplus.ch/channels/zdfneohd.png" tvg-country="DE" tvg-language="german" group-title="generalist",neo HD
 https://viamotionhsi.netplus.ch/live/eds/zdfneohd/browser-HLS8/zdfneohd.m3u8
-#EXTINF:-1 tvg-id="zdfinfohd.de@SD" tvg-logo="https://picserve.netplus.ch/channels/zdfinfohd.png" tvg-country="DE" tvg-language="german" group-title="news",zdf info HD
+#EXTINF:-1 tvg-id="zdfinfohd.de@SD" tvg-logo="https://picserve.netplus.ch/channels/zdfinfohd.png" tvg-country="DE" tvg-language="german" group-title="news",INFO HD
 https://viamotionhsi.netplus.ch/live/eds/zdfinfohd/browser-HLS8/zdfinfohd.m3u8
 #EXTINF:-1 tvg-id="sat1gold.de@SD" tvg-logo="https://picserve.netplus.ch/channels/sat1gold.png" tvg-country="DE" tvg-language="german" group-title="generalist",SAT.1 GOLD
 https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
@@ -564,7 +564,7 @@ https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8?FLID=1
 https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 #EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-name="More Than Sports TV" tvg-logo="https://morethansports.tv/wp-content/themes/morethansports-theme/assets/images/logo.png" group-title="sport",More Than Sports TV HD
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1 tvg-id="tagesschaulive.de" tvg-logo="https://pbs.twimg.com/profile_images/469051707729518593/oYFP61lO_400x400.png" tvg-country="DE" group-title="news",ARD tagesschau LIVE HD
+#EXTINF:-1 tvg-id="tagesschaulive.de" tvg-logo="https://pbs.twimg.com/profile_images/469051707729518593/oYFP61lO_400x400.png" tvg-country="DE" group-title="news",ARD tagesschau HD
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="LGFPOP.tv" tvg-logo="https://lgfmedias.com/logos/pop-mono.svg" tvg-country="GN" tvg-language="french" group-title="generalist",LGF Pop HD
 https://kalactv.vedge.infomaniak.com/livecast/ik:kalactv/manifest.m3u8
