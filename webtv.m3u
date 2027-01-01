@@ -348,11 +348,11 @@ https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://viamotionhsi.netplus.ch/live/eds/starhd/browser-HLS8/starhd.m3u8
 #EXTINF:-1 tvg-id="recordnews.br" tvg-logo="https://picserve.netplus.ch/channels/recordnews.png" tvg-country="BR" tvg-language="Portuguese" group-title="news",Record news internacional HD
 https://viamotionhsi.netplus.ch/live/eds/recordnews/browser-HLS8/recordnews.m3u8
-#EXTINF:-1 tvg-id="alarabiya.net" tvg-logo="https://picserve.netplus.ch/channels/alarabiya.png" tvg-country="UA" tvg-language="Arabic" group-title="generalist",Al Arabiya HD
+#EXTINF:-1 tvg-id="alarabiya.net" tvg-logo="https://picserve.netplus.ch/channels/alarabiya.png" tvg-country="UA" tvg-language="arabic" group-title="generalist",Al Arabiya HD
 https://viamotionhsi.netplus.ch/live/eds/alarabiya/browser-HLS8/alarabiya.m3u8
-#EXTINF:-1 tvg-id="almaghribia.ma" tvg-logo="https://picserve.netplus.ch/channels/almaghribia.png" tvg-country="MA" tvg-language="Arabic" group-title="generalist",Al Maghribia HD
+#EXTINF:-1 tvg-id="almaghribia.ma" tvg-logo="https://picserve.netplus.ch/channels/almaghribia.png" tvg-country="MA" tvg-language="arabic" group-title="generalist",Al Maghribia HD
 https://viamotionhsi.netplus.ch/live/eds/almaghribia/browser-HLS8/almaghribia.m3u8
-#EXTINF:-1 tvg-id="almasriyah.eg" tvg-logo="https://picserve.netplus.ch/channels/almasriyah.png" tvg-country="EG" tvg-language="Arabic" group-title="generalist",Al Masriyah HD
+#EXTINF:-1 tvg-id="almasriyah.eg" tvg-logo="https://picserve.netplus.ch/channels/almasriyah.png" tvg-country="EG" tvg-language="arabic" group-title="generalist",Al Masriyah HD
 https://viamotionhsi.netplus.ch/live/eds/almasriyah/browser-HLS8/almasriyah.m3u8
 #EXTINF:-1 tvg-id="dmsat.rs" tvg-logo="https://picserve.netplus.ch/channels/dmsat.png" tvg-country="RS" tvg-language="Serbia" group-title="generalist",DMSAT
 https://viamotionhsi.netplus.ch/live/eds/dmsat/browser-HLS8/dmsat.m3u8
@@ -378,9 +378,9 @@ https://viamotionhsi.netplus.ch/live/eds/rtssat/browser-HLS8/rtssat.m3u8
 https://viamotionhsi.netplus.ch/live/eds/rtcg/browser-HLS8/rtcg.m3u8
 #EXTINF:-1 tvg-id="trt1.tr" tvg-logo="https://picserve.netplus.ch/channels/trtturk.png" tvg-country="TR" tvg-language="Turkish" group-title="generalist",TRT1 HD
 https://viamotionhsi.netplus.ch/live/eds/trtturk/browser-HLS8/trtturk.m3u8
-#EXTINF:-1 tvg-id="2m.ma" tvg-logo="https://picserve.netplus.ch/channels/2mmaroc.png" tvg-country="MA" tvg-language="Arabic" group-title="generalist",2M Maroc FHD
+#EXTINF:-1 tvg-id="2m.ma" tvg-logo="https://picserve.netplus.ch/channels/2mmaroc.png" tvg-country="MA" tvg-language="arabic" group-title="generalist",2M Maroc FHD
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
-#EXTINF:-1 tvg-id="canalalgerie." tvg-logo="https://picserve.netplus.ch/channels/canalalgerie.png" tvg-country="DZ" tvg-language="Arabic" group-title="generalist",Canal Algerie2
+#EXTINF:-1 tvg-id="canalalgerie." tvg-logo="https://picserve.netplus.ch/channels/canalalgerie.png" tvg-country="DZ" tvg-language="arabic" group-title="generalist",Canal Algerie2
 https://viamotionhsi.netplus.ch/live/eds/canalalgerie/browser-HLS8/canalalgerie.m3u8
 #EXTINF:-1 tvg-id="cctv4.cn" tvg-logo="https://picserve.netplus.ch/channels/cctv4.png" tvg-country="CN" tvg-language="Chinese" group-title="generalist",CCTV4 HD
 https://viamotionhsi.netplus.ch/live/eds/cctv4/browser-HLS8/cctv4.m3u8
@@ -778,11 +778,11 @@ https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 #EXTINF:-1 tvg-id="https://www.redbull.tv/fr/epg" tvg-logo="https://res.cloudinary.com/hhhkasdw4/image/upload/f_svg/streaming-platform/smarttv/rbtv/logos/logo.svg" tvg-country="AT" tvg-language="english" group-title="sport",Red Bull TV
 https://freqsyndlin.redbull.com/1723/rbtv/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="i24NEWSenglish.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="hebrew" group-title="news",i24NEWS hebrew
+#EXTINF:-1 tvg-id="i24NEWShebrew.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="hebrew" group-title="news",i24NEWS hebrew
 https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="i24NEWSenglish.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="english" group-title="news",i24NEWS english
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:-1 tvg-id="i24NEWSarabic.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="hebrew" group-title="news",i24NEWS arabic
+#EXTINF:-1 tvg-id="i24NEWSarabic.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="arabic" group-title="news",i24NEWS arabic
 https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="cbsnews.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/CBS_News_2020_%28Stacked_II%29.svg/250px-CBS_News_2020_%28Stacked_II%29.svg.png" tvg-country="US" tvg-language="english" group-title="news",CBS NEWS
 https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
@@ -826,11 +826,13 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/gem_tv/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cgtn_espanol/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="gametoon.uk" tvg-logo="http://gametoon.com/images/logo.png" tvg-country="UK" tvg-language="english" group-title="sport",GAME TOON
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/gametoon/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="tunisiatv.tn" tvg-logo="https://pbs.twimg.com/profile_images/1142004165792751616/WpYzO0ZW_400x400.jpg" tvg-country="TN" tvg-language="arabic" group-title="generalist",TV Tunisienne
-https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist_w1580226866_DVR.m3u8
+#EXTINF:-1 tvg-id="watania1.tn" tvg-logo="https://api.wataniaplus.tunisiatv.tn/uploads/program/cover-hqW3crpt.jpg" tvg-country="TN" tvg-language="arabic" group-title="generalist",Watania 1
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
+#EXTINF:-1 tvg-id="watania2.tn" tvg-logo="https://api.wataniaplus.tunisiatv.tn/uploads/program/cover-FIrqWK7n.jpg" tvg-country="TN" tvg-language="arabic" group-title="generalist",Watania 2
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
 #EXTINF:-1 tvg-id="aljadeed.lb" tvg-logo="https://pbs.twimg.com/profile_images/1524720445257355265/26ZXyiPc_400x400.jpg" tvg-country="LB" tvg-language="arabic" group-title="news",Al Jadeed
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="rotanacinema.lb" tvg-logo="https://pbs.twimg.com/profile_images/378800000282768517/567c96f17bf5a5941b92756b5e5c476e_400x400.jpeg" tvg-country="LB" tvg-language="arabe" group-title="movie",Rotana cinema
+#EXTINF:-1 tvg-id="rotanacinema.lb" tvg-logo="https://pbs.twimg.com/profile_images/378800000282768517/567c96f17bf5a5941b92756b5e5c476e_400x400.jpeg" tvg-country="LB" tvg-language="arabic" group-title="movie",Rotana cinema
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rotanaclip.lb" tvg-logo="https://pbs.twimg.com/profile_images/1270293385/rotana-clip_400x400.jpg" tvg-country="LB" tvg-language="arabic" group-title="music",Rotana clip
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
@@ -838,7 +840,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="superyacht.tv" tvg-logo="https://pbs.twimg.com/profile_images/1052852663749099520/qxy4hmiU_400x400.jpg" tvg-country="MC" tvg-language="english" group-title="lifestyle",SUPER YACHT TV
 https://sy.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="mtv_lebanon.lb" tvg-logo="https://pbs.twimg.com/profile_images/1486976555146518528/MjGtgcm-_400x400.png" tvg-country="LB" tvg-language="arabic" group-title="lifestyle",MTV Lebanon
+#EXTINF:-1 tvg-id="mtv_lebanon.lb" tvg-logo="https://pbs.twimg.com/profile_images/1486976555146518528/MjGtgcm-_400x400.png" tvg-country="LB" tvg-language="arabic" group-title="lifestyle",mtv Lebanon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
