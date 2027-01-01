@@ -355,3 +355,5 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_j/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="cnn.uk" group-title="news",cnn international scrambled
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnn_international/live.livx/playlist.m3u8
+#EXTREM #EXTINF:-1 tvg-id="entertainment.fr" group-title="generalist",bravo fr scrambled
+#EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/e_fr/live.livx/playlist.m3u8
