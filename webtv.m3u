@@ -842,6 +842,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist
 https://sy.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="mtv_lebanon.lb" tvg-logo="https://pbs.twimg.com/profile_images/1486976555146518528/MjGtgcm-_400x400.png" tvg-country="LB" tvg-language="arabic" group-title="lifestyle",mtv Lebanon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="deutschewelle.de" tvg-logo="https://admin.senderinfo.de/images/960pGD.png" tvg-country="DE" tvg-language="english" group-title="news",DW NEWS
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
