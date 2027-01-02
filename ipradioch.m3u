@@ -213,7 +213,7 @@ https://www.digris.ch/stream/a1a2da3d-09ea-4794-9f40-2cda24ad7a31
 https://radiobus.ice.infomaniak.ch/radiobus-128.aac
 #EXTINF:-1 tvg-logo="https://radio-ch.com/wp-content/uploads/2024/03/Thaalam-Media-330x330.jpg" group-title="radio" radio="true",Thaalam Radio
 https://thaalamradio.out.airtime.pro/thaalamradio_b
-#EXTINF:-1 tvg-logo="https://ams3.digitaloceanspaces.com/digris-website/media/_s/program/logo/Logo_Dark_Backgrounds_1-c3ce5b1adfc12484.png" group-title="radio" radio="true",105 dj radio
+#EXTINF:-1 tvg-logo="https://ams3.digitaloceanspaces.com/digris-website/media/_s/program/logo/Logo_Dark_Backgrounds_1-c3ce5b1adfc12484.png" group-title="radio" radio="true",my105 dj radio
 https://my105.stream37.radiohost.de/my105-djradio_mp3-192
 #EXTINF:-1 tvg-logo="https://www.agaune.radio/upload/design/69a67c2b9ba951.58189328.png" group-title="radio" radio="true",Agaune Radio
 https://play.radioking.io/agauneradio
@@ -607,3 +607,5 @@ https://dlr-radio.ard-mcdn.de/dlr/radio/dlf/hls/96/seglist.m3u8
 https://edge64.streamonkey.net/radiozuerileu-live
 #EXTINF:-1 tvg-logo="https://stadtfilter.ch/wp-content/uploads/2020/09/Logo-rot-weiss.png" group-title="radio" radio="true",radio Stadtfilter
 https://streamer.stadtfilter.net/stadtfilter.mp3
+#EXTINF:-1 tvg-logo="https://www.105.net/wp-content/uploads/2026/01/Radio_105_logo.png" group-title="radio" radio="true",Radio 105 network Italia
+https://icecast.unitedradio.it/Radio105.aac
