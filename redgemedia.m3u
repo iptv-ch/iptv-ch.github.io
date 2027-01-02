@@ -5,9 +5,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/3sat/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/kika/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="zdf.de" group-title="generalist",ZDF
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="zdfneo.de" group-title="generalist",ZDFneo
+#EXTINF:-1 tvg-id="zdfneo.de" group-title="generalist",neo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="zdfinfo.de" group-title="news",ZDFinfo
+#EXTINF:-1 tvg-id="zdfinfo.de" group-title="news",INFO
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="24h.es" group-title="news",24h
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8
