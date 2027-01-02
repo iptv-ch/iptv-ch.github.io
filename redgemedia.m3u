@@ -229,6 +229,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="fastandfunbox.com" group-title="sport",FAST & FUN BOX HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/fast_and_fun_box/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="france3nice.fr" group-title="regional",France 3 Nice
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8
 #EXTREM #EXTINF:-1 tvg-id="nautical.uk" group-title="sport",NAUTICAL CHANNEL fail
 #EXTREM https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nautical/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="i24news.fr" group-title="news",i24news fr
