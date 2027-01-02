@@ -668,7 +668,7 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-id="hgtv.it" tvg-logo="https://admin.senderinfo.de/images/ghzTWe.png" tvg-country="IT" tvg-language="italia" group-title="lifestyle",HGTV HD
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="rtl1025.it" tvg-logo="https://pbs.twimg.com/profile_images/1430098129702080512/nFxExVNB_400x400.jpg" tvg-country="IT" tvg-language="italia" group-title="music",RTL102.5 HD
-https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8
+https://streamcdng20-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist.m3u8
 #EXTREM https://pb-xr8iccrw35yso.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-xr8iccrw35yso/4baf5509-b693-48bc-8e22-12496209477d/1.m3u8
 #EXTINF:-1 tvg-id="euronews.it" tvg-logo="https://admin.senderinfo.de/images/9dy1XT.png" tvg-country="IT" tvg-language="italia" group-title="news",euronews. it HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
@@ -810,7 +810,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/pla
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
 #EXTINF:-1 tvg-id="turbo.it" tvg-logo="https://services.sg101.prd.sctv.ch/content/images/tv/channel/1384_image_W150.png" tvg-country="IT" tvg-language="Italian" group-title="lifestyle",turbo HD
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="MBC1.ae" tvg-logo="https://i.imgur.com/CiA3plN.png" tvg-country="AE" tvg-language="arabic" group-title="generalist",MBC HD
+#EXTINF:-1 tvg-id="MBC1.ae" tvg-logo="https://i.imgur.com/CiA3plN.png" tvg-country="AE" tvg-language="arabic" group-title="generalist",mbc HD
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
 #EXTINF:-1 tvg-id="euronews.es" tvg-logo="https://picserve.netplus.ch/channels/euronews.png" tvg-country="ES" tvg-language="spanish" group-title="news",euronews.es
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
@@ -842,6 +842,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist
 https://sy.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="mtv_lebanon.lb" tvg-logo="https://pbs.twimg.com/profile_images/1486976555146518528/MjGtgcm-_400x400.png" tvg-country="LB" tvg-language="arabic" group-title="lifestyle",mtv Lebanon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="radio105.net" tvg-logo="https://pbs.twimg.com/profile_images/1300362665840254976/Qpeo6I1T_400x400.jpg" tvg-country="IT" tvg-language="italia" group-title="music",Radio 105 TV
+https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="13emerue.fr@SD" tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" tvg-country="FR" tvg-language="french" group-title="movie",13EME RUE HD
 #EXTREM http://edge01.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8
 #EXTREM #EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="music",MCM TOP
